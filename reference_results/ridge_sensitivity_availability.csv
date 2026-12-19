@@ -1,0 +1,1441 @@
+cell_id,feature,available,availability_type
+cell000,KCA_histories,False,UNAVAILABLE historical metadata
+cell000,metric_histories,False,UNAVAILABLE historical metadata
+cell000,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell000,ownEm_indices,False,UNAVAILABLE historical metadata
+cell000,stream_class_counts,False,UNAVAILABLE historical metadata
+cell001,KCA_histories,False,UNAVAILABLE historical metadata
+cell001,metric_histories,False,UNAVAILABLE historical metadata
+cell001,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell001,ownEm_indices,False,UNAVAILABLE historical metadata
+cell001,stream_class_counts,False,UNAVAILABLE historical metadata
+cell002,KCA_histories,False,UNAVAILABLE historical metadata
+cell002,metric_histories,False,UNAVAILABLE historical metadata
+cell002,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell002,ownEm_indices,False,UNAVAILABLE historical metadata
+cell002,stream_class_counts,False,UNAVAILABLE historical metadata
+cell003,KCA_histories,False,UNAVAILABLE historical metadata
+cell003,metric_histories,False,UNAVAILABLE historical metadata
+cell003,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell003,ownEm_indices,False,UNAVAILABLE historical metadata
+cell003,stream_class_counts,False,UNAVAILABLE historical metadata
+cell004,KCA_histories,False,UNAVAILABLE historical metadata
+cell004,metric_histories,False,UNAVAILABLE historical metadata
+cell004,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell004,ownEm_indices,False,UNAVAILABLE historical metadata
+cell004,stream_class_counts,False,UNAVAILABLE historical metadata
+cell005,KCA_histories,True,available
+cell005,metric_histories,True,available
+cell005,normal_charge_vector,True,available
+cell005,ownEm_indices,True,available
+cell005,stream_class_counts,True,available
+cell006,KCA_histories,True,available
+cell006,metric_histories,True,available
+cell006,normal_charge_vector,True,available
+cell006,ownEm_indices,True,available
+cell006,stream_class_counts,True,available
+cell007,KCA_histories,True,available
+cell007,metric_histories,True,available
+cell007,normal_charge_vector,True,available
+cell007,ownEm_indices,True,available
+cell007,stream_class_counts,True,available
+cell008,KCA_histories,True,available
+cell008,metric_histories,True,available
+cell008,normal_charge_vector,True,available
+cell008,ownEm_indices,True,available
+cell008,stream_class_counts,True,available
+cell009,KCA_histories,True,available
+cell009,metric_histories,True,available
+cell009,normal_charge_vector,True,available
+cell009,ownEm_indices,True,available
+cell009,stream_class_counts,True,available
+cell010,KCA_histories,True,available
+cell010,metric_histories,True,available
+cell010,normal_charge_vector,True,available
+cell010,ownEm_indices,True,available
+cell010,stream_class_counts,True,available
+cell011,KCA_histories,True,available
+cell011,metric_histories,True,available
+cell011,normal_charge_vector,True,available
+cell011,ownEm_indices,True,available
+cell011,stream_class_counts,True,available
+cell012,KCA_histories,False,UNAVAILABLE historical metadata
+cell012,metric_histories,False,UNAVAILABLE historical metadata
+cell012,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell012,ownEm_indices,False,UNAVAILABLE historical metadata
+cell012,stream_class_counts,False,UNAVAILABLE historical metadata
+cell013,KCA_histories,False,UNAVAILABLE historical metadata
+cell013,metric_histories,False,UNAVAILABLE historical metadata
+cell013,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell013,ownEm_indices,False,UNAVAILABLE historical metadata
+cell013,stream_class_counts,False,UNAVAILABLE historical metadata
+cell014,KCA_histories,False,UNAVAILABLE historical metadata
+cell014,metric_histories,False,UNAVAILABLE historical metadata
+cell014,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell014,ownEm_indices,False,UNAVAILABLE historical metadata
+cell014,stream_class_counts,False,UNAVAILABLE historical metadata
+cell015,KCA_histories,False,UNAVAILABLE historical metadata
+cell015,metric_histories,False,UNAVAILABLE historical metadata
+cell015,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell015,ownEm_indices,False,UNAVAILABLE historical metadata
+cell015,stream_class_counts,False,UNAVAILABLE historical metadata
+cell016,KCA_histories,False,UNAVAILABLE historical metadata
+cell016,metric_histories,False,UNAVAILABLE historical metadata
+cell016,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell016,ownEm_indices,False,UNAVAILABLE historical metadata
+cell016,stream_class_counts,False,UNAVAILABLE historical metadata
+cell017,KCA_histories,True,available
+cell017,metric_histories,True,available
+cell017,normal_charge_vector,True,available
+cell017,ownEm_indices,True,available
+cell017,stream_class_counts,True,available
+cell018,KCA_histories,True,available
+cell018,metric_histories,True,available
+cell018,normal_charge_vector,True,available
+cell018,ownEm_indices,True,available
+cell018,stream_class_counts,True,available
+cell019,KCA_histories,True,available
+cell019,metric_histories,True,available
+cell019,normal_charge_vector,True,available
+cell019,ownEm_indices,True,available
+cell019,stream_class_counts,True,available
+cell020,KCA_histories,True,available
+cell020,metric_histories,True,available
+cell020,normal_charge_vector,True,available
+cell020,ownEm_indices,True,available
+cell020,stream_class_counts,True,available
+cell021,KCA_histories,True,available
+cell021,metric_histories,True,available
+cell021,normal_charge_vector,True,available
+cell021,ownEm_indices,True,available
+cell021,stream_class_counts,True,available
+cell022,KCA_histories,True,available
+cell022,metric_histories,True,available
+cell022,normal_charge_vector,True,available
+cell022,ownEm_indices,True,available
+cell022,stream_class_counts,True,available
+cell023,KCA_histories,True,available
+cell023,metric_histories,True,available
+cell023,normal_charge_vector,True,available
+cell023,ownEm_indices,True,available
+cell023,stream_class_counts,True,available
+cell024,KCA_histories,False,UNAVAILABLE historical metadata
+cell024,metric_histories,False,UNAVAILABLE historical metadata
+cell024,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell024,ownEm_indices,False,UNAVAILABLE historical metadata
+cell024,stream_class_counts,False,UNAVAILABLE historical metadata
+cell025,KCA_histories,False,UNAVAILABLE historical metadata
+cell025,metric_histories,False,UNAVAILABLE historical metadata
+cell025,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell025,ownEm_indices,False,UNAVAILABLE historical metadata
+cell025,stream_class_counts,False,UNAVAILABLE historical metadata
+cell026,KCA_histories,False,UNAVAILABLE historical metadata
+cell026,metric_histories,False,UNAVAILABLE historical metadata
+cell026,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell026,ownEm_indices,False,UNAVAILABLE historical metadata
+cell026,stream_class_counts,False,UNAVAILABLE historical metadata
+cell027,KCA_histories,False,UNAVAILABLE historical metadata
+cell027,metric_histories,False,UNAVAILABLE historical metadata
+cell027,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell027,ownEm_indices,False,UNAVAILABLE historical metadata
+cell027,stream_class_counts,False,UNAVAILABLE historical metadata
+cell028,KCA_histories,False,UNAVAILABLE historical metadata
+cell028,metric_histories,False,UNAVAILABLE historical metadata
+cell028,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell028,ownEm_indices,False,UNAVAILABLE historical metadata
+cell028,stream_class_counts,False,UNAVAILABLE historical metadata
+cell029,KCA_histories,True,available
+cell029,metric_histories,True,available
+cell029,normal_charge_vector,True,available
+cell029,ownEm_indices,True,available
+cell029,stream_class_counts,True,available
+cell030,KCA_histories,True,available
+cell030,metric_histories,True,available
+cell030,normal_charge_vector,True,available
+cell030,ownEm_indices,True,available
+cell030,stream_class_counts,True,available
+cell031,KCA_histories,True,available
+cell031,metric_histories,True,available
+cell031,normal_charge_vector,True,available
+cell031,ownEm_indices,True,available
+cell031,stream_class_counts,True,available
+cell032,KCA_histories,True,available
+cell032,metric_histories,True,available
+cell032,normal_charge_vector,True,available
+cell032,ownEm_indices,True,available
+cell032,stream_class_counts,True,available
+cell033,KCA_histories,True,available
+cell033,metric_histories,True,available
+cell033,normal_charge_vector,True,available
+cell033,ownEm_indices,True,available
+cell033,stream_class_counts,True,available
+cell034,KCA_histories,True,available
+cell034,metric_histories,True,available
+cell034,normal_charge_vector,True,available
+cell034,ownEm_indices,True,available
+cell034,stream_class_counts,True,available
+cell035,KCA_histories,True,available
+cell035,metric_histories,True,available
+cell035,normal_charge_vector,True,available
+cell035,ownEm_indices,True,available
+cell035,stream_class_counts,True,available
+cell036,KCA_histories,False,UNAVAILABLE historical metadata
+cell036,metric_histories,False,UNAVAILABLE historical metadata
+cell036,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell036,ownEm_indices,False,UNAVAILABLE historical metadata
+cell036,stream_class_counts,False,UNAVAILABLE historical metadata
+cell037,KCA_histories,False,UNAVAILABLE historical metadata
+cell037,metric_histories,False,UNAVAILABLE historical metadata
+cell037,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell037,ownEm_indices,False,UNAVAILABLE historical metadata
+cell037,stream_class_counts,False,UNAVAILABLE historical metadata
+cell038,KCA_histories,False,UNAVAILABLE historical metadata
+cell038,metric_histories,False,UNAVAILABLE historical metadata
+cell038,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell038,ownEm_indices,False,UNAVAILABLE historical metadata
+cell038,stream_class_counts,False,UNAVAILABLE historical metadata
+cell039,KCA_histories,False,UNAVAILABLE historical metadata
+cell039,metric_histories,False,UNAVAILABLE historical metadata
+cell039,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell039,ownEm_indices,False,UNAVAILABLE historical metadata
+cell039,stream_class_counts,False,UNAVAILABLE historical metadata
+cell040,KCA_histories,False,UNAVAILABLE historical metadata
+cell040,metric_histories,False,UNAVAILABLE historical metadata
+cell040,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell040,ownEm_indices,False,UNAVAILABLE historical metadata
+cell040,stream_class_counts,False,UNAVAILABLE historical metadata
+cell041,KCA_histories,True,available
+cell041,metric_histories,True,available
+cell041,normal_charge_vector,True,available
+cell041,ownEm_indices,True,available
+cell041,stream_class_counts,True,available
+cell042,KCA_histories,True,available
+cell042,metric_histories,True,available
+cell042,normal_charge_vector,True,available
+cell042,ownEm_indices,True,available
+cell042,stream_class_counts,True,available
+cell043,KCA_histories,True,available
+cell043,metric_histories,True,available
+cell043,normal_charge_vector,True,available
+cell043,ownEm_indices,True,available
+cell043,stream_class_counts,True,available
+cell044,KCA_histories,True,available
+cell044,metric_histories,True,available
+cell044,normal_charge_vector,True,available
+cell044,ownEm_indices,True,available
+cell044,stream_class_counts,True,available
+cell045,KCA_histories,True,available
+cell045,metric_histories,True,available
+cell045,normal_charge_vector,True,available
+cell045,ownEm_indices,True,available
+cell045,stream_class_counts,True,available
+cell046,KCA_histories,True,available
+cell046,metric_histories,True,available
+cell046,normal_charge_vector,True,available
+cell046,ownEm_indices,True,available
+cell046,stream_class_counts,True,available
+cell047,KCA_histories,True,available
+cell047,metric_histories,True,available
+cell047,normal_charge_vector,True,available
+cell047,ownEm_indices,True,available
+cell047,stream_class_counts,True,available
+cell048,KCA_histories,False,UNAVAILABLE historical metadata
+cell048,metric_histories,False,UNAVAILABLE historical metadata
+cell048,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell048,ownEm_indices,False,UNAVAILABLE historical metadata
+cell048,stream_class_counts,False,UNAVAILABLE historical metadata
+cell049,KCA_histories,False,UNAVAILABLE historical metadata
+cell049,metric_histories,False,UNAVAILABLE historical metadata
+cell049,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell049,ownEm_indices,False,UNAVAILABLE historical metadata
+cell049,stream_class_counts,False,UNAVAILABLE historical metadata
+cell050,KCA_histories,False,UNAVAILABLE historical metadata
+cell050,metric_histories,False,UNAVAILABLE historical metadata
+cell050,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell050,ownEm_indices,False,UNAVAILABLE historical metadata
+cell050,stream_class_counts,False,UNAVAILABLE historical metadata
+cell051,KCA_histories,False,UNAVAILABLE historical metadata
+cell051,metric_histories,False,UNAVAILABLE historical metadata
+cell051,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell051,ownEm_indices,False,UNAVAILABLE historical metadata
+cell051,stream_class_counts,False,UNAVAILABLE historical metadata
+cell052,KCA_histories,True,available
+cell052,metric_histories,True,available
+cell052,normal_charge_vector,True,available
+cell052,ownEm_indices,True,available
+cell052,stream_class_counts,True,available
+cell053,KCA_histories,True,available
+cell053,metric_histories,True,available
+cell053,normal_charge_vector,True,available
+cell053,ownEm_indices,True,available
+cell053,stream_class_counts,True,available
+cell054,KCA_histories,True,available
+cell054,metric_histories,True,available
+cell054,normal_charge_vector,True,available
+cell054,ownEm_indices,True,available
+cell054,stream_class_counts,True,available
+cell055,KCA_histories,True,available
+cell055,metric_histories,True,available
+cell055,normal_charge_vector,True,available
+cell055,ownEm_indices,True,available
+cell055,stream_class_counts,True,available
+cell056,KCA_histories,True,available
+cell056,metric_histories,True,available
+cell056,normal_charge_vector,True,available
+cell056,ownEm_indices,True,available
+cell056,stream_class_counts,True,available
+cell057,KCA_histories,True,available
+cell057,metric_histories,True,available
+cell057,normal_charge_vector,True,available
+cell057,ownEm_indices,True,available
+cell057,stream_class_counts,True,available
+cell058,KCA_histories,True,available
+cell058,metric_histories,True,available
+cell058,normal_charge_vector,True,available
+cell058,ownEm_indices,True,available
+cell058,stream_class_counts,True,available
+cell059,KCA_histories,True,available
+cell059,metric_histories,True,available
+cell059,normal_charge_vector,True,available
+cell059,ownEm_indices,True,available
+cell059,stream_class_counts,True,available
+cell060,KCA_histories,False,UNAVAILABLE historical metadata
+cell060,metric_histories,False,UNAVAILABLE historical metadata
+cell060,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell060,ownEm_indices,False,UNAVAILABLE historical metadata
+cell060,stream_class_counts,False,UNAVAILABLE historical metadata
+cell061,KCA_histories,False,UNAVAILABLE historical metadata
+cell061,metric_histories,False,UNAVAILABLE historical metadata
+cell061,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell061,ownEm_indices,False,UNAVAILABLE historical metadata
+cell061,stream_class_counts,False,UNAVAILABLE historical metadata
+cell062,KCA_histories,False,UNAVAILABLE historical metadata
+cell062,metric_histories,False,UNAVAILABLE historical metadata
+cell062,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell062,ownEm_indices,False,UNAVAILABLE historical metadata
+cell062,stream_class_counts,False,UNAVAILABLE historical metadata
+cell063,KCA_histories,False,UNAVAILABLE historical metadata
+cell063,metric_histories,False,UNAVAILABLE historical metadata
+cell063,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell063,ownEm_indices,False,UNAVAILABLE historical metadata
+cell063,stream_class_counts,False,UNAVAILABLE historical metadata
+cell064,KCA_histories,True,available
+cell064,metric_histories,True,available
+cell064,normal_charge_vector,True,available
+cell064,ownEm_indices,True,available
+cell064,stream_class_counts,True,available
+cell065,KCA_histories,True,available
+cell065,metric_histories,True,available
+cell065,normal_charge_vector,True,available
+cell065,ownEm_indices,True,available
+cell065,stream_class_counts,True,available
+cell066,KCA_histories,True,available
+cell066,metric_histories,True,available
+cell066,normal_charge_vector,True,available
+cell066,ownEm_indices,True,available
+cell066,stream_class_counts,True,available
+cell067,KCA_histories,True,available
+cell067,metric_histories,True,available
+cell067,normal_charge_vector,True,available
+cell067,ownEm_indices,True,available
+cell067,stream_class_counts,True,available
+cell068,KCA_histories,True,available
+cell068,metric_histories,True,available
+cell068,normal_charge_vector,True,available
+cell068,ownEm_indices,True,available
+cell068,stream_class_counts,True,available
+cell069,KCA_histories,True,available
+cell069,metric_histories,True,available
+cell069,normal_charge_vector,True,available
+cell069,ownEm_indices,True,available
+cell069,stream_class_counts,True,available
+cell070,KCA_histories,True,available
+cell070,metric_histories,True,available
+cell070,normal_charge_vector,True,available
+cell070,ownEm_indices,True,available
+cell070,stream_class_counts,True,available
+cell071,KCA_histories,True,available
+cell071,metric_histories,True,available
+cell071,normal_charge_vector,True,available
+cell071,ownEm_indices,True,available
+cell071,stream_class_counts,True,available
+cell072,KCA_histories,False,UNAVAILABLE historical metadata
+cell072,metric_histories,False,UNAVAILABLE historical metadata
+cell072,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell072,ownEm_indices,False,UNAVAILABLE historical metadata
+cell072,stream_class_counts,False,UNAVAILABLE historical metadata
+cell073,KCA_histories,False,UNAVAILABLE historical metadata
+cell073,metric_histories,False,UNAVAILABLE historical metadata
+cell073,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell073,ownEm_indices,False,UNAVAILABLE historical metadata
+cell073,stream_class_counts,False,UNAVAILABLE historical metadata
+cell074,KCA_histories,False,UNAVAILABLE historical metadata
+cell074,metric_histories,False,UNAVAILABLE historical metadata
+cell074,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell074,ownEm_indices,False,UNAVAILABLE historical metadata
+cell074,stream_class_counts,False,UNAVAILABLE historical metadata
+cell075,KCA_histories,False,UNAVAILABLE historical metadata
+cell075,metric_histories,False,UNAVAILABLE historical metadata
+cell075,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell075,ownEm_indices,False,UNAVAILABLE historical metadata
+cell075,stream_class_counts,False,UNAVAILABLE historical metadata
+cell076,KCA_histories,True,available
+cell076,metric_histories,True,available
+cell076,normal_charge_vector,True,available
+cell076,ownEm_indices,True,available
+cell076,stream_class_counts,True,available
+cell077,KCA_histories,True,available
+cell077,metric_histories,True,available
+cell077,normal_charge_vector,True,available
+cell077,ownEm_indices,True,available
+cell077,stream_class_counts,True,available
+cell078,KCA_histories,True,available
+cell078,metric_histories,True,available
+cell078,normal_charge_vector,True,available
+cell078,ownEm_indices,True,available
+cell078,stream_class_counts,True,available
+cell079,KCA_histories,True,available
+cell079,metric_histories,True,available
+cell079,normal_charge_vector,True,available
+cell079,ownEm_indices,True,available
+cell079,stream_class_counts,True,available
+cell080,KCA_histories,True,available
+cell080,metric_histories,True,available
+cell080,normal_charge_vector,True,available
+cell080,ownEm_indices,True,available
+cell080,stream_class_counts,True,available
+cell081,KCA_histories,True,available
+cell081,metric_histories,True,available
+cell081,normal_charge_vector,True,available
+cell081,ownEm_indices,True,available
+cell081,stream_class_counts,True,available
+cell082,KCA_histories,True,available
+cell082,metric_histories,True,available
+cell082,normal_charge_vector,True,available
+cell082,ownEm_indices,True,available
+cell082,stream_class_counts,True,available
+cell083,KCA_histories,True,available
+cell083,metric_histories,True,available
+cell083,normal_charge_vector,True,available
+cell083,ownEm_indices,True,available
+cell083,stream_class_counts,True,available
+cell084,KCA_histories,False,UNAVAILABLE historical metadata
+cell084,metric_histories,False,UNAVAILABLE historical metadata
+cell084,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell084,ownEm_indices,False,UNAVAILABLE historical metadata
+cell084,stream_class_counts,False,UNAVAILABLE historical metadata
+cell085,KCA_histories,False,UNAVAILABLE historical metadata
+cell085,metric_histories,False,UNAVAILABLE historical metadata
+cell085,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell085,ownEm_indices,False,UNAVAILABLE historical metadata
+cell085,stream_class_counts,False,UNAVAILABLE historical metadata
+cell086,KCA_histories,False,UNAVAILABLE historical metadata
+cell086,metric_histories,False,UNAVAILABLE historical metadata
+cell086,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell086,ownEm_indices,False,UNAVAILABLE historical metadata
+cell086,stream_class_counts,False,UNAVAILABLE historical metadata
+cell087,KCA_histories,False,UNAVAILABLE historical metadata
+cell087,metric_histories,False,UNAVAILABLE historical metadata
+cell087,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell087,ownEm_indices,False,UNAVAILABLE historical metadata
+cell087,stream_class_counts,False,UNAVAILABLE historical metadata
+cell088,KCA_histories,True,available
+cell088,metric_histories,True,available
+cell088,normal_charge_vector,True,available
+cell088,ownEm_indices,True,available
+cell088,stream_class_counts,True,available
+cell089,KCA_histories,True,available
+cell089,metric_histories,True,available
+cell089,normal_charge_vector,True,available
+cell089,ownEm_indices,True,available
+cell089,stream_class_counts,True,available
+cell090,KCA_histories,True,available
+cell090,metric_histories,True,available
+cell090,normal_charge_vector,True,available
+cell090,ownEm_indices,True,available
+cell090,stream_class_counts,True,available
+cell091,KCA_histories,True,available
+cell091,metric_histories,True,available
+cell091,normal_charge_vector,True,available
+cell091,ownEm_indices,True,available
+cell091,stream_class_counts,True,available
+cell092,KCA_histories,True,available
+cell092,metric_histories,True,available
+cell092,normal_charge_vector,True,available
+cell092,ownEm_indices,True,available
+cell092,stream_class_counts,True,available
+cell093,KCA_histories,True,available
+cell093,metric_histories,True,available
+cell093,normal_charge_vector,True,available
+cell093,ownEm_indices,True,available
+cell093,stream_class_counts,True,available
+cell094,KCA_histories,True,available
+cell094,metric_histories,True,available
+cell094,normal_charge_vector,True,available
+cell094,ownEm_indices,True,available
+cell094,stream_class_counts,True,available
+cell095,KCA_histories,True,available
+cell095,metric_histories,True,available
+cell095,normal_charge_vector,True,available
+cell095,ownEm_indices,True,available
+cell095,stream_class_counts,True,available
+cell096,KCA_histories,False,UNAVAILABLE historical metadata
+cell096,metric_histories,False,UNAVAILABLE historical metadata
+cell096,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell096,ownEm_indices,False,UNAVAILABLE historical metadata
+cell096,stream_class_counts,False,UNAVAILABLE historical metadata
+cell097,KCA_histories,False,UNAVAILABLE historical metadata
+cell097,metric_histories,False,UNAVAILABLE historical metadata
+cell097,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell097,ownEm_indices,False,UNAVAILABLE historical metadata
+cell097,stream_class_counts,False,UNAVAILABLE historical metadata
+cell098,KCA_histories,False,UNAVAILABLE historical metadata
+cell098,metric_histories,False,UNAVAILABLE historical metadata
+cell098,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell098,ownEm_indices,False,UNAVAILABLE historical metadata
+cell098,stream_class_counts,False,UNAVAILABLE historical metadata
+cell099,KCA_histories,False,UNAVAILABLE historical metadata
+cell099,metric_histories,False,UNAVAILABLE historical metadata
+cell099,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell099,ownEm_indices,False,UNAVAILABLE historical metadata
+cell099,stream_class_counts,False,UNAVAILABLE historical metadata
+cell100,KCA_histories,False,UNAVAILABLE historical metadata
+cell100,metric_histories,False,UNAVAILABLE historical metadata
+cell100,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell100,ownEm_indices,False,UNAVAILABLE historical metadata
+cell100,stream_class_counts,False,UNAVAILABLE historical metadata
+cell101,KCA_histories,True,available
+cell101,metric_histories,True,available
+cell101,normal_charge_vector,True,available
+cell101,ownEm_indices,True,available
+cell101,stream_class_counts,True,available
+cell102,KCA_histories,True,available
+cell102,metric_histories,True,available
+cell102,normal_charge_vector,True,available
+cell102,ownEm_indices,True,available
+cell102,stream_class_counts,True,available
+cell103,KCA_histories,True,available
+cell103,metric_histories,True,available
+cell103,normal_charge_vector,True,available
+cell103,ownEm_indices,True,available
+cell103,stream_class_counts,True,available
+cell104,KCA_histories,True,available
+cell104,metric_histories,True,available
+cell104,normal_charge_vector,True,available
+cell104,ownEm_indices,True,available
+cell104,stream_class_counts,True,available
+cell105,KCA_histories,True,available
+cell105,metric_histories,True,available
+cell105,normal_charge_vector,True,available
+cell105,ownEm_indices,True,available
+cell105,stream_class_counts,True,available
+cell106,KCA_histories,True,available
+cell106,metric_histories,True,available
+cell106,normal_charge_vector,True,available
+cell106,ownEm_indices,True,available
+cell106,stream_class_counts,True,available
+cell107,KCA_histories,True,available
+cell107,metric_histories,True,available
+cell107,normal_charge_vector,True,available
+cell107,ownEm_indices,True,available
+cell107,stream_class_counts,True,available
+cell108,KCA_histories,False,UNAVAILABLE historical metadata
+cell108,metric_histories,False,UNAVAILABLE historical metadata
+cell108,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell108,ownEm_indices,False,UNAVAILABLE historical metadata
+cell108,stream_class_counts,False,UNAVAILABLE historical metadata
+cell109,KCA_histories,False,UNAVAILABLE historical metadata
+cell109,metric_histories,False,UNAVAILABLE historical metadata
+cell109,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell109,ownEm_indices,False,UNAVAILABLE historical metadata
+cell109,stream_class_counts,False,UNAVAILABLE historical metadata
+cell110,KCA_histories,False,UNAVAILABLE historical metadata
+cell110,metric_histories,False,UNAVAILABLE historical metadata
+cell110,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell110,ownEm_indices,False,UNAVAILABLE historical metadata
+cell110,stream_class_counts,False,UNAVAILABLE historical metadata
+cell111,KCA_histories,False,UNAVAILABLE historical metadata
+cell111,metric_histories,False,UNAVAILABLE historical metadata
+cell111,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell111,ownEm_indices,False,UNAVAILABLE historical metadata
+cell111,stream_class_counts,False,UNAVAILABLE historical metadata
+cell112,KCA_histories,False,UNAVAILABLE historical metadata
+cell112,metric_histories,False,UNAVAILABLE historical metadata
+cell112,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell112,ownEm_indices,False,UNAVAILABLE historical metadata
+cell112,stream_class_counts,False,UNAVAILABLE historical metadata
+cell113,KCA_histories,True,available
+cell113,metric_histories,True,available
+cell113,normal_charge_vector,True,available
+cell113,ownEm_indices,True,available
+cell113,stream_class_counts,True,available
+cell114,KCA_histories,True,available
+cell114,metric_histories,True,available
+cell114,normal_charge_vector,True,available
+cell114,ownEm_indices,True,available
+cell114,stream_class_counts,True,available
+cell115,KCA_histories,True,available
+cell115,metric_histories,True,available
+cell115,normal_charge_vector,True,available
+cell115,ownEm_indices,True,available
+cell115,stream_class_counts,True,available
+cell116,KCA_histories,True,available
+cell116,metric_histories,True,available
+cell116,normal_charge_vector,True,available
+cell116,ownEm_indices,True,available
+cell116,stream_class_counts,True,available
+cell117,KCA_histories,True,available
+cell117,metric_histories,True,available
+cell117,normal_charge_vector,True,available
+cell117,ownEm_indices,True,available
+cell117,stream_class_counts,True,available
+cell118,KCA_histories,True,available
+cell118,metric_histories,True,available
+cell118,normal_charge_vector,True,available
+cell118,ownEm_indices,True,available
+cell118,stream_class_counts,True,available
+cell119,KCA_histories,True,available
+cell119,metric_histories,True,available
+cell119,normal_charge_vector,True,available
+cell119,ownEm_indices,True,available
+cell119,stream_class_counts,True,available
+cell120,KCA_histories,False,UNAVAILABLE historical metadata
+cell120,metric_histories,False,UNAVAILABLE historical metadata
+cell120,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell120,ownEm_indices,False,UNAVAILABLE historical metadata
+cell120,stream_class_counts,False,UNAVAILABLE historical metadata
+cell121,KCA_histories,False,UNAVAILABLE historical metadata
+cell121,metric_histories,False,UNAVAILABLE historical metadata
+cell121,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell121,ownEm_indices,False,UNAVAILABLE historical metadata
+cell121,stream_class_counts,False,UNAVAILABLE historical metadata
+cell122,KCA_histories,False,UNAVAILABLE historical metadata
+cell122,metric_histories,False,UNAVAILABLE historical metadata
+cell122,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell122,ownEm_indices,False,UNAVAILABLE historical metadata
+cell122,stream_class_counts,False,UNAVAILABLE historical metadata
+cell123,KCA_histories,False,UNAVAILABLE historical metadata
+cell123,metric_histories,False,UNAVAILABLE historical metadata
+cell123,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell123,ownEm_indices,False,UNAVAILABLE historical metadata
+cell123,stream_class_counts,False,UNAVAILABLE historical metadata
+cell124,KCA_histories,False,UNAVAILABLE historical metadata
+cell124,metric_histories,False,UNAVAILABLE historical metadata
+cell124,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell124,ownEm_indices,False,UNAVAILABLE historical metadata
+cell124,stream_class_counts,False,UNAVAILABLE historical metadata
+cell125,KCA_histories,True,available
+cell125,metric_histories,True,available
+cell125,normal_charge_vector,True,available
+cell125,ownEm_indices,True,available
+cell125,stream_class_counts,True,available
+cell126,KCA_histories,True,available
+cell126,metric_histories,True,available
+cell126,normal_charge_vector,True,available
+cell126,ownEm_indices,True,available
+cell126,stream_class_counts,True,available
+cell127,KCA_histories,True,available
+cell127,metric_histories,True,available
+cell127,normal_charge_vector,True,available
+cell127,ownEm_indices,True,available
+cell127,stream_class_counts,True,available
+cell128,KCA_histories,True,available
+cell128,metric_histories,True,available
+cell128,normal_charge_vector,True,available
+cell128,ownEm_indices,True,available
+cell128,stream_class_counts,True,available
+cell129,KCA_histories,True,available
+cell129,metric_histories,True,available
+cell129,normal_charge_vector,True,available
+cell129,ownEm_indices,True,available
+cell129,stream_class_counts,True,available
+cell130,KCA_histories,True,available
+cell130,metric_histories,True,available
+cell130,normal_charge_vector,True,available
+cell130,ownEm_indices,True,available
+cell130,stream_class_counts,True,available
+cell131,KCA_histories,True,available
+cell131,metric_histories,True,available
+cell131,normal_charge_vector,True,available
+cell131,ownEm_indices,True,available
+cell131,stream_class_counts,True,available
+cell132,KCA_histories,False,UNAVAILABLE historical metadata
+cell132,metric_histories,False,UNAVAILABLE historical metadata
+cell132,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell132,ownEm_indices,False,UNAVAILABLE historical metadata
+cell132,stream_class_counts,False,UNAVAILABLE historical metadata
+cell133,KCA_histories,False,UNAVAILABLE historical metadata
+cell133,metric_histories,False,UNAVAILABLE historical metadata
+cell133,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell133,ownEm_indices,False,UNAVAILABLE historical metadata
+cell133,stream_class_counts,False,UNAVAILABLE historical metadata
+cell134,KCA_histories,False,UNAVAILABLE historical metadata
+cell134,metric_histories,False,UNAVAILABLE historical metadata
+cell134,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell134,ownEm_indices,False,UNAVAILABLE historical metadata
+cell134,stream_class_counts,False,UNAVAILABLE historical metadata
+cell135,KCA_histories,False,UNAVAILABLE historical metadata
+cell135,metric_histories,False,UNAVAILABLE historical metadata
+cell135,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell135,ownEm_indices,False,UNAVAILABLE historical metadata
+cell135,stream_class_counts,False,UNAVAILABLE historical metadata
+cell136,KCA_histories,False,UNAVAILABLE historical metadata
+cell136,metric_histories,False,UNAVAILABLE historical metadata
+cell136,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell136,ownEm_indices,False,UNAVAILABLE historical metadata
+cell136,stream_class_counts,False,UNAVAILABLE historical metadata
+cell137,KCA_histories,True,available
+cell137,metric_histories,True,available
+cell137,normal_charge_vector,True,available
+cell137,ownEm_indices,True,available
+cell137,stream_class_counts,True,available
+cell138,KCA_histories,True,available
+cell138,metric_histories,True,available
+cell138,normal_charge_vector,True,available
+cell138,ownEm_indices,True,available
+cell138,stream_class_counts,True,available
+cell139,KCA_histories,True,available
+cell139,metric_histories,True,available
+cell139,normal_charge_vector,True,available
+cell139,ownEm_indices,True,available
+cell139,stream_class_counts,True,available
+cell140,KCA_histories,True,available
+cell140,metric_histories,True,available
+cell140,normal_charge_vector,True,available
+cell140,ownEm_indices,True,available
+cell140,stream_class_counts,True,available
+cell141,KCA_histories,True,available
+cell141,metric_histories,True,available
+cell141,normal_charge_vector,True,available
+cell141,ownEm_indices,True,available
+cell141,stream_class_counts,True,available
+cell142,KCA_histories,True,available
+cell142,metric_histories,True,available
+cell142,normal_charge_vector,True,available
+cell142,ownEm_indices,True,available
+cell142,stream_class_counts,True,available
+cell143,KCA_histories,True,available
+cell143,metric_histories,True,available
+cell143,normal_charge_vector,True,available
+cell143,ownEm_indices,True,available
+cell143,stream_class_counts,True,available
+cell144,KCA_histories,False,UNAVAILABLE historical metadata
+cell144,metric_histories,False,UNAVAILABLE historical metadata
+cell144,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell144,ownEm_indices,False,UNAVAILABLE historical metadata
+cell144,stream_class_counts,False,UNAVAILABLE historical metadata
+cell145,KCA_histories,False,UNAVAILABLE historical metadata
+cell145,metric_histories,False,UNAVAILABLE historical metadata
+cell145,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell145,ownEm_indices,False,UNAVAILABLE historical metadata
+cell145,stream_class_counts,False,UNAVAILABLE historical metadata
+cell146,KCA_histories,False,UNAVAILABLE historical metadata
+cell146,metric_histories,False,UNAVAILABLE historical metadata
+cell146,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell146,ownEm_indices,False,UNAVAILABLE historical metadata
+cell146,stream_class_counts,False,UNAVAILABLE historical metadata
+cell147,KCA_histories,False,UNAVAILABLE historical metadata
+cell147,metric_histories,False,UNAVAILABLE historical metadata
+cell147,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell147,ownEm_indices,False,UNAVAILABLE historical metadata
+cell147,stream_class_counts,False,UNAVAILABLE historical metadata
+cell148,KCA_histories,True,available
+cell148,metric_histories,True,available
+cell148,normal_charge_vector,True,available
+cell148,ownEm_indices,True,available
+cell148,stream_class_counts,True,available
+cell149,KCA_histories,True,available
+cell149,metric_histories,True,available
+cell149,normal_charge_vector,True,available
+cell149,ownEm_indices,True,available
+cell149,stream_class_counts,True,available
+cell150,KCA_histories,True,available
+cell150,metric_histories,True,available
+cell150,normal_charge_vector,True,available
+cell150,ownEm_indices,True,available
+cell150,stream_class_counts,True,available
+cell151,KCA_histories,True,available
+cell151,metric_histories,True,available
+cell151,normal_charge_vector,True,available
+cell151,ownEm_indices,True,available
+cell151,stream_class_counts,True,available
+cell152,KCA_histories,True,available
+cell152,metric_histories,True,available
+cell152,normal_charge_vector,True,available
+cell152,ownEm_indices,True,available
+cell152,stream_class_counts,True,available
+cell153,KCA_histories,True,available
+cell153,metric_histories,True,available
+cell153,normal_charge_vector,True,available
+cell153,ownEm_indices,True,available
+cell153,stream_class_counts,True,available
+cell154,KCA_histories,True,available
+cell154,metric_histories,True,available
+cell154,normal_charge_vector,True,available
+cell154,ownEm_indices,True,available
+cell154,stream_class_counts,True,available
+cell155,KCA_histories,True,available
+cell155,metric_histories,True,available
+cell155,normal_charge_vector,True,available
+cell155,ownEm_indices,True,available
+cell155,stream_class_counts,True,available
+cell156,KCA_histories,False,UNAVAILABLE historical metadata
+cell156,metric_histories,False,UNAVAILABLE historical metadata
+cell156,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell156,ownEm_indices,False,UNAVAILABLE historical metadata
+cell156,stream_class_counts,False,UNAVAILABLE historical metadata
+cell157,KCA_histories,False,UNAVAILABLE historical metadata
+cell157,metric_histories,False,UNAVAILABLE historical metadata
+cell157,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell157,ownEm_indices,False,UNAVAILABLE historical metadata
+cell157,stream_class_counts,False,UNAVAILABLE historical metadata
+cell158,KCA_histories,False,UNAVAILABLE historical metadata
+cell158,metric_histories,False,UNAVAILABLE historical metadata
+cell158,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell158,ownEm_indices,False,UNAVAILABLE historical metadata
+cell158,stream_class_counts,False,UNAVAILABLE historical metadata
+cell159,KCA_histories,False,UNAVAILABLE historical metadata
+cell159,metric_histories,False,UNAVAILABLE historical metadata
+cell159,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell159,ownEm_indices,False,UNAVAILABLE historical metadata
+cell159,stream_class_counts,False,UNAVAILABLE historical metadata
+cell160,KCA_histories,True,available
+cell160,metric_histories,True,available
+cell160,normal_charge_vector,True,available
+cell160,ownEm_indices,True,available
+cell160,stream_class_counts,True,available
+cell161,KCA_histories,True,available
+cell161,metric_histories,True,available
+cell161,normal_charge_vector,True,available
+cell161,ownEm_indices,True,available
+cell161,stream_class_counts,True,available
+cell162,KCA_histories,True,available
+cell162,metric_histories,True,available
+cell162,normal_charge_vector,True,available
+cell162,ownEm_indices,True,available
+cell162,stream_class_counts,True,available
+cell163,KCA_histories,True,available
+cell163,metric_histories,True,available
+cell163,normal_charge_vector,True,available
+cell163,ownEm_indices,True,available
+cell163,stream_class_counts,True,available
+cell164,KCA_histories,True,available
+cell164,metric_histories,True,available
+cell164,normal_charge_vector,True,available
+cell164,ownEm_indices,True,available
+cell164,stream_class_counts,True,available
+cell165,KCA_histories,True,available
+cell165,metric_histories,True,available
+cell165,normal_charge_vector,True,available
+cell165,ownEm_indices,True,available
+cell165,stream_class_counts,True,available
+cell166,KCA_histories,True,available
+cell166,metric_histories,True,available
+cell166,normal_charge_vector,True,available
+cell166,ownEm_indices,True,available
+cell166,stream_class_counts,True,available
+cell167,KCA_histories,True,available
+cell167,metric_histories,True,available
+cell167,normal_charge_vector,True,available
+cell167,ownEm_indices,True,available
+cell167,stream_class_counts,True,available
+cell168,KCA_histories,False,UNAVAILABLE historical metadata
+cell168,metric_histories,False,UNAVAILABLE historical metadata
+cell168,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell168,ownEm_indices,False,UNAVAILABLE historical metadata
+cell168,stream_class_counts,False,UNAVAILABLE historical metadata
+cell169,KCA_histories,False,UNAVAILABLE historical metadata
+cell169,metric_histories,False,UNAVAILABLE historical metadata
+cell169,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell169,ownEm_indices,False,UNAVAILABLE historical metadata
+cell169,stream_class_counts,False,UNAVAILABLE historical metadata
+cell170,KCA_histories,False,UNAVAILABLE historical metadata
+cell170,metric_histories,False,UNAVAILABLE historical metadata
+cell170,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell170,ownEm_indices,False,UNAVAILABLE historical metadata
+cell170,stream_class_counts,False,UNAVAILABLE historical metadata
+cell171,KCA_histories,False,UNAVAILABLE historical metadata
+cell171,metric_histories,False,UNAVAILABLE historical metadata
+cell171,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell171,ownEm_indices,False,UNAVAILABLE historical metadata
+cell171,stream_class_counts,False,UNAVAILABLE historical metadata
+cell172,KCA_histories,True,available
+cell172,metric_histories,True,available
+cell172,normal_charge_vector,True,available
+cell172,ownEm_indices,True,available
+cell172,stream_class_counts,True,available
+cell173,KCA_histories,True,available
+cell173,metric_histories,True,available
+cell173,normal_charge_vector,True,available
+cell173,ownEm_indices,True,available
+cell173,stream_class_counts,True,available
+cell174,KCA_histories,True,available
+cell174,metric_histories,True,available
+cell174,normal_charge_vector,True,available
+cell174,ownEm_indices,True,available
+cell174,stream_class_counts,True,available
+cell175,KCA_histories,True,available
+cell175,metric_histories,True,available
+cell175,normal_charge_vector,True,available
+cell175,ownEm_indices,True,available
+cell175,stream_class_counts,True,available
+cell176,KCA_histories,True,available
+cell176,metric_histories,True,available
+cell176,normal_charge_vector,True,available
+cell176,ownEm_indices,True,available
+cell176,stream_class_counts,True,available
+cell177,KCA_histories,True,available
+cell177,metric_histories,True,available
+cell177,normal_charge_vector,True,available
+cell177,ownEm_indices,True,available
+cell177,stream_class_counts,True,available
+cell178,KCA_histories,True,available
+cell178,metric_histories,True,available
+cell178,normal_charge_vector,True,available
+cell178,ownEm_indices,True,available
+cell178,stream_class_counts,True,available
+cell179,KCA_histories,True,available
+cell179,metric_histories,True,available
+cell179,normal_charge_vector,True,available
+cell179,ownEm_indices,True,available
+cell179,stream_class_counts,True,available
+cell180,KCA_histories,False,UNAVAILABLE historical metadata
+cell180,metric_histories,False,UNAVAILABLE historical metadata
+cell180,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell180,ownEm_indices,False,UNAVAILABLE historical metadata
+cell180,stream_class_counts,False,UNAVAILABLE historical metadata
+cell181,KCA_histories,False,UNAVAILABLE historical metadata
+cell181,metric_histories,False,UNAVAILABLE historical metadata
+cell181,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell181,ownEm_indices,False,UNAVAILABLE historical metadata
+cell181,stream_class_counts,False,UNAVAILABLE historical metadata
+cell182,KCA_histories,False,UNAVAILABLE historical metadata
+cell182,metric_histories,False,UNAVAILABLE historical metadata
+cell182,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell182,ownEm_indices,False,UNAVAILABLE historical metadata
+cell182,stream_class_counts,False,UNAVAILABLE historical metadata
+cell183,KCA_histories,False,UNAVAILABLE historical metadata
+cell183,metric_histories,False,UNAVAILABLE historical metadata
+cell183,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell183,ownEm_indices,False,UNAVAILABLE historical metadata
+cell183,stream_class_counts,False,UNAVAILABLE historical metadata
+cell184,KCA_histories,True,available
+cell184,metric_histories,True,available
+cell184,normal_charge_vector,True,available
+cell184,ownEm_indices,True,available
+cell184,stream_class_counts,True,available
+cell185,KCA_histories,True,available
+cell185,metric_histories,True,available
+cell185,normal_charge_vector,True,available
+cell185,ownEm_indices,True,available
+cell185,stream_class_counts,True,available
+cell186,KCA_histories,True,available
+cell186,metric_histories,True,available
+cell186,normal_charge_vector,True,available
+cell186,ownEm_indices,True,available
+cell186,stream_class_counts,True,available
+cell187,KCA_histories,True,available
+cell187,metric_histories,True,available
+cell187,normal_charge_vector,True,available
+cell187,ownEm_indices,True,available
+cell187,stream_class_counts,True,available
+cell188,KCA_histories,True,available
+cell188,metric_histories,True,available
+cell188,normal_charge_vector,True,available
+cell188,ownEm_indices,True,available
+cell188,stream_class_counts,True,available
+cell189,KCA_histories,True,available
+cell189,metric_histories,True,available
+cell189,normal_charge_vector,True,available
+cell189,ownEm_indices,True,available
+cell189,stream_class_counts,True,available
+cell190,KCA_histories,True,available
+cell190,metric_histories,True,available
+cell190,normal_charge_vector,True,available
+cell190,ownEm_indices,True,available
+cell190,stream_class_counts,True,available
+cell191,KCA_histories,True,available
+cell191,metric_histories,True,available
+cell191,normal_charge_vector,True,available
+cell191,ownEm_indices,True,available
+cell191,stream_class_counts,True,available
+cell192,KCA_histories,False,UNAVAILABLE historical metadata
+cell192,metric_histories,False,UNAVAILABLE historical metadata
+cell192,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell192,ownEm_indices,False,UNAVAILABLE historical metadata
+cell192,stream_class_counts,False,UNAVAILABLE historical metadata
+cell193,KCA_histories,False,UNAVAILABLE historical metadata
+cell193,metric_histories,False,UNAVAILABLE historical metadata
+cell193,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell193,ownEm_indices,False,UNAVAILABLE historical metadata
+cell193,stream_class_counts,False,UNAVAILABLE historical metadata
+cell194,KCA_histories,False,UNAVAILABLE historical metadata
+cell194,metric_histories,False,UNAVAILABLE historical metadata
+cell194,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell194,ownEm_indices,False,UNAVAILABLE historical metadata
+cell194,stream_class_counts,False,UNAVAILABLE historical metadata
+cell195,KCA_histories,False,UNAVAILABLE historical metadata
+cell195,metric_histories,False,UNAVAILABLE historical metadata
+cell195,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell195,ownEm_indices,False,UNAVAILABLE historical metadata
+cell195,stream_class_counts,False,UNAVAILABLE historical metadata
+cell196,KCA_histories,False,UNAVAILABLE historical metadata
+cell196,metric_histories,False,UNAVAILABLE historical metadata
+cell196,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell196,ownEm_indices,False,UNAVAILABLE historical metadata
+cell196,stream_class_counts,False,UNAVAILABLE historical metadata
+cell197,KCA_histories,True,available
+cell197,metric_histories,True,available
+cell197,normal_charge_vector,True,available
+cell197,ownEm_indices,True,available
+cell197,stream_class_counts,True,available
+cell198,KCA_histories,True,available
+cell198,metric_histories,True,available
+cell198,normal_charge_vector,True,available
+cell198,ownEm_indices,True,available
+cell198,stream_class_counts,True,available
+cell199,KCA_histories,True,available
+cell199,metric_histories,True,available
+cell199,normal_charge_vector,True,available
+cell199,ownEm_indices,True,available
+cell199,stream_class_counts,True,available
+cell200,KCA_histories,True,available
+cell200,metric_histories,True,available
+cell200,normal_charge_vector,True,available
+cell200,ownEm_indices,True,available
+cell200,stream_class_counts,True,available
+cell201,KCA_histories,True,available
+cell201,metric_histories,True,available
+cell201,normal_charge_vector,True,available
+cell201,ownEm_indices,True,available
+cell201,stream_class_counts,True,available
+cell202,KCA_histories,True,available
+cell202,metric_histories,True,available
+cell202,normal_charge_vector,True,available
+cell202,ownEm_indices,True,available
+cell202,stream_class_counts,True,available
+cell203,KCA_histories,True,available
+cell203,metric_histories,True,available
+cell203,normal_charge_vector,True,available
+cell203,ownEm_indices,True,available
+cell203,stream_class_counts,True,available
+cell204,KCA_histories,False,UNAVAILABLE historical metadata
+cell204,metric_histories,False,UNAVAILABLE historical metadata
+cell204,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell204,ownEm_indices,False,UNAVAILABLE historical metadata
+cell204,stream_class_counts,False,UNAVAILABLE historical metadata
+cell205,KCA_histories,False,UNAVAILABLE historical metadata
+cell205,metric_histories,False,UNAVAILABLE historical metadata
+cell205,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell205,ownEm_indices,False,UNAVAILABLE historical metadata
+cell205,stream_class_counts,False,UNAVAILABLE historical metadata
+cell206,KCA_histories,False,UNAVAILABLE historical metadata
+cell206,metric_histories,False,UNAVAILABLE historical metadata
+cell206,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell206,ownEm_indices,False,UNAVAILABLE historical metadata
+cell206,stream_class_counts,False,UNAVAILABLE historical metadata
+cell207,KCA_histories,False,UNAVAILABLE historical metadata
+cell207,metric_histories,False,UNAVAILABLE historical metadata
+cell207,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell207,ownEm_indices,False,UNAVAILABLE historical metadata
+cell207,stream_class_counts,False,UNAVAILABLE historical metadata
+cell208,KCA_histories,False,UNAVAILABLE historical metadata
+cell208,metric_histories,False,UNAVAILABLE historical metadata
+cell208,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell208,ownEm_indices,False,UNAVAILABLE historical metadata
+cell208,stream_class_counts,False,UNAVAILABLE historical metadata
+cell209,KCA_histories,True,available
+cell209,metric_histories,True,available
+cell209,normal_charge_vector,True,available
+cell209,ownEm_indices,True,available
+cell209,stream_class_counts,True,available
+cell210,KCA_histories,True,available
+cell210,metric_histories,True,available
+cell210,normal_charge_vector,True,available
+cell210,ownEm_indices,True,available
+cell210,stream_class_counts,True,available
+cell211,KCA_histories,True,available
+cell211,metric_histories,True,available
+cell211,normal_charge_vector,True,available
+cell211,ownEm_indices,True,available
+cell211,stream_class_counts,True,available
+cell212,KCA_histories,True,available
+cell212,metric_histories,True,available
+cell212,normal_charge_vector,True,available
+cell212,ownEm_indices,True,available
+cell212,stream_class_counts,True,available
+cell213,KCA_histories,True,available
+cell213,metric_histories,True,available
+cell213,normal_charge_vector,True,available
+cell213,ownEm_indices,True,available
+cell213,stream_class_counts,True,available
+cell214,KCA_histories,True,available
+cell214,metric_histories,True,available
+cell214,normal_charge_vector,True,available
+cell214,ownEm_indices,True,available
+cell214,stream_class_counts,True,available
+cell215,KCA_histories,True,available
+cell215,metric_histories,True,available
+cell215,normal_charge_vector,True,available
+cell215,ownEm_indices,True,available
+cell215,stream_class_counts,True,available
+cell216,KCA_histories,False,UNAVAILABLE historical metadata
+cell216,metric_histories,False,UNAVAILABLE historical metadata
+cell216,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell216,ownEm_indices,False,UNAVAILABLE historical metadata
+cell216,stream_class_counts,False,UNAVAILABLE historical metadata
+cell217,KCA_histories,False,UNAVAILABLE historical metadata
+cell217,metric_histories,False,UNAVAILABLE historical metadata
+cell217,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell217,ownEm_indices,False,UNAVAILABLE historical metadata
+cell217,stream_class_counts,False,UNAVAILABLE historical metadata
+cell218,KCA_histories,False,UNAVAILABLE historical metadata
+cell218,metric_histories,False,UNAVAILABLE historical metadata
+cell218,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell218,ownEm_indices,False,UNAVAILABLE historical metadata
+cell218,stream_class_counts,False,UNAVAILABLE historical metadata
+cell219,KCA_histories,False,UNAVAILABLE historical metadata
+cell219,metric_histories,False,UNAVAILABLE historical metadata
+cell219,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell219,ownEm_indices,False,UNAVAILABLE historical metadata
+cell219,stream_class_counts,False,UNAVAILABLE historical metadata
+cell220,KCA_histories,False,UNAVAILABLE historical metadata
+cell220,metric_histories,False,UNAVAILABLE historical metadata
+cell220,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell220,ownEm_indices,False,UNAVAILABLE historical metadata
+cell220,stream_class_counts,False,UNAVAILABLE historical metadata
+cell221,KCA_histories,True,available
+cell221,metric_histories,True,available
+cell221,normal_charge_vector,True,available
+cell221,ownEm_indices,True,available
+cell221,stream_class_counts,True,available
+cell222,KCA_histories,True,available
+cell222,metric_histories,True,available
+cell222,normal_charge_vector,True,available
+cell222,ownEm_indices,True,available
+cell222,stream_class_counts,True,available
+cell223,KCA_histories,True,available
+cell223,metric_histories,True,available
+cell223,normal_charge_vector,True,available
+cell223,ownEm_indices,True,available
+cell223,stream_class_counts,True,available
+cell224,KCA_histories,True,available
+cell224,metric_histories,True,available
+cell224,normal_charge_vector,True,available
+cell224,ownEm_indices,True,available
+cell224,stream_class_counts,True,available
+cell225,KCA_histories,True,available
+cell225,metric_histories,True,available
+cell225,normal_charge_vector,True,available
+cell225,ownEm_indices,True,available
+cell225,stream_class_counts,True,available
+cell226,KCA_histories,True,available
+cell226,metric_histories,True,available
+cell226,normal_charge_vector,True,available
+cell226,ownEm_indices,True,available
+cell226,stream_class_counts,True,available
+cell227,KCA_histories,True,available
+cell227,metric_histories,True,available
+cell227,normal_charge_vector,True,available
+cell227,ownEm_indices,True,available
+cell227,stream_class_counts,True,available
+cell228,KCA_histories,False,UNAVAILABLE historical metadata
+cell228,metric_histories,False,UNAVAILABLE historical metadata
+cell228,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell228,ownEm_indices,False,UNAVAILABLE historical metadata
+cell228,stream_class_counts,False,UNAVAILABLE historical metadata
+cell229,KCA_histories,False,UNAVAILABLE historical metadata
+cell229,metric_histories,False,UNAVAILABLE historical metadata
+cell229,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell229,ownEm_indices,False,UNAVAILABLE historical metadata
+cell229,stream_class_counts,False,UNAVAILABLE historical metadata
+cell230,KCA_histories,False,UNAVAILABLE historical metadata
+cell230,metric_histories,False,UNAVAILABLE historical metadata
+cell230,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell230,ownEm_indices,False,UNAVAILABLE historical metadata
+cell230,stream_class_counts,False,UNAVAILABLE historical metadata
+cell231,KCA_histories,False,UNAVAILABLE historical metadata
+cell231,metric_histories,False,UNAVAILABLE historical metadata
+cell231,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell231,ownEm_indices,False,UNAVAILABLE historical metadata
+cell231,stream_class_counts,False,UNAVAILABLE historical metadata
+cell232,KCA_histories,False,UNAVAILABLE historical metadata
+cell232,metric_histories,False,UNAVAILABLE historical metadata
+cell232,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell232,ownEm_indices,False,UNAVAILABLE historical metadata
+cell232,stream_class_counts,False,UNAVAILABLE historical metadata
+cell233,KCA_histories,True,available
+cell233,metric_histories,True,available
+cell233,normal_charge_vector,True,available
+cell233,ownEm_indices,True,available
+cell233,stream_class_counts,True,available
+cell234,KCA_histories,True,available
+cell234,metric_histories,True,available
+cell234,normal_charge_vector,True,available
+cell234,ownEm_indices,True,available
+cell234,stream_class_counts,True,available
+cell235,KCA_histories,True,available
+cell235,metric_histories,True,available
+cell235,normal_charge_vector,True,available
+cell235,ownEm_indices,True,available
+cell235,stream_class_counts,True,available
+cell236,KCA_histories,True,available
+cell236,metric_histories,True,available
+cell236,normal_charge_vector,True,available
+cell236,ownEm_indices,True,available
+cell236,stream_class_counts,True,available
+cell237,KCA_histories,True,available
+cell237,metric_histories,True,available
+cell237,normal_charge_vector,True,available
+cell237,ownEm_indices,True,available
+cell237,stream_class_counts,True,available
+cell238,KCA_histories,True,available
+cell238,metric_histories,True,available
+cell238,normal_charge_vector,True,available
+cell238,ownEm_indices,True,available
+cell238,stream_class_counts,True,available
+cell239,KCA_histories,True,available
+cell239,metric_histories,True,available
+cell239,normal_charge_vector,True,available
+cell239,ownEm_indices,True,available
+cell239,stream_class_counts,True,available
+cell240,KCA_histories,False,UNAVAILABLE historical metadata
+cell240,metric_histories,False,UNAVAILABLE historical metadata
+cell240,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell240,ownEm_indices,False,UNAVAILABLE historical metadata
+cell240,stream_class_counts,False,UNAVAILABLE historical metadata
+cell241,KCA_histories,False,UNAVAILABLE historical metadata
+cell241,metric_histories,False,UNAVAILABLE historical metadata
+cell241,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell241,ownEm_indices,False,UNAVAILABLE historical metadata
+cell241,stream_class_counts,False,UNAVAILABLE historical metadata
+cell242,KCA_histories,False,UNAVAILABLE historical metadata
+cell242,metric_histories,False,UNAVAILABLE historical metadata
+cell242,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell242,ownEm_indices,False,UNAVAILABLE historical metadata
+cell242,stream_class_counts,False,UNAVAILABLE historical metadata
+cell243,KCA_histories,False,UNAVAILABLE historical metadata
+cell243,metric_histories,False,UNAVAILABLE historical metadata
+cell243,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell243,ownEm_indices,False,UNAVAILABLE historical metadata
+cell243,stream_class_counts,False,UNAVAILABLE historical metadata
+cell244,KCA_histories,True,available
+cell244,metric_histories,True,available
+cell244,normal_charge_vector,True,available
+cell244,ownEm_indices,True,available
+cell244,stream_class_counts,True,available
+cell245,KCA_histories,True,available
+cell245,metric_histories,True,available
+cell245,normal_charge_vector,True,available
+cell245,ownEm_indices,True,available
+cell245,stream_class_counts,True,available
+cell246,KCA_histories,True,available
+cell246,metric_histories,True,available
+cell246,normal_charge_vector,True,available
+cell246,ownEm_indices,True,available
+cell246,stream_class_counts,True,available
+cell247,KCA_histories,True,available
+cell247,metric_histories,True,available
+cell247,normal_charge_vector,True,available
+cell247,ownEm_indices,True,available
+cell247,stream_class_counts,True,available
+cell248,KCA_histories,True,available
+cell248,metric_histories,True,available
+cell248,normal_charge_vector,True,available
+cell248,ownEm_indices,True,available
+cell248,stream_class_counts,True,available
+cell249,KCA_histories,True,available
+cell249,metric_histories,True,available
+cell249,normal_charge_vector,True,available
+cell249,ownEm_indices,True,available
+cell249,stream_class_counts,True,available
+cell250,KCA_histories,True,available
+cell250,metric_histories,True,available
+cell250,normal_charge_vector,True,available
+cell250,ownEm_indices,True,available
+cell250,stream_class_counts,True,available
+cell251,KCA_histories,True,available
+cell251,metric_histories,True,available
+cell251,normal_charge_vector,True,available
+cell251,ownEm_indices,True,available
+cell251,stream_class_counts,True,available
+cell252,KCA_histories,False,UNAVAILABLE historical metadata
+cell252,metric_histories,False,UNAVAILABLE historical metadata
+cell252,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell252,ownEm_indices,False,UNAVAILABLE historical metadata
+cell252,stream_class_counts,False,UNAVAILABLE historical metadata
+cell253,KCA_histories,False,UNAVAILABLE historical metadata
+cell253,metric_histories,False,UNAVAILABLE historical metadata
+cell253,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell253,ownEm_indices,False,UNAVAILABLE historical metadata
+cell253,stream_class_counts,False,UNAVAILABLE historical metadata
+cell254,KCA_histories,False,UNAVAILABLE historical metadata
+cell254,metric_histories,False,UNAVAILABLE historical metadata
+cell254,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell254,ownEm_indices,False,UNAVAILABLE historical metadata
+cell254,stream_class_counts,False,UNAVAILABLE historical metadata
+cell255,KCA_histories,False,UNAVAILABLE historical metadata
+cell255,metric_histories,False,UNAVAILABLE historical metadata
+cell255,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell255,ownEm_indices,False,UNAVAILABLE historical metadata
+cell255,stream_class_counts,False,UNAVAILABLE historical metadata
+cell256,KCA_histories,True,available
+cell256,metric_histories,True,available
+cell256,normal_charge_vector,True,available
+cell256,ownEm_indices,True,available
+cell256,stream_class_counts,True,available
+cell257,KCA_histories,True,available
+cell257,metric_histories,True,available
+cell257,normal_charge_vector,True,available
+cell257,ownEm_indices,True,available
+cell257,stream_class_counts,True,available
+cell258,KCA_histories,True,available
+cell258,metric_histories,True,available
+cell258,normal_charge_vector,True,available
+cell258,ownEm_indices,True,available
+cell258,stream_class_counts,True,available
+cell259,KCA_histories,True,available
+cell259,metric_histories,True,available
+cell259,normal_charge_vector,True,available
+cell259,ownEm_indices,True,available
+cell259,stream_class_counts,True,available
+cell260,KCA_histories,True,available
+cell260,metric_histories,True,available
+cell260,normal_charge_vector,True,available
+cell260,ownEm_indices,True,available
+cell260,stream_class_counts,True,available
+cell261,KCA_histories,True,available
+cell261,metric_histories,True,available
+cell261,normal_charge_vector,True,available
+cell261,ownEm_indices,True,available
+cell261,stream_class_counts,True,available
+cell262,KCA_histories,True,available
+cell262,metric_histories,True,available
+cell262,normal_charge_vector,True,available
+cell262,ownEm_indices,True,available
+cell262,stream_class_counts,True,available
+cell263,KCA_histories,True,available
+cell263,metric_histories,True,available
+cell263,normal_charge_vector,True,available
+cell263,ownEm_indices,True,available
+cell263,stream_class_counts,True,available
+cell264,KCA_histories,False,UNAVAILABLE historical metadata
+cell264,metric_histories,False,UNAVAILABLE historical metadata
+cell264,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell264,ownEm_indices,False,UNAVAILABLE historical metadata
+cell264,stream_class_counts,False,UNAVAILABLE historical metadata
+cell265,KCA_histories,False,UNAVAILABLE historical metadata
+cell265,metric_histories,False,UNAVAILABLE historical metadata
+cell265,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell265,ownEm_indices,False,UNAVAILABLE historical metadata
+cell265,stream_class_counts,False,UNAVAILABLE historical metadata
+cell266,KCA_histories,False,UNAVAILABLE historical metadata
+cell266,metric_histories,False,UNAVAILABLE historical metadata
+cell266,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell266,ownEm_indices,False,UNAVAILABLE historical metadata
+cell266,stream_class_counts,False,UNAVAILABLE historical metadata
+cell267,KCA_histories,False,UNAVAILABLE historical metadata
+cell267,metric_histories,False,UNAVAILABLE historical metadata
+cell267,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell267,ownEm_indices,False,UNAVAILABLE historical metadata
+cell267,stream_class_counts,False,UNAVAILABLE historical metadata
+cell268,KCA_histories,True,available
+cell268,metric_histories,True,available
+cell268,normal_charge_vector,True,available
+cell268,ownEm_indices,True,available
+cell268,stream_class_counts,True,available
+cell269,KCA_histories,True,available
+cell269,metric_histories,True,available
+cell269,normal_charge_vector,True,available
+cell269,ownEm_indices,True,available
+cell269,stream_class_counts,True,available
+cell270,KCA_histories,True,available
+cell270,metric_histories,True,available
+cell270,normal_charge_vector,True,available
+cell270,ownEm_indices,True,available
+cell270,stream_class_counts,True,available
+cell271,KCA_histories,True,available
+cell271,metric_histories,True,available
+cell271,normal_charge_vector,True,available
+cell271,ownEm_indices,True,available
+cell271,stream_class_counts,True,available
+cell272,KCA_histories,True,available
+cell272,metric_histories,True,available
+cell272,normal_charge_vector,True,available
+cell272,ownEm_indices,True,available
+cell272,stream_class_counts,True,available
+cell273,KCA_histories,True,available
+cell273,metric_histories,True,available
+cell273,normal_charge_vector,True,available
+cell273,ownEm_indices,True,available
+cell273,stream_class_counts,True,available
+cell274,KCA_histories,True,available
+cell274,metric_histories,True,available
+cell274,normal_charge_vector,True,available
+cell274,ownEm_indices,True,available
+cell274,stream_class_counts,True,available
+cell275,KCA_histories,True,available
+cell275,metric_histories,True,available
+cell275,normal_charge_vector,True,available
+cell275,ownEm_indices,True,available
+cell275,stream_class_counts,True,available
+cell276,KCA_histories,False,UNAVAILABLE historical metadata
+cell276,metric_histories,False,UNAVAILABLE historical metadata
+cell276,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell276,ownEm_indices,False,UNAVAILABLE historical metadata
+cell276,stream_class_counts,False,UNAVAILABLE historical metadata
+cell277,KCA_histories,False,UNAVAILABLE historical metadata
+cell277,metric_histories,False,UNAVAILABLE historical metadata
+cell277,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell277,ownEm_indices,False,UNAVAILABLE historical metadata
+cell277,stream_class_counts,False,UNAVAILABLE historical metadata
+cell278,KCA_histories,False,UNAVAILABLE historical metadata
+cell278,metric_histories,False,UNAVAILABLE historical metadata
+cell278,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell278,ownEm_indices,False,UNAVAILABLE historical metadata
+cell278,stream_class_counts,False,UNAVAILABLE historical metadata
+cell279,KCA_histories,False,UNAVAILABLE historical metadata
+cell279,metric_histories,False,UNAVAILABLE historical metadata
+cell279,normal_charge_vector,False,UNAVAILABLE historical metadata
+cell279,ownEm_indices,False,UNAVAILABLE historical metadata
+cell279,stream_class_counts,False,UNAVAILABLE historical metadata
+cell280,KCA_histories,True,available
+cell280,metric_histories,True,available
+cell280,normal_charge_vector,True,available
+cell280,ownEm_indices,True,available
+cell280,stream_class_counts,True,available
+cell281,KCA_histories,True,available
+cell281,metric_histories,True,available
+cell281,normal_charge_vector,True,available
+cell281,ownEm_indices,True,available
+cell281,stream_class_counts,True,available
+cell282,KCA_histories,True,available
+cell282,metric_histories,True,available
+cell282,normal_charge_vector,True,available
+cell282,ownEm_indices,True,available
+cell282,stream_class_counts,True,available
+cell283,KCA_histories,True,available
+cell283,metric_histories,True,available
+cell283,normal_charge_vector,True,available
+cell283,ownEm_indices,True,available
+cell283,stream_class_counts,True,available
+cell284,KCA_histories,True,available
+cell284,metric_histories,True,available
+cell284,normal_charge_vector,True,available
+cell284,ownEm_indices,True,available
+cell284,stream_class_counts,True,available
+cell285,KCA_histories,True,available
+cell285,metric_histories,True,available
+cell285,normal_charge_vector,True,available
+cell285,ownEm_indices,True,available
+cell285,stream_class_counts,True,available
+cell286,KCA_histories,True,available
+cell286,metric_histories,True,available
+cell286,normal_charge_vector,True,available
+cell286,ownEm_indices,True,available
+cell286,stream_class_counts,True,available
+cell287,KCA_histories,True,available
+cell287,metric_histories,True,available
+cell287,normal_charge_vector,True,available
+cell287,ownEm_indices,True,available
+cell287,stream_class_counts,True,available

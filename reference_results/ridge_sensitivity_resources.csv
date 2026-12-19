@@ -1,0 +1,85 @@
+domain,comparison,candidate_method,candidate_lambda,reference_method,reference_lambda,seed,delay,candidate_cell_id,reference_cell_id,candidate_peak_bytes,reference_peak_bytes,peak_saving_n,peak_saving_d,peak_saving_percent,snapshot_mean_saving_n,snapshot_mean_saving_d,snapshot_mean_saving_percent,candidate_vector_available,reference_vector_available
+Image,selected_R6_minus_selected_E6,Robust Frequent Directions ridge,10,Exact ridge,100,64513,4,cell058,cell053,1455744,1773611,31786700,1773611,17.92202461531869,-98682850,21213257,-4.651942415066201,True,True
+Image,selected_R6_minus_selected_E6,Robust Frequent Directions ridge,10,Exact ridge,100,64513,8,cell070,cell065,1654528,1892445,4758340,378489,12.571937361455683,-1590500300,185947329,-8.55349903950489,True,True
+Image,selected_R6_minus_selected_E6,Robust Frequent Directions ridge,10,Exact ridge,100,64514,4,cell082,cell077,1455744,1757211,10048900,585737,17.155993218799562,-870745300,168893231,-5.155596200300058,True,True
+Image,selected_R6_minus_selected_E6,Robust Frequent Directions ridge,10,Exact ridge,100,64514,8,cell094,cell089,1654528,1871945,4348340,374389,11.614497220805099,-1649745300,185354879,-8.900468705763068,True,True
+Image,expanded_selected_E6_minus_old_selected_E10,Exact ridge,100,Exact ridge,10,64513,4,cell053,cell052,1773611,1773611,0,1,0.0,0,1,0.0,True,True
+Image,expanded_selected_E6_minus_old_selected_E10,Exact ridge,100,Exact ridge,10,64513,8,cell065,cell064,1892445,1892445,0,1,0.0,0,1,0.0,True,True
+Image,expanded_selected_E6_minus_old_selected_E10,Exact ridge,100,Exact ridge,10,64514,4,cell077,cell076,1757211,1757211,0,1,0.0,0,1,0.0,True,True
+Image,expanded_selected_E6_minus_old_selected_E10,Exact ridge,100,Exact ridge,10,64514,8,cell089,cell088,1871945,1871945,0,1,0.0,0,1,0.0,True,True
+Image,expanded_selected_R6_minus_old_selected_R10,Robust Frequent Directions ridge,10,Robust Frequent Directions ridge,10,64513,4,cell058,cell058,1455744,1455744,0,1,0.0,0,1,0.0,True,True
+Image,expanded_selected_R6_minus_old_selected_R10,Robust Frequent Directions ridge,10,Robust Frequent Directions ridge,10,64513,8,cell070,cell070,1654528,1654528,0,1,0.0,0,1,0.0,True,True
+Image,expanded_selected_R6_minus_old_selected_R10,Robust Frequent Directions ridge,10,Robust Frequent Directions ridge,10,64514,4,cell082,cell082,1455744,1455744,0,1,0.0,0,1,0.0,True,True
+Image,expanded_selected_R6_minus_old_selected_R10,Robust Frequent Directions ridge,10,Robust Frequent Directions ridge,10,64514,8,cell094,cell094,1654528,1654528,0,1,0.0,0,1,0.0,True,True
+Image,R100_minus_E100,Robust Frequent Directions ridge,100,Exact ridge,100,64513,4,cell059,cell053,1455744,1773611,31786700,1773611,17.92202461531869,-98682850,21213257,-4.651942415066201,True,True
+Image,R100_minus_E100,Robust Frequent Directions ridge,100,Exact ridge,100,64513,8,cell071,cell065,1654528,1892445,4758340,378489,12.571937361455683,-1590500300,185947329,-8.55349903950489,True,True
+Image,R100_minus_E100,Robust Frequent Directions ridge,100,Exact ridge,100,64514,4,cell083,cell077,1455744,1757211,10048900,585737,17.155993218799562,-870745300,168893231,-5.155596200300058,True,True
+Image,R100_minus_E100,Robust Frequent Directions ridge,100,Exact ridge,100,64514,8,cell095,cell089,1654528,1871945,4348340,374389,11.614497220805099,-1649745300,185354879,-8.900468705763068,True,True
+Image,E100_minus_E10,Exact ridge,100,Exact ridge,10,64513,4,cell053,cell052,1773611,1773611,0,1,0.0,0,1,0.0,True,True
+Image,E100_minus_E10,Exact ridge,100,Exact ridge,10,64513,8,cell065,cell064,1892445,1892445,0,1,0.0,0,1,0.0,True,True
+Image,E100_minus_E10,Exact ridge,100,Exact ridge,10,64514,4,cell077,cell076,1757211,1757211,0,1,0.0,0,1,0.0,True,True
+Image,E100_minus_E10,Exact ridge,100,Exact ridge,10,64514,8,cell089,cell088,1871945,1871945,0,1,0.0,0,1,0.0,True,True
+Image,R100_minus_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,64513,4,cell059,cell058,1455744,1455744,0,1,0.0,0,1,0.0,True,True
+Image,R100_minus_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,64513,8,cell071,cell070,1654528,1654528,0,1,0.0,0,1,0.0,True,True
+Image,R100_minus_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,64514,4,cell083,cell082,1455744,1455744,0,1,0.0,0,1,0.0,True,True
+Image,R100_minus_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,64514,8,cell095,cell094,1654528,1654528,0,1,0.0,0,1,0.0,True,True
+Image,old_selected_R10_minus_old_selected_E10,Robust Frequent Directions ridge,10,Exact ridge,10,64513,4,cell058,cell052,1455744,1773611,31786700,1773611,17.92202461531869,-98682850,21213257,-4.651942415066201,True,True
+Image,old_selected_R10_minus_old_selected_E10,Robust Frequent Directions ridge,10,Exact ridge,10,64513,8,cell070,cell064,1654528,1892445,4758340,378489,12.571937361455683,-1590500300,185947329,-8.55349903950489,True,True
+Image,old_selected_R10_minus_old_selected_E10,Robust Frequent Directions ridge,10,Exact ridge,10,64514,4,cell082,cell076,1455744,1757211,10048900,585737,17.155993218799562,-870745300,168893231,-5.155596200300058,True,True
+Image,old_selected_R10_minus_old_selected_E10,Robust Frequent Directions ridge,10,Exact ridge,10,64514,8,cell094,cell088,1654528,1871945,4348340,374389,11.614497220805099,-1649745300,185354879,-8.900468705763068,True,True
+Audio,selected_R6_minus_selected_E6,Robust Frequent Directions ridge,100,Exact ridge,100,64613,4,cell155,cell149,1654954,1574856,-1001225,196857,-5.086052312084407,-894615300,93660911,-9.551639957890224,True,True
+Audio,selected_R6_minus_selected_E6,Robust Frequent Directions ridge,100,Exact ridge,100,64613,8,cell167,cell161,1803226,1693403,-10982300,1693403,-6.485343417957805,-20239556,2033603,-9.952560062116351,True,True
+Audio,selected_R6_minus_selected_E6,Robust Frequent Directions ridge,100,Exact ridge,100,64614,4,cell179,cell173,1654954,1564606,-4517400,782303,-5.774488912863686,-229060700,23361159,-9.805194168662608,True,True
+Audio,selected_R6_minus_selected_E6,Robust Frequent Directions ridge,100,Exact ridge,100,64614,8,cell191,cell185,1803226,1687253,-11597300,1687253,-6.873480147909057,-10236628,1015633,-10.079062023388369,True,True
+Audio,expanded_selected_E6_minus_old_selected_E10,Exact ridge,100,Exact ridge,10,64613,4,cell149,cell148,1574856,1574856,0,1,0.0,0,1,0.0,True,True
+Audio,expanded_selected_E6_minus_old_selected_E10,Exact ridge,100,Exact ridge,10,64613,8,cell161,cell160,1693403,1693403,0,1,0.0,0,1,0.0,True,True
+Audio,expanded_selected_E6_minus_old_selected_E10,Exact ridge,100,Exact ridge,10,64614,4,cell173,cell172,1564606,1564606,0,1,0.0,0,1,0.0,True,True
+Audio,expanded_selected_E6_minus_old_selected_E10,Exact ridge,100,Exact ridge,10,64614,8,cell185,cell184,1687253,1687253,0,1,0.0,0,1,0.0,True,True
+Audio,expanded_selected_R6_minus_old_selected_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,64613,4,cell155,cell154,1654954,1654954,0,1,0.0,0,1,0.0,True,True
+Audio,expanded_selected_R6_minus_old_selected_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,64613,8,cell167,cell166,1803226,1803226,0,1,0.0,0,1,0.0,True,True
+Audio,expanded_selected_R6_minus_old_selected_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,64614,4,cell179,cell178,1654954,1654954,0,1,0.0,0,1,0.0,True,True
+Audio,expanded_selected_R6_minus_old_selected_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,64614,8,cell191,cell190,1803226,1803226,0,1,0.0,0,1,0.0,True,True
+Audio,R100_minus_E100,Robust Frequent Directions ridge,100,Exact ridge,100,64613,4,cell155,cell149,1654954,1574856,-1001225,196857,-5.086052312084407,-894615300,93660911,-9.551639957890224,True,True
+Audio,R100_minus_E100,Robust Frequent Directions ridge,100,Exact ridge,100,64613,8,cell167,cell161,1803226,1693403,-10982300,1693403,-6.485343417957805,-20239556,2033603,-9.952560062116351,True,True
+Audio,R100_minus_E100,Robust Frequent Directions ridge,100,Exact ridge,100,64614,4,cell179,cell173,1654954,1564606,-4517400,782303,-5.774488912863686,-229060700,23361159,-9.805194168662608,True,True
+Audio,R100_minus_E100,Robust Frequent Directions ridge,100,Exact ridge,100,64614,8,cell191,cell185,1803226,1687253,-11597300,1687253,-6.873480147909057,-10236628,1015633,-10.079062023388369,True,True
+Audio,E100_minus_E10,Exact ridge,100,Exact ridge,10,64613,4,cell149,cell148,1574856,1574856,0,1,0.0,0,1,0.0,True,True
+Audio,E100_minus_E10,Exact ridge,100,Exact ridge,10,64613,8,cell161,cell160,1693403,1693403,0,1,0.0,0,1,0.0,True,True
+Audio,E100_minus_E10,Exact ridge,100,Exact ridge,10,64614,4,cell173,cell172,1564606,1564606,0,1,0.0,0,1,0.0,True,True
+Audio,E100_minus_E10,Exact ridge,100,Exact ridge,10,64614,8,cell185,cell184,1687253,1687253,0,1,0.0,0,1,0.0,True,True
+Audio,R100_minus_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,64613,4,cell155,cell154,1654954,1654954,0,1,0.0,0,1,0.0,True,True
+Audio,R100_minus_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,64613,8,cell167,cell166,1803226,1803226,0,1,0.0,0,1,0.0,True,True
+Audio,R100_minus_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,64614,4,cell179,cell178,1654954,1654954,0,1,0.0,0,1,0.0,True,True
+Audio,R100_minus_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,64614,8,cell191,cell190,1803226,1803226,0,1,0.0,0,1,0.0,True,True
+Audio,old_selected_R10_minus_old_selected_E10,Robust Frequent Directions ridge,10,Exact ridge,10,64613,4,cell154,cell148,1654954,1574856,-1001225,196857,-5.086052312084407,-894615300,93660911,-9.551639957890224,True,True
+Audio,old_selected_R10_minus_old_selected_E10,Robust Frequent Directions ridge,10,Exact ridge,10,64613,8,cell166,cell160,1803226,1693403,-10982300,1693403,-6.485343417957805,-20239556,2033603,-9.952560062116351,True,True
+Audio,old_selected_R10_minus_old_selected_E10,Robust Frequent Directions ridge,10,Exact ridge,10,64614,4,cell178,cell172,1654954,1564606,-4517400,782303,-5.774488912863686,-229060700,23361159,-9.805194168662608,True,True
+Audio,old_selected_R10_minus_old_selected_E10,Robust Frequent Directions ridge,10,Exact ridge,10,64614,8,cell190,cell184,1803226,1687253,-11597300,1687253,-6.873480147909057,-10236628,1015633,-10.079062023388369,True,True
+Text,selected_R6_minus_selected_E6,Robust Frequent Directions ridge,10,Exact ridge,10,64613,4,cell250,cell244,812713,958571,14585800,958571,15.216191601874039,22309850,12820129,1.740220398718297,True,True
+Text,selected_R6_minus_selected_E6,Robust Frequent Directions ridge,10,Exact ridge,10,64613,8,cell262,cell256,961801,1051284,2237075,262821,8.511781783038646,-156248100,58068341,-2.6907622520161203,True,True
+Text,selected_R6_minus_selected_E6,Robust Frequent Directions ridge,10,Exact ridge,10,64614,4,cell274,cell268,812713,950371,13765800,950371,14.484659148900798,59206900,50980191,1.1613706978853806,True,True
+Text,selected_R6_minus_selected_E6,Robust Frequent Directions ridge,10,Exact ridge,10,64614,8,cell286,cell280,961801,1042059,8025800,1042059,7.701867168749562,-87502800,28940411,-3.023550702165218,True,True
+Text,expanded_selected_E6_minus_old_selected_E10,Exact ridge,10,Exact ridge,10,64613,4,cell244,cell244,958571,958571,0,1,0.0,0,1,0.0,True,True
+Text,expanded_selected_E6_minus_old_selected_E10,Exact ridge,10,Exact ridge,10,64613,8,cell256,cell256,1051284,1051284,0,1,0.0,0,1,0.0,True,True
+Text,expanded_selected_E6_minus_old_selected_E10,Exact ridge,10,Exact ridge,10,64614,4,cell268,cell268,950371,950371,0,1,0.0,0,1,0.0,True,True
+Text,expanded_selected_E6_minus_old_selected_E10,Exact ridge,10,Exact ridge,10,64614,8,cell280,cell280,1042059,1042059,0,1,0.0,0,1,0.0,True,True
+Text,expanded_selected_R6_minus_old_selected_R10,Robust Frequent Directions ridge,10,Robust Frequent Directions ridge,10,64613,4,cell250,cell250,812713,812713,0,1,0.0,0,1,0.0,True,True
+Text,expanded_selected_R6_minus_old_selected_R10,Robust Frequent Directions ridge,10,Robust Frequent Directions ridge,10,64613,8,cell262,cell262,961801,961801,0,1,0.0,0,1,0.0,True,True
+Text,expanded_selected_R6_minus_old_selected_R10,Robust Frequent Directions ridge,10,Robust Frequent Directions ridge,10,64614,4,cell274,cell274,812713,812713,0,1,0.0,0,1,0.0,True,True
+Text,expanded_selected_R6_minus_old_selected_R10,Robust Frequent Directions ridge,10,Robust Frequent Directions ridge,10,64614,8,cell286,cell286,961801,961801,0,1,0.0,0,1,0.0,True,True
+Text,R100_minus_E100,Robust Frequent Directions ridge,100,Exact ridge,100,64613,4,cell251,cell245,812713,958571,14585800,958571,15.216191601874039,22309850,12820129,1.740220398718297,True,True
+Text,R100_minus_E100,Robust Frequent Directions ridge,100,Exact ridge,100,64613,8,cell263,cell257,961801,1051284,2237075,262821,8.511781783038646,-156248100,58068341,-2.6907622520161203,True,True
+Text,R100_minus_E100,Robust Frequent Directions ridge,100,Exact ridge,100,64614,4,cell275,cell269,812713,950371,13765800,950371,14.484659148900798,59206900,50980191,1.1613706978853806,True,True
+Text,R100_minus_E100,Robust Frequent Directions ridge,100,Exact ridge,100,64614,8,cell287,cell281,961801,1042059,8025800,1042059,7.701867168749562,-87502800,28940411,-3.023550702165218,True,True
+Text,E100_minus_E10,Exact ridge,100,Exact ridge,10,64613,4,cell245,cell244,958571,958571,0,1,0.0,0,1,0.0,True,True
+Text,E100_minus_E10,Exact ridge,100,Exact ridge,10,64613,8,cell257,cell256,1051284,1051284,0,1,0.0,0,1,0.0,True,True
+Text,E100_minus_E10,Exact ridge,100,Exact ridge,10,64614,4,cell269,cell268,950371,950371,0,1,0.0,0,1,0.0,True,True
+Text,E100_minus_E10,Exact ridge,100,Exact ridge,10,64614,8,cell281,cell280,1042059,1042059,0,1,0.0,0,1,0.0,True,True
+Text,R100_minus_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,64613,4,cell251,cell250,812713,812713,0,1,0.0,0,1,0.0,True,True
+Text,R100_minus_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,64613,8,cell263,cell262,961801,961801,0,1,0.0,0,1,0.0,True,True
+Text,R100_minus_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,64614,4,cell275,cell274,812713,812713,0,1,0.0,0,1,0.0,True,True
+Text,R100_minus_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,64614,8,cell287,cell286,961801,961801,0,1,0.0,0,1,0.0,True,True
+Text,old_selected_R10_minus_old_selected_E10,Robust Frequent Directions ridge,10,Exact ridge,10,64613,4,cell250,cell244,812713,958571,14585800,958571,15.216191601874039,22309850,12820129,1.740220398718297,True,True
+Text,old_selected_R10_minus_old_selected_E10,Robust Frequent Directions ridge,10,Exact ridge,10,64613,8,cell262,cell256,961801,1051284,2237075,262821,8.511781783038646,-156248100,58068341,-2.6907622520161203,True,True
+Text,old_selected_R10_minus_old_selected_E10,Robust Frequent Directions ridge,10,Exact ridge,10,64614,4,cell274,cell268,812713,950371,13765800,950371,14.484659148900798,59206900,50980191,1.1613706978853806,True,True
+Text,old_selected_R10_minus_old_selected_E10,Robust Frequent Directions ridge,10,Exact ridge,10,64614,8,cell286,cell280,961801,1042059,8025800,1042059,7.701867168749562,-87502800,28940411,-3.023550702165218,True,True

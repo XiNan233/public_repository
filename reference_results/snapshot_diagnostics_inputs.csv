@@ -1,0 +1,49 @@
+domain,seed,delay,pair_index,pair_id,base_lambda,width,active_classes,method,reported_checkpoint_bytes,reported_owner_bytes,reported_numeric_owner_bytes,completed_episode
+Image,64511,4,0,cifar100_dinov2__s64511__d4,100.0,128,80,Exact ridge,1743658,1751065,1740111,39
+Image,64511,4,0,cifar100_dinov2__s64511__d4,100.0,128,80,Robust Frequent Directions ridge,1443060,1451648,1439256,39
+Image,64511,8,1,cifar100_dinov2__s64511__d8,100.0,128,80,Exact ridge,1859608,1866824,1855870,39
+Image,64511,8,1,cifar100_dinov2__s64511__d8,100.0,128,80,Robust Frequent Directions ridge,1641851,1650432,1638040,39
+Image,64512,4,2,cifar100_dinov2__s64512__d4,100.0,128,80,Exact ridge,1766397,1773615,1762661,39
+Image,64512,4,2,cifar100_dinov2__s64512__d4,100.0,128,80,Robust Frequent Directions ridge,1443064,1451648,1439256,39
+Image,64512,8,3,cifar100_dinov2__s64512__d8,100.0,128,80,Exact ridge,1886265,1893474,1882520,39
+Image,64512,8,3,cifar100_dinov2__s64512__d8,100.0,128,80,Robust Frequent Directions ridge,1641862,1650432,1638040,39
+Image,64513,4,4,cifar100_dinov2__s64513__d4,100.0,128,80,Exact ridge,1762308,1769515,1758561,39
+Image,64513,4,4,cifar100_dinov2__s64513__d4,100.0,128,80,Robust Frequent Directions ridge,1443075,1451648,1439256,39
+Image,64513,8,5,cifar100_dinov2__s64513__d8,100.0,128,80,Exact ridge,1881149,1888349,1877395,39
+Image,64513,8,5,cifar100_dinov2__s64513__d8,100.0,128,80,Robust Frequent Directions ridge,1641868,1650432,1638040,39
+Image,64514,4,6,cifar100_dinov2__s64514__d4,100.0,128,80,Exact ridge,1745916,1753115,1742161,39
+Image,64514,4,6,cifar100_dinov2__s64514__d4,100.0,128,80,Robust Frequent Directions ridge,1443087,1451648,1439256,39
+Image,64514,8,7,cifar100_dinov2__s64514__d8,100.0,128,80,Exact ridge,1860659,1867849,1856895,39
+Image,64514,8,7,cifar100_dinov2__s64514__d8,100.0,128,80,Robust Frequent Directions ridge,1641877,1650432,1638040,39
+Audio,64611,4,8,esc50_ast__s64611__d4,100.0,128,39,Exact ridge,1565559,1572810,1561798,19
+Audio,64611,4,8,esc50_ast__s64611__d4,100.0,128,39,Robust Frequent Directions ridge,1642243,1650858,1638408,19
+Audio,64611,8,9,esc50_ast__s64611__d8,100.0,128,34,Exact ridge,1684106,1691357,1680345,19
+Audio,64611,8,9,esc50_ast__s64611__d8,100.0,128,34,Robust Frequent Directions ridge,1790515,1799130,1786680,19
+Audio,64612,4,10,esc50_ast__s64612__d4,100.0,128,37,Exact ridge,1561459,1568710,1557698,19
+Audio,64612,4,10,esc50_ast__s64612__d4,100.0,128,37,Robust Frequent Directions ridge,1642243,1650858,1638408,19
+Audio,64612,8,11,esc50_ast__s64612__d8,100.0,128,34,Exact ridge,1681031,1688282,1677270,19
+Audio,64612,8,11,esc50_ast__s64612__d8,100.0,128,34,Robust Frequent Directions ridge,1790515,1799130,1786680,19
+Audio,64613,4,12,esc50_ast__s64613__d4,100.0,128,39,Exact ridge,1563509,1570760,1559748,19
+Audio,64613,4,12,esc50_ast__s64613__d4,100.0,128,39,Robust Frequent Directions ridge,1642243,1650858,1638408,19
+Audio,64613,8,13,esc50_ast__s64613__d8,100.0,128,32,Exact ridge,1682056,1689307,1678295,19
+Audio,64613,8,13,esc50_ast__s64613__d8,100.0,128,32,Robust Frequent Directions ridge,1790515,1799130,1786680,19
+Audio,64614,4,14,esc50_ast__s64614__d4,100.0,128,36,Exact ridge,1553259,1560510,1549498,19
+Audio,64614,4,14,esc50_ast__s64614__d4,100.0,128,36,Robust Frequent Directions ridge,1642243,1650858,1638408,19
+Audio,64614,8,15,esc50_ast__s64614__d8,100.0,128,31,Exact ridge,1675906,1683157,1672145,19
+Audio,64614,8,15,esc50_ast__s64614__d8,100.0,128,31,Robust Frequent Directions ridge,1790515,1799130,1786680,19
+Text,64611,4,16,twenty_newsgroups_minilm__s64611__d4,100.0,128,16,Exact ridge,959530,966775,955748,19
+Text,64611,4,16,twenty_newsgroups_minilm__s64611__d4,100.0,128,16,Robust Frequent Directions ridge,799999,808617,796152,19
+Text,64611,8,17,twenty_newsgroups_minilm__s64611__d8,100.0,128,16,Exact ridge,1049168,1056413,1045386,19
+Text,64611,8,17,twenty_newsgroups_minilm__s64611__d8,100.0,128,16,Robust Frequent Directions ridge,949087,957705,945240,19
+Text,64612,4,18,twenty_newsgroups_minilm__s64612__d4,100.0,128,16,Exact ridge,936980,944225,933198,19
+Text,64612,4,18,twenty_newsgroups_minilm__s64612__d4,100.0,128,16,Robust Frequent Directions ridge,799999,808617,796152,19
+Text,64612,8,19,twenty_newsgroups_minilm__s64612__d8,100.0,128,16,Exact ridge,1027643,1034888,1023861,19
+Text,64612,8,19,twenty_newsgroups_minilm__s64612__d8,100.0,128,16,Robust Frequent Directions ridge,949087,957705,945240,19
+Text,64613,4,20,twenty_newsgroups_minilm__s64613__d4,100.0,128,16,Exact ridge,947230,954475,943448,19
+Text,64613,4,20,twenty_newsgroups_minilm__s64613__d4,100.0,128,16,Robust Frequent Directions ridge,799999,808617,796152,19
+Text,64613,8,21,twenty_newsgroups_minilm__s64613__d8,100.0,128,16,Exact ridge,1039943,1047188,1036161,19
+Text,64613,8,21,twenty_newsgroups_minilm__s64613__d8,100.0,128,16,Robust Frequent Directions ridge,949087,957705,945240,19
+Text,64614,4,22,twenty_newsgroups_minilm__s64614__d4,100.0,128,16,Exact ridge,939030,946275,935248,19
+Text,64614,4,22,twenty_newsgroups_minilm__s64614__d4,100.0,128,16,Robust Frequent Directions ridge,799999,808617,796152,19
+Text,64614,8,23,twenty_newsgroups_minilm__s64614__d8,100.0,128,16,Exact ridge,1030718,1037963,1026936,19
+Text,64614,8,23,twenty_newsgroups_minilm__s64614__d8,100.0,128,16,Robust Frequent Directions ridge,949089,957705,945240,19

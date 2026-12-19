@@ -1,0 +1,361 @@
+fitting_condition,readout,evaluation_population,endpoint,evaluation_mean_percent
+Original fitting rows,Exact ridge (base 10),Original evaluation rows,heldout/arriving_class_f1,15.218471512938393
+Original fitting rows,Exact ridge (base 10),Original evaluation rows,heldout/new_accuracy,39.14420995670996
+Original fitting rows,Exact ridge (base 10),Original evaluation rows,heldout/old_accuracy,42.109375
+Original fitting rows,Exact ridge (base 10),Original evaluation rows,heldout/old_class_f1,31.600629428900543
+Original fitting rows,Exact ridge (base 10),Original evaluation rows,heldout/open_world_f1,32.32235675679699
+Original fitting rows,Exact ridge (base 10),Original evaluation rows,heldout/permanent_unknown_false_accept_rate,65.0390625
+Original fitting rows,Exact ridge (base 10),Original evaluation rows,heldout/unknown_auroc,71.43903031308427
+Original fitting rows,Exact ridge (base 10),Original evaluation rows,primary,15.364583333333334
+Original fitting rows,Exact ridge (base 10),Original evaluation rows,stream/arriving_class_f1,16.71331879458769
+Original fitting rows,Exact ridge (base 10),Original evaluation rows,stream/new_accuracy,41.730609668109665
+Original fitting rows,Exact ridge (base 10),Original evaluation rows,stream/old_accuracy,46.458333333333336
+Original fitting rows,Exact ridge (base 10),Original evaluation rows,stream/old_class_f1,33.74902998331656
+Original fitting rows,Exact ridge (base 10),Original evaluation rows,stream/open_world_f1,33.99589993940165
+Original fitting rows,Exact ridge (base 10),Original evaluation rows,stream/permanent_unknown_false_accept_rate,62.34375
+Original fitting rows,Exact ridge (base 10),Original evaluation rows,stream/unknown_auroc,70.29606523877358
+Original fitting rows,Exact ridge (base 10),Exclude processed-blank evaluation rows,heldout/arriving_class_f1,15.188705733599805
+Original fitting rows,Exact ridge (base 10),Exclude processed-blank evaluation rows,heldout/new_accuracy,39.307022763258665
+Original fitting rows,Exact ridge (base 10),Exclude processed-blank evaluation rows,heldout/old_accuracy,44.14224137931034
+Original fitting rows,Exact ridge (base 10),Exclude processed-blank evaluation rows,heldout/old_class_f1,31.988995624565497
+Original fitting rows,Exact ridge (base 10),Exclude processed-blank evaluation rows,heldout/open_world_f1,32.35956052685838
+Original fitting rows,Exact ridge (base 10),Exclude processed-blank evaluation rows,heldout/permanent_unknown_false_accept_rate,64.46698588709677
+Original fitting rows,Exact ridge (base 10),Exclude processed-blank evaluation rows,heldout/unknown_auroc,71.45918582573142
+Original fitting rows,Exact ridge (base 10),Exclude processed-blank evaluation rows,primary,15.123801256613756
+Original fitting rows,Exact ridge (base 10),Exclude processed-blank evaluation rows,stream/arriving_class_f1,16.71331879458769
+Original fitting rows,Exact ridge (base 10),Exclude processed-blank evaluation rows,stream/new_accuracy,41.730609668109665
+Original fitting rows,Exact ridge (base 10),Exclude processed-blank evaluation rows,stream/old_accuracy,46.458333333333336
+Original fitting rows,Exact ridge (base 10),Exclude processed-blank evaluation rows,stream/old_class_f1,33.74902998331656
+Original fitting rows,Exact ridge (base 10),Exclude processed-blank evaluation rows,stream/open_world_f1,33.99589993940165
+Original fitting rows,Exact ridge (base 10),Exclude processed-blank evaluation rows,stream/permanent_unknown_false_accept_rate,62.34375
+Original fitting rows,Exact ridge (base 10),Exclude processed-blank evaluation rows,stream/unknown_auroc,70.29606523877358
+Original fitting rows,Exact ridge (base 10),Exclude cross-split-contact evaluation rows,heldout/arriving_class_f1,15.28314379040751
+Original fitting rows,Exact ridge (base 10),Exclude cross-split-contact evaluation rows,heldout/new_accuracy,39.36096963124427
+Original fitting rows,Exact ridge (base 10),Exclude cross-split-contact evaluation rows,heldout/old_accuracy,42.109375
+Original fitting rows,Exact ridge (base 10),Exclude cross-split-contact evaluation rows,heldout/old_class_f1,31.652403845126475
+Original fitting rows,Exact ridge (base 10),Exclude cross-split-contact evaluation rows,heldout/open_world_f1,32.39901076502275
+Original fitting rows,Exact ridge (base 10),Exclude cross-split-contact evaluation rows,heldout/permanent_unknown_false_accept_rate,65.0390625
+Original fitting rows,Exact ridge (base 10),Exclude cross-split-contact evaluation rows,heldout/unknown_auroc,71.6358028483684
+Original fitting rows,Exact ridge (base 10),Exclude cross-split-contact evaluation rows,primary,15.48859126984127
+Original fitting rows,Exact ridge (base 10),Exclude cross-split-contact evaluation rows,stream/arriving_class_f1,16.71331879458769
+Original fitting rows,Exact ridge (base 10),Exclude cross-split-contact evaluation rows,stream/new_accuracy,41.730609668109665
+Original fitting rows,Exact ridge (base 10),Exclude cross-split-contact evaluation rows,stream/old_accuracy,46.458333333333336
+Original fitting rows,Exact ridge (base 10),Exclude cross-split-contact evaluation rows,stream/old_class_f1,33.74902998331656
+Original fitting rows,Exact ridge (base 10),Exclude cross-split-contact evaluation rows,stream/open_world_f1,33.99589993940165
+Original fitting rows,Exact ridge (base 10),Exclude cross-split-contact evaluation rows,stream/permanent_unknown_false_accept_rate,62.34375
+Original fitting rows,Exact ridge (base 10),Exclude cross-split-contact evaluation rows,stream/unknown_auroc,70.29606523877358
+Original fitting rows,Exact ridge (base 10),Exclude blank or cross-split-contact evaluation rows,heldout/arriving_class_f1,15.253378011068921
+Original fitting rows,Exact ridge (base 10),Exclude blank or cross-split-contact evaluation rows,heldout/new_accuracy,39.538420009330146
+Original fitting rows,Exact ridge (base 10),Exclude blank or cross-split-contact evaluation rows,heldout/old_accuracy,44.14224137931034
+Original fitting rows,Exact ridge (base 10),Exclude blank or cross-split-contact evaluation rows,heldout/old_class_f1,32.047793667193005
+Original fitting rows,Exact ridge (base 10),Exclude blank or cross-split-contact evaluation rows,heldout/open_world_f1,32.44106318117003
+Original fitting rows,Exact ridge (base 10),Exclude blank or cross-split-contact evaluation rows,heldout/permanent_unknown_false_accept_rate,64.46698588709677
+Original fitting rows,Exact ridge (base 10),Exclude blank or cross-split-contact evaluation rows,heldout/unknown_auroc,71.66088396267934
+Original fitting rows,Exact ridge (base 10),Exclude blank or cross-split-contact evaluation rows,primary,15.247809193121693
+Original fitting rows,Exact ridge (base 10),Exclude blank or cross-split-contact evaluation rows,stream/arriving_class_f1,16.71331879458769
+Original fitting rows,Exact ridge (base 10),Exclude blank or cross-split-contact evaluation rows,stream/new_accuracy,41.730609668109665
+Original fitting rows,Exact ridge (base 10),Exclude blank or cross-split-contact evaluation rows,stream/old_accuracy,46.458333333333336
+Original fitting rows,Exact ridge (base 10),Exclude blank or cross-split-contact evaluation rows,stream/old_class_f1,33.74902998331656
+Original fitting rows,Exact ridge (base 10),Exclude blank or cross-split-contact evaluation rows,stream/open_world_f1,33.99589993940165
+Original fitting rows,Exact ridge (base 10),Exclude blank or cross-split-contact evaluation rows,stream/permanent_unknown_false_accept_rate,62.34375
+Original fitting rows,Exact ridge (base 10),Exclude blank or cross-split-contact evaluation rows,stream/unknown_auroc,70.29606523877358
+Original fitting rows,Correction-matched exact ridge (base 10),Original evaluation rows,heldout/arriving_class_f1,14.699756519438996
+Original fitting rows,Correction-matched exact ridge (base 10),Original evaluation rows,heldout/new_accuracy,39.40239448051948
+Original fitting rows,Correction-matched exact ridge (base 10),Original evaluation rows,heldout/old_accuracy,40.4296875
+Original fitting rows,Correction-matched exact ridge (base 10),Original evaluation rows,heldout/old_class_f1,31.18296850575453
+Original fitting rows,Correction-matched exact ridge (base 10),Original evaluation rows,heldout/open_world_f1,31.87184975771268
+Original fitting rows,Correction-matched exact ridge (base 10),Original evaluation rows,heldout/permanent_unknown_false_accept_rate,65.0390625
+Original fitting rows,Correction-matched exact ridge (base 10),Original evaluation rows,heldout/unknown_auroc,71.43903031308427
+Original fitting rows,Correction-matched exact ridge (base 10),Original evaluation rows,primary,15.711805555555555
+Original fitting rows,Correction-matched exact ridge (base 10),Original evaluation rows,stream/arriving_class_f1,16.32710071589225
+Original fitting rows,Correction-matched exact ridge (base 10),Original evaluation rows,stream/new_accuracy,42.83482142857143
+Original fitting rows,Correction-matched exact ridge (base 10),Original evaluation rows,stream/old_accuracy,43.75
+Original fitting rows,Correction-matched exact ridge (base 10),Original evaluation rows,stream/old_class_f1,32.94774074089547
+Original fitting rows,Correction-matched exact ridge (base 10),Original evaluation rows,stream/open_world_f1,33.570145003874856
+Original fitting rows,Correction-matched exact ridge (base 10),Original evaluation rows,stream/permanent_unknown_false_accept_rate,62.34375
+Original fitting rows,Correction-matched exact ridge (base 10),Original evaluation rows,stream/unknown_auroc,70.29606523877358
+Original fitting rows,Correction-matched exact ridge (base 10),Exclude processed-blank evaluation rows,heldout/arriving_class_f1,14.69899153030222
+Original fitting rows,Correction-matched exact ridge (base 10),Exclude processed-blank evaluation rows,heldout/new_accuracy,39.60864060475597
+Original fitting rows,Correction-matched exact ridge (base 10),Exclude processed-blank evaluation rows,heldout/old_accuracy,42.30603448275862
+Original fitting rows,Correction-matched exact ridge (base 10),Exclude processed-blank evaluation rows,heldout/old_class_f1,31.607163857712735
+Original fitting rows,Correction-matched exact ridge (base 10),Exclude processed-blank evaluation rows,heldout/open_world_f1,31.941442916223053
+Original fitting rows,Correction-matched exact ridge (base 10),Exclude processed-blank evaluation rows,heldout/permanent_unknown_false_accept_rate,64.46698588709677
+Original fitting rows,Correction-matched exact ridge (base 10),Exclude processed-blank evaluation rows,heldout/unknown_auroc,71.45918582573142
+Original fitting rows,Correction-matched exact ridge (base 10),Exclude processed-blank evaluation rows,primary,15.520626653439153
+Original fitting rows,Correction-matched exact ridge (base 10),Exclude processed-blank evaluation rows,stream/arriving_class_f1,16.32710071589225
+Original fitting rows,Correction-matched exact ridge (base 10),Exclude processed-blank evaluation rows,stream/new_accuracy,42.83482142857143
+Original fitting rows,Correction-matched exact ridge (base 10),Exclude processed-blank evaluation rows,stream/old_accuracy,43.75
+Original fitting rows,Correction-matched exact ridge (base 10),Exclude processed-blank evaluation rows,stream/old_class_f1,32.94774074089547
+Original fitting rows,Correction-matched exact ridge (base 10),Exclude processed-blank evaluation rows,stream/open_world_f1,33.570145003874856
+Original fitting rows,Correction-matched exact ridge (base 10),Exclude processed-blank evaluation rows,stream/permanent_unknown_false_accept_rate,62.34375
+Original fitting rows,Correction-matched exact ridge (base 10),Exclude processed-blank evaluation rows,stream/unknown_auroc,70.29606523877358
+Original fitting rows,Correction-matched exact ridge (base 10),Exclude cross-split-contact evaluation rows,heldout/arriving_class_f1,14.792193701019364
+Original fitting rows,Correction-matched exact ridge (base 10),Exclude cross-split-contact evaluation rows,heldout/new_accuracy,39.67213523081456
+Original fitting rows,Correction-matched exact ridge (base 10),Exclude cross-split-contact evaluation rows,heldout/old_accuracy,40.4296875
+Original fitting rows,Correction-matched exact ridge (base 10),Exclude cross-split-contact evaluation rows,heldout/old_class_f1,31.234849789649033
+Original fitting rows,Correction-matched exact ridge (base 10),Exclude cross-split-contact evaluation rows,heldout/open_world_f1,31.970353670230704
+Original fitting rows,Correction-matched exact ridge (base 10),Exclude cross-split-contact evaluation rows,heldout/permanent_unknown_false_accept_rate,65.0390625
+Original fitting rows,Correction-matched exact ridge (base 10),Exclude cross-split-contact evaluation rows,heldout/unknown_auroc,71.6358028483684
+Original fitting rows,Correction-matched exact ridge (base 10),Exclude cross-split-contact evaluation rows,primary,15.860615079365079
+Original fitting rows,Correction-matched exact ridge (base 10),Exclude cross-split-contact evaluation rows,stream/arriving_class_f1,16.32710071589225
+Original fitting rows,Correction-matched exact ridge (base 10),Exclude cross-split-contact evaluation rows,stream/new_accuracy,42.83482142857143
+Original fitting rows,Correction-matched exact ridge (base 10),Exclude cross-split-contact evaluation rows,stream/old_accuracy,43.75
+Original fitting rows,Correction-matched exact ridge (base 10),Exclude cross-split-contact evaluation rows,stream/old_class_f1,32.94774074089547
+Original fitting rows,Correction-matched exact ridge (base 10),Exclude cross-split-contact evaluation rows,stream/open_world_f1,33.570145003874856
+Original fitting rows,Correction-matched exact ridge (base 10),Exclude cross-split-contact evaluation rows,stream/permanent_unknown_false_accept_rate,62.34375
+Original fitting rows,Correction-matched exact ridge (base 10),Exclude cross-split-contact evaluation rows,stream/unknown_auroc,70.29606523877358
+Original fitting rows,Correction-matched exact ridge (base 10),Exclude blank or cross-split-contact evaluation rows,heldout/arriving_class_f1,14.791428711882588
+Original fitting rows,Correction-matched exact ridge (base 10),Exclude blank or cross-split-contact evaluation rows,heldout/new_accuracy,39.8957981342774
+Original fitting rows,Correction-matched exact ridge (base 10),Exclude blank or cross-split-contact evaluation rows,heldout/old_accuracy,42.30603448275862
+Original fitting rows,Correction-matched exact ridge (base 10),Exclude blank or cross-split-contact evaluation rows,heldout/old_class_f1,31.666376923551244
+Original fitting rows,Correction-matched exact ridge (base 10),Exclude blank or cross-split-contact evaluation rows,heldout/open_world_f1,32.044951235534064
+Original fitting rows,Correction-matched exact ridge (base 10),Exclude blank or cross-split-contact evaluation rows,heldout/permanent_unknown_false_accept_rate,64.46698588709677
+Original fitting rows,Correction-matched exact ridge (base 10),Exclude blank or cross-split-contact evaluation rows,heldout/unknown_auroc,71.66088396267934
+Original fitting rows,Correction-matched exact ridge (base 10),Exclude blank or cross-split-contact evaluation rows,primary,15.669436177248677
+Original fitting rows,Correction-matched exact ridge (base 10),Exclude blank or cross-split-contact evaluation rows,stream/arriving_class_f1,16.32710071589225
+Original fitting rows,Correction-matched exact ridge (base 10),Exclude blank or cross-split-contact evaluation rows,stream/new_accuracy,42.83482142857143
+Original fitting rows,Correction-matched exact ridge (base 10),Exclude blank or cross-split-contact evaluation rows,stream/old_accuracy,43.75
+Original fitting rows,Correction-matched exact ridge (base 10),Exclude blank or cross-split-contact evaluation rows,stream/old_class_f1,32.94774074089547
+Original fitting rows,Correction-matched exact ridge (base 10),Exclude blank or cross-split-contact evaluation rows,stream/open_world_f1,33.570145003874856
+Original fitting rows,Correction-matched exact ridge (base 10),Exclude blank or cross-split-contact evaluation rows,stream/permanent_unknown_false_accept_rate,62.34375
+Original fitting rows,Correction-matched exact ridge (base 10),Exclude blank or cross-split-contact evaluation rows,stream/unknown_auroc,70.29606523877358
+Original fitting rows,Class-mean readout,Original evaluation rows,heldout/arriving_class_f1,9.32365907242803
+Original fitting rows,Class-mean readout,Original evaluation rows,heldout/new_accuracy,34.012175324675326
+Original fitting rows,Class-mean readout,Original evaluation rows,heldout/old_accuracy,25.6640625
+Original fitting rows,Class-mean readout,Original evaluation rows,heldout/old_class_f1,20.391722156655593
+Original fitting rows,Class-mean readout,Original evaluation rows,heldout/open_world_f1,25.56860527374889
+Original fitting rows,Class-mean readout,Original evaluation rows,heldout/permanent_unknown_false_accept_rate,65.0390625
+Original fitting rows,Class-mean readout,Original evaluation rows,heldout/unknown_auroc,71.43903031308427
+Original fitting rows,Class-mean readout,Original evaluation rows,primary,12.08767361111111
+Original fitting rows,Class-mean readout,Original evaluation rows,stream/arriving_class_f1,9.354241801070659
+Original fitting rows,Class-mean readout,Original evaluation rows,stream/new_accuracy,33.03210678210678
+Original fitting rows,Class-mean readout,Original evaluation rows,stream/old_accuracy,23.333333333333332
+Original fitting rows,Class-mean readout,Original evaluation rows,stream/old_class_f1,18.3034340450145
+Original fitting rows,Class-mean readout,Original evaluation rows,stream/open_world_f1,24.21708730060758
+Original fitting rows,Class-mean readout,Original evaluation rows,stream/permanent_unknown_false_accept_rate,62.34375
+Original fitting rows,Class-mean readout,Original evaluation rows,stream/unknown_auroc,70.29606523877358
+Original fitting rows,Class-mean readout,Exclude processed-blank evaluation rows,heldout/arriving_class_f1,9.510627653359798
+Original fitting rows,Class-mean readout,Exclude processed-blank evaluation rows,heldout/new_accuracy,34.27554944833468
+Original fitting rows,Class-mean readout,Exclude processed-blank evaluation rows,heldout/old_accuracy,26.099137931034484
+Original fitting rows,Class-mean readout,Exclude processed-blank evaluation rows,heldout/old_class_f1,20.304820922981772
+Original fitting rows,Class-mean readout,Exclude processed-blank evaluation rows,heldout/open_world_f1,25.65513204260766
+Original fitting rows,Class-mean readout,Exclude processed-blank evaluation rows,heldout/permanent_unknown_false_accept_rate,64.46698588709677
+Original fitting rows,Class-mean readout,Exclude processed-blank evaluation rows,heldout/unknown_auroc,71.45918582573142
+Original fitting rows,Class-mean readout,Exclude processed-blank evaluation rows,primary,12.085606812169312
+Original fitting rows,Class-mean readout,Exclude processed-blank evaluation rows,stream/arriving_class_f1,9.354241801070659
+Original fitting rows,Class-mean readout,Exclude processed-blank evaluation rows,stream/new_accuracy,33.03210678210678
+Original fitting rows,Class-mean readout,Exclude processed-blank evaluation rows,stream/old_accuracy,23.333333333333332
+Original fitting rows,Class-mean readout,Exclude processed-blank evaluation rows,stream/old_class_f1,18.3034340450145
+Original fitting rows,Class-mean readout,Exclude processed-blank evaluation rows,stream/open_world_f1,24.21708730060758
+Original fitting rows,Class-mean readout,Exclude processed-blank evaluation rows,stream/permanent_unknown_false_accept_rate,62.34375
+Original fitting rows,Class-mean readout,Exclude processed-blank evaluation rows,stream/unknown_auroc,70.29606523877358
+Original fitting rows,Class-mean readout,Exclude cross-split-contact evaluation rows,heldout/arriving_class_f1,9.352558265246657
+Original fitting rows,Class-mean readout,Exclude cross-split-contact evaluation rows,heldout/new_accuracy,34.48365156220985
+Original fitting rows,Class-mean readout,Exclude cross-split-contact evaluation rows,heldout/old_accuracy,25.6640625
+Original fitting rows,Class-mean readout,Exclude cross-split-contact evaluation rows,heldout/old_class_f1,20.414138246107896
+Original fitting rows,Class-mean readout,Exclude cross-split-contact evaluation rows,heldout/open_world_f1,25.613040056830496
+Original fitting rows,Class-mean readout,Exclude cross-split-contact evaluation rows,heldout/permanent_unknown_false_accept_rate,65.0390625
+Original fitting rows,Class-mean readout,Exclude cross-split-contact evaluation rows,heldout/unknown_auroc,71.6358028483684
+Original fitting rows,Class-mean readout,Exclude cross-split-contact evaluation rows,primary,12.137276785714286
+Original fitting rows,Class-mean readout,Exclude cross-split-contact evaluation rows,stream/arriving_class_f1,9.354241801070659
+Original fitting rows,Class-mean readout,Exclude cross-split-contact evaluation rows,stream/new_accuracy,33.03210678210678
+Original fitting rows,Class-mean readout,Exclude cross-split-contact evaluation rows,stream/old_accuracy,23.333333333333332
+Original fitting rows,Class-mean readout,Exclude cross-split-contact evaluation rows,stream/old_class_f1,18.3034340450145
+Original fitting rows,Class-mean readout,Exclude cross-split-contact evaluation rows,stream/open_world_f1,24.21708730060758
+Original fitting rows,Class-mean readout,Exclude cross-split-contact evaluation rows,stream/permanent_unknown_false_accept_rate,62.34375
+Original fitting rows,Class-mean readout,Exclude cross-split-contact evaluation rows,stream/unknown_auroc,70.29606523877358
+Original fitting rows,Class-mean readout,Exclude blank or cross-split-contact evaluation rows,heldout/arriving_class_f1,9.53978597536662
+Original fitting rows,Class-mean readout,Exclude blank or cross-split-contact evaluation rows,heldout/new_accuracy,34.76842252240395
+Original fitting rows,Class-mean readout,Exclude blank or cross-split-contact evaluation rows,heldout/old_accuracy,26.099137931034484
+Original fitting rows,Class-mean readout,Exclude blank or cross-split-contact evaluation rows,heldout/old_class_f1,20.33314976518941
+Original fitting rows,Class-mean readout,Exclude blank or cross-split-contact evaluation rows,heldout/open_world_f1,25.705110555549545
+Original fitting rows,Class-mean readout,Exclude blank or cross-split-contact evaluation rows,heldout/permanent_unknown_false_accept_rate,64.46698588709677
+Original fitting rows,Class-mean readout,Exclude blank or cross-split-contact evaluation rows,heldout/unknown_auroc,71.66088396267934
+Original fitting rows,Class-mean readout,Exclude blank or cross-split-contact evaluation rows,primary,12.135209986772487
+Original fitting rows,Class-mean readout,Exclude blank or cross-split-contact evaluation rows,stream/arriving_class_f1,9.354241801070659
+Original fitting rows,Class-mean readout,Exclude blank or cross-split-contact evaluation rows,stream/new_accuracy,33.03210678210678
+Original fitting rows,Class-mean readout,Exclude blank or cross-split-contact evaluation rows,stream/old_accuracy,23.333333333333332
+Original fitting rows,Class-mean readout,Exclude blank or cross-split-contact evaluation rows,stream/old_class_f1,18.3034340450145
+Original fitting rows,Class-mean readout,Exclude blank or cross-split-contact evaluation rows,stream/open_world_f1,24.21708730060758
+Original fitting rows,Class-mean readout,Exclude blank or cross-split-contact evaluation rows,stream/permanent_unknown_false_accept_rate,62.34375
+Original fitting rows,Class-mean readout,Exclude blank or cross-split-contact evaluation rows,stream/unknown_auroc,70.29606523877358
+Processed-blank rows excluded from readout fitting,Exact ridge (base 10),Original evaluation rows,heldout/arriving_class_f1,14.566798573554193
+Processed-blank rows excluded from readout fitting,Exact ridge (base 10),Original evaluation rows,heldout/new_accuracy,39.06507034632035
+Processed-blank rows excluded from readout fitting,Exact ridge (base 10),Original evaluation rows,heldout/old_accuracy,42.6171875
+Processed-blank rows excluded from readout fitting,Exact ridge (base 10),Original evaluation rows,heldout/old_class_f1,31.94800569286116
+Processed-blank rows excluded from readout fitting,Exact ridge (base 10),Original evaluation rows,heldout/open_world_f1,32.04916487501152
+Processed-blank rows excluded from readout fitting,Exact ridge (base 10),Original evaluation rows,heldout/permanent_unknown_false_accept_rate,65.0390625
+Processed-blank rows excluded from readout fitting,Exact ridge (base 10),Original evaluation rows,heldout/unknown_auroc,71.43903031308427
+Processed-blank rows excluded from readout fitting,Exact ridge (base 10),Original evaluation rows,primary,14.86545138888889
+Processed-blank rows excluded from readout fitting,Exact ridge (base 10),Original evaluation rows,stream/arriving_class_f1,16.801036793857186
+Processed-blank rows excluded from readout fitting,Exact ridge (base 10),Original evaluation rows,stream/new_accuracy,42.44083694083694
+Processed-blank rows excluded from readout fitting,Exact ridge (base 10),Original evaluation rows,stream/old_accuracy,46.5625
+Processed-blank rows excluded from readout fitting,Exact ridge (base 10),Original evaluation rows,stream/old_class_f1,33.434836441787496
+Processed-blank rows excluded from readout fitting,Exact ridge (base 10),Original evaluation rows,stream/open_world_f1,34.008426861080665
+Processed-blank rows excluded from readout fitting,Exact ridge (base 10),Original evaluation rows,stream/permanent_unknown_false_accept_rate,62.34375
+Processed-blank rows excluded from readout fitting,Exact ridge (base 10),Original evaluation rows,stream/unknown_auroc,70.29606523877358
+Processed-blank rows excluded from readout fitting,Exact ridge (base 10),Exclude processed-blank evaluation rows,heldout/arriving_class_f1,14.910700176833695
+Processed-blank rows excluded from readout fitting,Exact ridge (base 10),Exclude processed-blank evaluation rows,heldout/new_accuracy,39.40046450283985
+Processed-blank rows excluded from readout fitting,Exact ridge (base 10),Exclude processed-blank evaluation rows,heldout/old_accuracy,44.679597701149426
+Processed-blank rows excluded from readout fitting,Exact ridge (base 10),Exclude processed-blank evaluation rows,heldout/old_class_f1,32.28859691231952
+Processed-blank rows excluded from readout fitting,Exact ridge (base 10),Exclude processed-blank evaluation rows,heldout/open_world_f1,32.29966934303943
+Processed-blank rows excluded from readout fitting,Exact ridge (base 10),Exclude processed-blank evaluation rows,heldout/permanent_unknown_false_accept_rate,64.46698588709677
+Processed-blank rows excluded from readout fitting,Exact ridge (base 10),Exclude processed-blank evaluation rows,heldout/unknown_auroc,71.45918582573142
+Processed-blank rows excluded from readout fitting,Exact ridge (base 10),Exclude processed-blank evaluation rows,primary,14.983258928571429
+Processed-blank rows excluded from readout fitting,Exact ridge (base 10),Exclude processed-blank evaluation rows,stream/arriving_class_f1,16.801036793857186
+Processed-blank rows excluded from readout fitting,Exact ridge (base 10),Exclude processed-blank evaluation rows,stream/new_accuracy,42.44083694083694
+Processed-blank rows excluded from readout fitting,Exact ridge (base 10),Exclude processed-blank evaluation rows,stream/old_accuracy,46.5625
+Processed-blank rows excluded from readout fitting,Exact ridge (base 10),Exclude processed-blank evaluation rows,stream/old_class_f1,33.434836441787496
+Processed-blank rows excluded from readout fitting,Exact ridge (base 10),Exclude processed-blank evaluation rows,stream/open_world_f1,34.008426861080665
+Processed-blank rows excluded from readout fitting,Exact ridge (base 10),Exclude processed-blank evaluation rows,stream/permanent_unknown_false_accept_rate,62.34375
+Processed-blank rows excluded from readout fitting,Exact ridge (base 10),Exclude processed-blank evaluation rows,stream/unknown_auroc,70.29606523877358
+Processed-blank rows excluded from readout fitting,Exact ridge (base 10),Exclude cross-split-contact evaluation rows,heldout/arriving_class_f1,14.649133163785969
+Processed-blank rows excluded from readout fitting,Exact ridge (base 10),Exclude cross-split-contact evaluation rows,heldout/new_accuracy,39.233236003169004
+Processed-blank rows excluded from readout fitting,Exact ridge (base 10),Exclude cross-split-contact evaluation rows,heldout/old_accuracy,42.6171875
+Processed-blank rows excluded from readout fitting,Exact ridge (base 10),Exclude cross-split-contact evaluation rows,heldout/old_class_f1,32.00451106779388
+Processed-blank rows excluded from readout fitting,Exact ridge (base 10),Exclude cross-split-contact evaluation rows,heldout/open_world_f1,32.14328192593463
+Processed-blank rows excluded from readout fitting,Exact ridge (base 10),Exclude cross-split-contact evaluation rows,heldout/permanent_unknown_false_accept_rate,65.0390625
+Processed-blank rows excluded from readout fitting,Exact ridge (base 10),Exclude cross-split-contact evaluation rows,heldout/unknown_auroc,71.6358028483684
+Processed-blank rows excluded from readout fitting,Exact ridge (base 10),Exclude cross-split-contact evaluation rows,primary,15.008060515873016
+Processed-blank rows excluded from readout fitting,Exact ridge (base 10),Exclude cross-split-contact evaluation rows,stream/arriving_class_f1,16.801036793857186
+Processed-blank rows excluded from readout fitting,Exact ridge (base 10),Exclude cross-split-contact evaluation rows,stream/new_accuracy,42.44083694083694
+Processed-blank rows excluded from readout fitting,Exact ridge (base 10),Exclude cross-split-contact evaluation rows,stream/old_accuracy,46.5625
+Processed-blank rows excluded from readout fitting,Exact ridge (base 10),Exclude cross-split-contact evaluation rows,stream/old_class_f1,33.434836441787496
+Processed-blank rows excluded from readout fitting,Exact ridge (base 10),Exclude cross-split-contact evaluation rows,stream/open_world_f1,34.008426861080665
+Processed-blank rows excluded from readout fitting,Exact ridge (base 10),Exclude cross-split-contact evaluation rows,stream/permanent_unknown_false_accept_rate,62.34375
+Processed-blank rows excluded from readout fitting,Exact ridge (base 10),Exclude cross-split-contact evaluation rows,stream/unknown_auroc,70.29606523877358
+Processed-blank rows excluded from readout fitting,Exact ridge (base 10),Exclude blank or cross-split-contact evaluation rows,heldout/arriving_class_f1,14.995222175889875
+Processed-blank rows excluded from readout fitting,Exact ridge (base 10),Exclude blank or cross-split-contact evaluation rows,heldout/new_accuracy,39.575278154347686
+Processed-blank rows excluded from readout fitting,Exact ridge (base 10),Exclude blank or cross-split-contact evaluation rows,heldout/old_accuracy,44.679597701149426
+Processed-blank rows excluded from readout fitting,Exact ridge (base 10),Exclude blank or cross-split-contact evaluation rows,heldout/old_class_f1,32.34971657015726
+Processed-blank rows excluded from readout fitting,Exact ridge (base 10),Exclude blank or cross-split-contact evaluation rows,heldout/open_world_f1,32.39913011601582
+Processed-blank rows excluded from readout fitting,Exact ridge (base 10),Exclude blank or cross-split-contact evaluation rows,heldout/permanent_unknown_false_accept_rate,64.46698588709677
+Processed-blank rows excluded from readout fitting,Exact ridge (base 10),Exclude blank or cross-split-contact evaluation rows,heldout/unknown_auroc,71.66088396267934
+Processed-blank rows excluded from readout fitting,Exact ridge (base 10),Exclude blank or cross-split-contact evaluation rows,primary,15.125868055555555
+Processed-blank rows excluded from readout fitting,Exact ridge (base 10),Exclude blank or cross-split-contact evaluation rows,stream/arriving_class_f1,16.801036793857186
+Processed-blank rows excluded from readout fitting,Exact ridge (base 10),Exclude blank or cross-split-contact evaluation rows,stream/new_accuracy,42.44083694083694
+Processed-blank rows excluded from readout fitting,Exact ridge (base 10),Exclude blank or cross-split-contact evaluation rows,stream/old_accuracy,46.5625
+Processed-blank rows excluded from readout fitting,Exact ridge (base 10),Exclude blank or cross-split-contact evaluation rows,stream/old_class_f1,33.434836441787496
+Processed-blank rows excluded from readout fitting,Exact ridge (base 10),Exclude blank or cross-split-contact evaluation rows,stream/open_world_f1,34.008426861080665
+Processed-blank rows excluded from readout fitting,Exact ridge (base 10),Exclude blank or cross-split-contact evaluation rows,stream/permanent_unknown_false_accept_rate,62.34375
+Processed-blank rows excluded from readout fitting,Exact ridge (base 10),Exclude blank or cross-split-contact evaluation rows,stream/unknown_auroc,70.29606523877358
+Processed-blank rows excluded from readout fitting,Correction-matched exact ridge (base 10),Original evaluation rows,heldout/arriving_class_f1,14.27883164573836
+Processed-blank rows excluded from readout fitting,Correction-matched exact ridge (base 10),Original evaluation rows,heldout/new_accuracy,39.49107142857143
+Processed-blank rows excluded from readout fitting,Correction-matched exact ridge (base 10),Original evaluation rows,heldout/old_accuracy,40.9765625
+Processed-blank rows excluded from readout fitting,Correction-matched exact ridge (base 10),Original evaluation rows,heldout/old_class_f1,31.438197223201534
+Processed-blank rows excluded from readout fitting,Correction-matched exact ridge (base 10),Original evaluation rows,heldout/open_world_f1,31.698793548826792
+Processed-blank rows excluded from readout fitting,Correction-matched exact ridge (base 10),Original evaluation rows,heldout/permanent_unknown_false_accept_rate,65.0390625
+Processed-blank rows excluded from readout fitting,Correction-matched exact ridge (base 10),Original evaluation rows,heldout/unknown_auroc,71.43903031308427
+Processed-blank rows excluded from readout fitting,Correction-matched exact ridge (base 10),Original evaluation rows,primary,15.169270833333334
+Processed-blank rows excluded from readout fitting,Correction-matched exact ridge (base 10),Original evaluation rows,stream/arriving_class_f1,16.396997002187963
+Processed-blank rows excluded from readout fitting,Correction-matched exact ridge (base 10),Original evaluation rows,stream/new_accuracy,43.239944083694084
+Processed-blank rows excluded from readout fitting,Correction-matched exact ridge (base 10),Original evaluation rows,stream/old_accuracy,43.90625
+Processed-blank rows excluded from readout fitting,Correction-matched exact ridge (base 10),Original evaluation rows,stream/old_class_f1,32.84747301297127
+Processed-blank rows excluded from readout fitting,Correction-matched exact ridge (base 10),Original evaluation rows,stream/open_world_f1,33.594060589256586
+Processed-blank rows excluded from readout fitting,Correction-matched exact ridge (base 10),Original evaluation rows,stream/permanent_unknown_false_accept_rate,62.34375
+Processed-blank rows excluded from readout fitting,Correction-matched exact ridge (base 10),Original evaluation rows,stream/unknown_auroc,70.29606523877358
+Processed-blank rows excluded from readout fitting,Correction-matched exact ridge (base 10),Exclude processed-blank evaluation rows,heldout/arriving_class_f1,14.603285037727016
+Processed-blank rows excluded from readout fitting,Correction-matched exact ridge (base 10),Exclude processed-blank evaluation rows,heldout/new_accuracy,39.83596405103518
+Processed-blank rows excluded from readout fitting,Correction-matched exact ridge (base 10),Exclude processed-blank evaluation rows,heldout/old_accuracy,42.889367816091955
+Processed-blank rows excluded from readout fitting,Correction-matched exact ridge (base 10),Exclude processed-blank evaluation rows,heldout/old_class_f1,31.785011216000054
+Processed-blank rows excluded from readout fitting,Correction-matched exact ridge (base 10),Exclude processed-blank evaluation rows,heldout/open_world_f1,31.937457339014788
+Processed-blank rows excluded from readout fitting,Correction-matched exact ridge (base 10),Exclude processed-blank evaluation rows,heldout/permanent_unknown_false_accept_rate,64.46698588709677
+Processed-blank rows excluded from readout fitting,Correction-matched exact ridge (base 10),Exclude processed-blank evaluation rows,heldout/unknown_auroc,71.45918582573142
+Processed-blank rows excluded from readout fitting,Correction-matched exact ridge (base 10),Exclude processed-blank evaluation rows,primary,15.308779761904763
+Processed-blank rows excluded from readout fitting,Correction-matched exact ridge (base 10),Exclude processed-blank evaluation rows,stream/arriving_class_f1,16.396997002187963
+Processed-blank rows excluded from readout fitting,Correction-matched exact ridge (base 10),Exclude processed-blank evaluation rows,stream/new_accuracy,43.239944083694084
+Processed-blank rows excluded from readout fitting,Correction-matched exact ridge (base 10),Exclude processed-blank evaluation rows,stream/old_accuracy,43.90625
+Processed-blank rows excluded from readout fitting,Correction-matched exact ridge (base 10),Exclude processed-blank evaluation rows,stream/old_class_f1,32.84747301297127
+Processed-blank rows excluded from readout fitting,Correction-matched exact ridge (base 10),Exclude processed-blank evaluation rows,stream/open_world_f1,33.594060589256586
+Processed-blank rows excluded from readout fitting,Correction-matched exact ridge (base 10),Exclude processed-blank evaluation rows,stream/permanent_unknown_false_accept_rate,62.34375
+Processed-blank rows excluded from readout fitting,Correction-matched exact ridge (base 10),Exclude processed-blank evaluation rows,stream/unknown_auroc,70.29606523877358
+Processed-blank rows excluded from readout fitting,Correction-matched exact ridge (base 10),Exclude cross-split-contact evaluation rows,heldout/arriving_class_f1,14.355490772122314
+Processed-blank rows excluded from readout fitting,Correction-matched exact ridge (base 10),Exclude cross-split-contact evaluation rows,heldout/new_accuracy,39.60526979131
+Processed-blank rows excluded from readout fitting,Correction-matched exact ridge (base 10),Exclude cross-split-contact evaluation rows,heldout/old_accuracy,40.9765625
+Processed-blank rows excluded from readout fitting,Correction-matched exact ridge (base 10),Exclude cross-split-contact evaluation rows,heldout/old_class_f1,31.491298353712793
+Processed-blank rows excluded from readout fitting,Correction-matched exact ridge (base 10),Exclude cross-split-contact evaluation rows,heldout/open_world_f1,31.787240727358025
+Processed-blank rows excluded from readout fitting,Correction-matched exact ridge (base 10),Exclude cross-split-contact evaluation rows,heldout/permanent_unknown_false_accept_rate,65.0390625
+Processed-blank rows excluded from readout fitting,Correction-matched exact ridge (base 10),Exclude cross-split-contact evaluation rows,heldout/unknown_auroc,71.6358028483684
+Processed-blank rows excluded from readout fitting,Correction-matched exact ridge (base 10),Exclude cross-split-contact evaluation rows,primary,15.308779761904763
+Processed-blank rows excluded from readout fitting,Correction-matched exact ridge (base 10),Exclude cross-split-contact evaluation rows,stream/arriving_class_f1,16.396997002187963
+Processed-blank rows excluded from readout fitting,Correction-matched exact ridge (base 10),Exclude cross-split-contact evaluation rows,stream/new_accuracy,43.239944083694084
+Processed-blank rows excluded from readout fitting,Correction-matched exact ridge (base 10),Exclude cross-split-contact evaluation rows,stream/old_accuracy,43.90625
+Processed-blank rows excluded from readout fitting,Correction-matched exact ridge (base 10),Exclude cross-split-contact evaluation rows,stream/old_class_f1,32.84747301297127
+Processed-blank rows excluded from readout fitting,Correction-matched exact ridge (base 10),Exclude cross-split-contact evaluation rows,stream/open_world_f1,33.594060589256586
+Processed-blank rows excluded from readout fitting,Correction-matched exact ridge (base 10),Exclude cross-split-contact evaluation rows,stream/permanent_unknown_false_accept_rate,62.34375
+Processed-blank rows excluded from readout fitting,Correction-matched exact ridge (base 10),Exclude cross-split-contact evaluation rows,stream/unknown_auroc,70.29606523877358
+Processed-blank rows excluded from readout fitting,Correction-matched exact ridge (base 10),Exclude blank or cross-split-contact evaluation rows,heldout/arriving_class_f1,14.681855913189883
+Processed-blank rows excluded from readout fitting,Correction-matched exact ridge (base 10),Exclude blank or cross-split-contact evaluation rows,heldout/new_accuracy,39.95744584772777
+Processed-blank rows excluded from readout fitting,Correction-matched exact ridge (base 10),Exclude blank or cross-split-contact evaluation rows,heldout/old_accuracy,42.889367816091955
+Processed-blank rows excluded from readout fitting,Correction-matched exact ridge (base 10),Exclude blank or cross-split-contact evaluation rows,heldout/old_class_f1,31.842791096682813
+Processed-blank rows excluded from readout fitting,Correction-matched exact ridge (base 10),Exclude blank or cross-split-contact evaluation rows,heldout/open_world_f1,32.03099650313627
+Processed-blank rows excluded from readout fitting,Correction-matched exact ridge (base 10),Exclude blank or cross-split-contact evaluation rows,heldout/permanent_unknown_false_accept_rate,64.46698588709677
+Processed-blank rows excluded from readout fitting,Correction-matched exact ridge (base 10),Exclude blank or cross-split-contact evaluation rows,heldout/unknown_auroc,71.66088396267934
+Processed-blank rows excluded from readout fitting,Correction-matched exact ridge (base 10),Exclude blank or cross-split-contact evaluation rows,primary,15.44828869047619
+Processed-blank rows excluded from readout fitting,Correction-matched exact ridge (base 10),Exclude blank or cross-split-contact evaluation rows,stream/arriving_class_f1,16.396997002187963
+Processed-blank rows excluded from readout fitting,Correction-matched exact ridge (base 10),Exclude blank or cross-split-contact evaluation rows,stream/new_accuracy,43.239944083694084
+Processed-blank rows excluded from readout fitting,Correction-matched exact ridge (base 10),Exclude blank or cross-split-contact evaluation rows,stream/old_accuracy,43.90625
+Processed-blank rows excluded from readout fitting,Correction-matched exact ridge (base 10),Exclude blank or cross-split-contact evaluation rows,stream/old_class_f1,32.84747301297127
+Processed-blank rows excluded from readout fitting,Correction-matched exact ridge (base 10),Exclude blank or cross-split-contact evaluation rows,stream/open_world_f1,33.594060589256586
+Processed-blank rows excluded from readout fitting,Correction-matched exact ridge (base 10),Exclude blank or cross-split-contact evaluation rows,stream/permanent_unknown_false_accept_rate,62.34375
+Processed-blank rows excluded from readout fitting,Correction-matched exact ridge (base 10),Exclude blank or cross-split-contact evaluation rows,stream/unknown_auroc,70.29606523877358
+Processed-blank rows excluded from readout fitting,Class-mean readout,Original evaluation rows,heldout/arriving_class_f1,9.420768441808649
+Processed-blank rows excluded from readout fitting,Class-mean readout,Original evaluation rows,heldout/new_accuracy,34.55762987012987
+Processed-blank rows excluded from readout fitting,Class-mean readout,Original evaluation rows,heldout/old_accuracy,26.25
+Processed-blank rows excluded from readout fitting,Class-mean readout,Original evaluation rows,heldout/old_class_f1,21.09518284385017
+Processed-blank rows excluded from readout fitting,Class-mean readout,Original evaluation rows,heldout/open_world_f1,25.86265370497833
+Processed-blank rows excluded from readout fitting,Class-mean readout,Original evaluation rows,heldout/permanent_unknown_false_accept_rate,65.0390625
+Processed-blank rows excluded from readout fitting,Class-mean readout,Original evaluation rows,heldout/unknown_auroc,71.43903031308427
+Processed-blank rows excluded from readout fitting,Class-mean readout,Original evaluation rows,primary,12.261284722222221
+Processed-blank rows excluded from readout fitting,Class-mean readout,Original evaluation rows,stream/arriving_class_f1,9.361108331895188
+Processed-blank rows excluded from readout fitting,Class-mean readout,Original evaluation rows,stream/new_accuracy,33.41856060606061
+Processed-blank rows excluded from readout fitting,Class-mean readout,Original evaluation rows,stream/old_accuracy,23.489583333333332
+Processed-blank rows excluded from readout fitting,Class-mean readout,Original evaluation rows,stream/old_class_f1,18.53964573211649
+Processed-blank rows excluded from readout fitting,Class-mean readout,Original evaluation rows,stream/open_world_f1,24.350558067505315
+Processed-blank rows excluded from readout fitting,Class-mean readout,Original evaluation rows,stream/permanent_unknown_false_accept_rate,62.34375
+Processed-blank rows excluded from readout fitting,Class-mean readout,Original evaluation rows,stream/unknown_auroc,70.29606523877358
+Processed-blank rows excluded from readout fitting,Class-mean readout,Exclude processed-blank evaluation rows,heldout/arriving_class_f1,9.668374586413028
+Processed-blank rows excluded from readout fitting,Class-mean readout,Exclude processed-blank evaluation rows,heldout/new_accuracy,34.838890055248065
+Processed-blank rows excluded from readout fitting,Class-mean readout,Exclude processed-blank evaluation rows,heldout/old_accuracy,26.724137931034484
+Processed-blank rows excluded from readout fitting,Class-mean readout,Exclude processed-blank evaluation rows,heldout/old_class_f1,21.00272885461119
+Processed-blank rows excluded from readout fitting,Class-mean readout,Exclude processed-blank evaluation rows,heldout/open_world_f1,25.983509271567673
+Processed-blank rows excluded from readout fitting,Class-mean readout,Exclude processed-blank evaluation rows,heldout/permanent_unknown_false_accept_rate,64.46698588709677
+Processed-blank rows excluded from readout fitting,Class-mean readout,Exclude processed-blank evaluation rows,heldout/unknown_auroc,71.45918582573142
+Processed-blank rows excluded from readout fitting,Class-mean readout,Exclude processed-blank evaluation rows,primary,12.36462466931217
+Processed-blank rows excluded from readout fitting,Class-mean readout,Exclude processed-blank evaluation rows,stream/arriving_class_f1,9.361108331895188
+Processed-blank rows excluded from readout fitting,Class-mean readout,Exclude processed-blank evaluation rows,stream/new_accuracy,33.41856060606061
+Processed-blank rows excluded from readout fitting,Class-mean readout,Exclude processed-blank evaluation rows,stream/old_accuracy,23.489583333333332
+Processed-blank rows excluded from readout fitting,Class-mean readout,Exclude processed-blank evaluation rows,stream/old_class_f1,18.53964573211649
+Processed-blank rows excluded from readout fitting,Class-mean readout,Exclude processed-blank evaluation rows,stream/open_world_f1,24.350558067505315
+Processed-blank rows excluded from readout fitting,Class-mean readout,Exclude processed-blank evaluation rows,stream/permanent_unknown_false_accept_rate,62.34375
+Processed-blank rows excluded from readout fitting,Class-mean readout,Exclude processed-blank evaluation rows,stream/unknown_auroc,70.29606523877358
+Processed-blank rows excluded from readout fitting,Class-mean readout,Exclude cross-split-contact evaluation rows,heldout/arriving_class_f1,9.449541636343493
+Processed-blank rows excluded from readout fitting,Class-mean readout,Exclude cross-split-contact evaluation rows,heldout/new_accuracy,35.04194026378491
+Processed-blank rows excluded from readout fitting,Class-mean readout,Exclude cross-split-contact evaluation rows,heldout/old_accuracy,26.25
+Processed-blank rows excluded from readout fitting,Class-mean readout,Exclude cross-split-contact evaluation rows,heldout/old_class_f1,21.1166402522247
+Processed-blank rows excluded from readout fitting,Class-mean readout,Exclude cross-split-contact evaluation rows,heldout/open_world_f1,25.906255116581356
+Processed-blank rows excluded from readout fitting,Class-mean readout,Exclude cross-split-contact evaluation rows,heldout/permanent_unknown_false_accept_rate,65.0390625
+Processed-blank rows excluded from readout fitting,Class-mean readout,Exclude cross-split-contact evaluation rows,heldout/unknown_auroc,71.6358028483684
+Processed-blank rows excluded from readout fitting,Class-mean readout,Exclude cross-split-contact evaluation rows,primary,12.310887896825397
+Processed-blank rows excluded from readout fitting,Class-mean readout,Exclude cross-split-contact evaluation rows,stream/arriving_class_f1,9.361108331895188
+Processed-blank rows excluded from readout fitting,Class-mean readout,Exclude cross-split-contact evaluation rows,stream/new_accuracy,33.41856060606061
+Processed-blank rows excluded from readout fitting,Class-mean readout,Exclude cross-split-contact evaluation rows,stream/old_accuracy,23.489583333333332
+Processed-blank rows excluded from readout fitting,Class-mean readout,Exclude cross-split-contact evaluation rows,stream/old_class_f1,18.53964573211649
+Processed-blank rows excluded from readout fitting,Class-mean readout,Exclude cross-split-contact evaluation rows,stream/open_world_f1,24.350558067505315
+Processed-blank rows excluded from readout fitting,Class-mean readout,Exclude cross-split-contact evaluation rows,stream/permanent_unknown_false_accept_rate,62.34375
+Processed-blank rows excluded from readout fitting,Class-mean readout,Exclude cross-split-contact evaluation rows,stream/unknown_auroc,70.29606523877358
+Processed-blank rows excluded from readout fitting,Class-mean readout,Exclude blank or cross-split-contact evaluation rows,heldout/arriving_class_f1,9.698124270514235
+Processed-blank rows excluded from readout fitting,Class-mean readout,Exclude blank or cross-split-contact evaluation rows,heldout/new_accuracy,35.33914212538162
+Processed-blank rows excluded from readout fitting,Class-mean readout,Exclude blank or cross-split-contact evaluation rows,heldout/old_accuracy,26.724137931034484
+Processed-blank rows excluded from readout fitting,Class-mean readout,Exclude blank or cross-split-contact evaluation rows,heldout/old_class_f1,21.029492581525396
+Processed-blank rows excluded from readout fitting,Class-mean readout,Exclude blank or cross-split-contact evaluation rows,heldout/open_world_f1,26.032628397282295
+Processed-blank rows excluded from readout fitting,Class-mean readout,Exclude blank or cross-split-contact evaluation rows,heldout/permanent_unknown_false_accept_rate,64.46698588709677
+Processed-blank rows excluded from readout fitting,Class-mean readout,Exclude blank or cross-split-contact evaluation rows,heldout/unknown_auroc,71.66088396267934
+Processed-blank rows excluded from readout fitting,Class-mean readout,Exclude blank or cross-split-contact evaluation rows,primary,12.414227843915343
+Processed-blank rows excluded from readout fitting,Class-mean readout,Exclude blank or cross-split-contact evaluation rows,stream/arriving_class_f1,9.361108331895188
+Processed-blank rows excluded from readout fitting,Class-mean readout,Exclude blank or cross-split-contact evaluation rows,stream/new_accuracy,33.41856060606061
+Processed-blank rows excluded from readout fitting,Class-mean readout,Exclude blank or cross-split-contact evaluation rows,stream/old_accuracy,23.489583333333332
+Processed-blank rows excluded from readout fitting,Class-mean readout,Exclude blank or cross-split-contact evaluation rows,stream/old_class_f1,18.53964573211649
+Processed-blank rows excluded from readout fitting,Class-mean readout,Exclude blank or cross-split-contact evaluation rows,stream/open_world_f1,24.350558067505315
+Processed-blank rows excluded from readout fitting,Class-mean readout,Exclude blank or cross-split-contact evaluation rows,stream/permanent_unknown_false_accept_rate,62.34375
+Processed-blank rows excluded from readout fitting,Class-mean readout,Exclude blank or cross-split-contact evaluation rows,stream/unknown_auroc,70.29606523877358

@@ -1,0 +1,4 @@
+domain,exact_lambda,RFD_lambda,primary_effect_pp,evaluation_old_F1_effect_pp,evaluation_open_F1_effect_pp,normal_state_R_minus_E_bytes,primary_seed_signs_json,primary_pair_signs_json,primary_class_harms
+Image,100,10,0.24088541666666666,2.4105283188662314,2.197669950762643,100136.6280737705,"{""NULL"":0,""negative"":0,""positive"":4,""total"":4,""zero"":0}","{""NULL"":0,""negative"":1,""positive"":5,""total"":8,""zero"":2}",88
+Audio,100,100,-0.013020833333333334,-0.014998315453036815,-0.004390376969299161,153410.3306451613,"{""NULL"":0,""negative"":1,""positive"":0,""total"":4,""zero"":3}","{""NULL"":0,""negative"":2,""positive"":0,""total"":8,""zero"":6}",2
+Text,10,10,0.3146701388888889,-0.9160093985270049,-0.6055065849265363,9129.885080645161,"{""NULL"":0,""negative"":1,""positive"":3,""total"":4,""zero"":0}","{""NULL"":0,""negative"":2,""positive"":6,""total"":8,""zero"":0}",25

@@ -1,0 +1,10 @@
+study,domain,effect,pair_count,negative_pairs,positive_pairs,NULL_pairs,negative_classes,positive_classes
+stored_ridge_geometry,Image,-0.013087894066349953,8,8,0,0,633,7
+stored_ridge_geometry,Audio,-0.001813801930051552,8,8,0,0,276,6
+stored_ridge_geometry,Text,-0.025558910238519136,8,8,0,0,128,0
+fitting_anchor_geometry,Image,-0.008634645008257204,8,8,0,0,620,20
+fitting_anchor_geometry,Audio,-0.0014390451957964517,8,8,0,0,281,1
+fitting_anchor_geometry,Text,-0.01391296331298568,8,8,0,0,125,3
+nominal_anchor_geometry,Image,-0.004714596372396347,8,8,0,0,533,107
+nominal_anchor_geometry,Audio,-0.0009076800951162671,8,8,0,0,232,50
+nominal_anchor_geometry,Text,-0.008162285215144581,8,8,0,0,100,28

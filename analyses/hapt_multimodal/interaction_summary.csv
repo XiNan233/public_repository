@@ -1,0 +1,5 @@
+phase,modality,participants,interaction_at_base_0_001_pp,interaction_at_base_10_pp,weak_minus_strong_pp,bootstrap_95_lower_pp,bootstrap_95_upper_pp,units_positive,units_negative,units_zero
+development,accelerometer,5,22.808642,-0.123457,22.932099,,,5,0,0
+development,gyroscope,5,11.782407,-0.246914,12.029321,,,5,0,0
+confirmation,accelerometer,15,22.492284,-0.030864,22.523148,20.0951,24.881687,15,0,0
+confirmation,gyroscope,15,12.031893,-0.015432,12.047325,10.444959,13.644547,15,0,0

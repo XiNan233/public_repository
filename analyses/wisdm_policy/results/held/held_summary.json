@@ -1,0 +1,125 @@
+{
+  "role": "held",
+  "participants": [
+    1602,
+    1604,
+    1613,
+    1614,
+    1616,
+    1617,
+    1619,
+    1621,
+    1622,
+    1624,
+    1630,
+    1631,
+    1632,
+    1635,
+    1639,
+    1640,
+    1641,
+    1646,
+    1647,
+    1649
+  ],
+  "structurally_excluded": [],
+  "schedule_delay_conditions_per_person": 6,
+  "aggregate_held_fd10_old_floor_percent": 37.16319444444444,
+  "aggregate_held_fd10_old_floor_fraction": "10703/28800",
+  "policies": {
+    "two": {
+      "arm": "fd_plus_beta",
+      "base": 10.0,
+      "mean_q_percent": 8.661265432098766,
+      "mean_old_percent": 37.911458333333336,
+      "mean_q_fraction": "449/5184",
+      "mean_old_fraction": "7279/19200",
+      "old_minus_aggregate_held_floor_pp": 0.7482638888888888,
+      "meets_aggregate_held_floor": true,
+      "participants_meeting_own_floor": 14
+    },
+    "eight": {
+      "arm": "fd_plus_beta",
+      "base": 30.0,
+      "mean_q_percent": 9.332561728395062,
+      "mean_old_percent": 37.29340277777778,
+      "mean_q_fraction": "2419/25920",
+      "mean_old_fraction": "21481/57600",
+      "old_minus_aggregate_held_floor_pp": 0.13020833333333334,
+      "meets_aggregate_held_floor": true,
+      "participants_meeting_own_floor": 13
+    },
+    "fd10": {
+      "arm": "fd",
+      "base": 10.0,
+      "mean_q_percent": 8.508873456790123,
+      "mean_old_percent": 38.16319444444444,
+      "mean_q_fraction": "4411/51840",
+      "mean_old_fraction": "10991/28800",
+      "old_minus_aggregate_held_floor_pp": 1.0,
+      "meets_aggregate_held_floor": true,
+      "participants_meeting_own_floor": 20
+    }
+  },
+  "paired_contrasts": {
+    "q_eight_minus_two": {
+      "estimate_pp": 0.6712962962962963,
+      "estimate_rate_fraction": "29/4320",
+      "percentile95_pp": [
+        0.46103395061728397,
+        0.8873456790123457
+      ],
+      "percentile95_rate_fraction": [
+        "239/51840",
+        "23/2592"
+      ]
+    },
+    "old_eight_minus_two": {
+      "estimate_pp": -0.6180555555555556,
+      "estimate_rate_fraction": "-89/14400",
+      "percentile95_pp": [
+        -1.2274305555555556,
+        -0.022569444444444444
+      ],
+      "percentile95_rate_fraction": [
+        "-707/57600",
+        "-13/57600"
+      ]
+    },
+    "old_eight_minus_fd10": {
+      "estimate_pp": -0.8697916666666666,
+      "estimate_rate_fraction": "-167/19200",
+      "percentile95_pp": [
+        -1.894140625,
+        0.06427951388888889
+      ],
+      "percentile95_rate_fraction": [
+        "-4849/256000",
+        "1481/2304000"
+      ]
+    },
+    "old_two_minus_fd10": {
+      "estimate_pp": -0.2517361111111111,
+      "estimate_rate_fraction": "-29/11520",
+      "percentile95_pp": [
+        -0.8090277777777778,
+        0.2690972222222222
+      ],
+      "percentile95_rate_fraction": [
+        "-233/28800",
+        "31/11520"
+      ]
+    }
+  },
+  "bootstrap_unit": "participant",
+  "bootstrap_percentile_method": "linear",
+  "bootstrap_seed": 20261127,
+  "bootstrap_draws": 10000,
+  "identical_selected_policies": false,
+  "decision": {
+    "q_lower_bound_above_half_pp": false,
+    "old_lower_bound_at_least_minus_one_pp": false,
+    "practical_benefit": false,
+    "outcome": "criteria_not_met"
+  }
+}

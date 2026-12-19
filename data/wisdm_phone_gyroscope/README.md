@@ -1,0 +1,7 @@
+# WISDM phone gyroscope features
+
+Gary Weiss collected the [WISDM Smartphone and Smartwatch Activity and Biometrics Dataset](https://doi.org/10.24432/C5HK59) (UCI Machine Learning Repository, 2019). Its [CC BY 4.0 licence](https://creativecommons.org/licenses/by/4.0/) applies to these derived data. This release selects the phone gyroscope and activities G through L, constructs nonoverlapping 100-sample windows, removes exact duplicates and computes nine features per window.
+
+The `fit`, `development` and `held` folders contain 4,044, 2,682 and 4,669 windows from 18, 12 and 20 participants. The original assignments had 13 development participants. One did not have the required 12 distinct windows for every activity after duplicate removal. Each `quality.json` gives the activity-level support before this exclusion and the boundary and duplicate counts.
+
+`features.npy` has one row per window and nine float32 columns in this order: three axis means, three population standard deviations and three root mean squares (x, y, z within each group). `labels.npy` contains zero-based class indexes for G, H, I, J, K, L. `subject_ids.npy` contains the numeric IDs supplied by the source. `membership.csv` identifies the source participant, activity and inclusive line/timestamp range for every row. The [extraction and evaluation instructions](../../analyses/wisdm_policy/README.md) reproduce these data and their reported use.

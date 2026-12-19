@@ -1,0 +1,2 @@
+analysis,rows,wall_seconds,process_CPU_seconds,logical_input_payload_bytes,Python_traced_peak_bytes,policy_selections,ridge_encoder_refits,solves,SVDs,GPU_work,scope
+observed_theorem_regime_census,101304,11.971914300003846,11.84375,15366811,92225785,0,0,0,0,0,One descriptive pass of printed margins;exact decimal fractions;traced allocations are not process RAM;physical IO and energy unmeasured

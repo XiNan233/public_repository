@@ -1,0 +1,473 @@
+quantity,value_json,value_type
+all actual counts / GPU campaigns,0,int
+all actual counts / TEST only waveform rowgroups not projected,2,int
+all actual counts / all pair cells,2560000,int
+all actual counts / correlation matmul attempts,650,int
+all actual counts / correlation matmul calls,650,int
+all actual counts / encoder inference calls,0,int
+all actual counts / mirror audio decode attempts,1600,int
+all actual counts / mirror audio decodes,1600,int
+all actual counts / official TEST members left compressed,400,int
+all actual counts / official audio decode attempts,1600,int
+all actual counts / official audio decodes,1600,int
+all actual counts / opaque TEST rows in mixed waveform rowgroups,24,int
+all actual counts / original TEST audio decodes,0,int
+all actual counts / pair correlation resource_totals bytes,20480000,int
+all actual counts / pair relative L2 resource_totals bytes,20480000,int
+all actual counts / resample poly attempts,1600,int
+all actual counts / resample poly calls,1600,int
+all actual counts / scientific fit calls,0,int
+all actual counts / target rows,1600,int
+all actual counts / valid candidate cells,2560000,int
+all actual counts / zero or invalid waveforms,0,int
+all positive producer IO and reservations / IO reservations not actual payload / Native read,67108864,int
+all positive producer IO and reservations / IO reservations not actual payload / Native write retain,1048576,int
+all positive producer IO and reservations / Native actual read prefix,1316381,int
+all positive producer IO and reservations / Native final publication tail / Native all metadata stdio bytes,5600,int
+all positive producer IO and reservations / Native final publication tail / cumulative Native JSON write bytes,5489,int
+all positive producer IO and reservations / Native final publication tail / parent final stdout bytes,111,int
+all positive producer IO and reservations / Native final publication tail / runtime JSON retained bytes,3158,int
+all positive producer IO and reservations / Native final publication tail / runtime JSON write bytes,3158,int
+all positive producer IO and reservations / known source work is partial,true,bool
+all positive producer IO and reservations / physical IO RSS latency energy,null,NoneType
+all positive producer IO and reservations / producer IO including frozen reservations and summary upper / JSON encodings,7,int
+all positive producer IO and reservations / producer IO including frozen reservations and summary upper / download,645826657,int
+all positive producer IO and reservations / producer IO including frozen reservations and summary upper / fsync calls,8,int
+all positive producer IO and reservations / producer IO including frozen reservations and summary upper / metadata published bytes,5897975,int
+all positive producer IO and reservations / producer IO including frozen reservations and summary upper / mmap flush calls,4,int
+all positive producer IO and reservations / producer IO including frozen reservations and summary upper / read,54994210529,int
+all positive producer IO and reservations / producer IO including frozen reservations and summary upper / retained,2777384792,int
+all positive producer IO and reservations / producer IO including frozen reservations and summary upper / write,6955304792,int
+all positive producer IO and reservations / summary attempted readback reservation bytes,2097152,int
+all positive producer IO and reservations / summary payload bytes,12597,int
+all positive source work / Arrow encoded audio table visible bytes,519847272,int
+all positive source work / Arrow metadata table visible bytes,58580,int
+all positive source work / FP64 dot multiply add FLOP proxy,409600000000,int
+all positive source work / controlled actual returned TEXT bytes,192442,int
+all positive source work / controlled actual returned file bytes,1034449441,int
+all positive source work / decoded native bytes,1217600000,int
+all positive source work / decoded native elements,480800000,int
+all positive source work / decompressed official CSV bytes,93742,int
+all positive source work / decompressed official audio payload bytes,705670400,int
+all positive source work / global best2 sort input elements,5120000,int
+all positive source work / matmul input numeric extent bytes,64512000000,int
+all positive source work / mirror encoded payload RAM copy bytes,512128000,int
+all positive source work / mmap block copy read write bytes,104448000000,int
+all positive source work / official TEST member compressed extent opaque,129867999,int
+all positive source work / threshold compound input and boolean extent bytes,51200000,int
+all positive source work / threshold scan cells,2560000,int
+all positive source work / unit direction division elements,256000000,int
+all positive source work / waveform stats FP64 array extent bytes,10240000000,int
+complete evidence scope / all1600 rows and group members / public source table,"""source_correspondence_esc_rows.csv""",str
+complete evidence scope / all1600 rows and group members / rows,1600,int
+complete evidence scope / all groups / public source table,"""source_correspondence_esc_source_groups.csv""",str
+complete evidence scope / original source and all old failures and spends preserved,true,bool
+complete evidence scope / unmatched rows included,true,bool
+current question empirical scope complete,true,bool
+derived first scalar review / elapsed through publication seconds,9.923392599914223,float
+derived first scalar review / exit code,0,int
+derived first scalar review / first frozen terminal PASS,false,bool
+derived first scalar review / original overall protocol PASS,false,bool
+derived first scalar review / read bytes including own report readback,52001776,int
+derived first scalar review / report write and retained bytes,2935451,int
+derived first scalar review / require invocations through publication,8192773,int
+derived first scalar review / resource protocol validated,false,bool
+derived first scalar review / scalar matrix members once,2,int
+derived first scalar review / scalar output bytes once,40960000,int
+derived first scalar review / status,"""COMPLETE_SCALAR_REVIEW_WITH_UNRESOLVED_RESOURCE_PROTOCOL""",str
+material limitations,"""The unique waveform/dot campaign completed, but original exact lifetime-process protocol is not validated: TotalProcesses3 versus expected2 remains unexplained. No discarded STOP, original-auditor retry, or full resource PASS.""",str
+material limitations,"""Derived first scalar evidence is conditional transcript verification, not independent re-decoding/resampling/matrix-dot proof. Native/dynamic-library/site-bootstrap/physicalIO/fullRSS/energy limits persist.""",str
+material limitations,"""Operational matches after fixed noninvertible poly transformation do not cryptographically establish original recording identity; no exact canonical match occurred, and102 rows remain unmatched.""",str
+material limitations,"""Zero shared groups applies only to the1498 assigned rows/1129 groups. Whole-mirror source overlap remains bounded0..400; originalTEST5 audio not decoded; no source-to-performance bias estimate or common-preprocessing cancellation.""",str
+official metadata fact unchanged / crossfold groups / category,"""clock_tick""",str
+official metadata fact unchanged / crossfold groups / csv row,546,int
+official metadata fact unchanged / crossfold groups / esc10,"""True""",str
+official metadata fact unchanged / crossfold groups / filename,"""2-131943-A-38.wav""",str
+official metadata fact unchanged / crossfold groups / fold,2,int
+official metadata fact unchanged / crossfold groups / src file,"""131943""",str
+official metadata fact unchanged / crossfold groups / take,"""A""",str
+official metadata fact unchanged / crossfold groups / target,38,int
+official metadata fact unchanged / crossfold groups / category,"""clock_alarm""",str
+official metadata fact unchanged / crossfold groups / csv row,908,int
+official metadata fact unchanged / crossfold groups / esc10,"""False""",str
+official metadata fact unchanged / crossfold groups / filename,"""3-131943-A-37.wav""",str
+official metadata fact unchanged / crossfold groups / fold,3,int
+official metadata fact unchanged / crossfold groups / src file,"""131943""",str
+official metadata fact unchanged / crossfold groups / take,"""A""",str
+official metadata fact unchanged / crossfold groups / target,37,int
+official metadata fact unchanged / crossfold groups / category,"""hen""",str
+official metadata fact unchanged / crossfold groups / csv row,551,int
+official metadata fact unchanged / crossfold groups / esc10,"""False""",str
+official metadata fact unchanged / crossfold groups / filename,"""2-134049-A-6.wav""",str
+official metadata fact unchanged / crossfold groups / fold,2,int
+official metadata fact unchanged / crossfold groups / src file,"""134049""",str
+official metadata fact unchanged / crossfold groups / take,"""A""",str
+official metadata fact unchanged / crossfold groups / target,6,int
+official metadata fact unchanged / crossfold groups / category,"""rooster""",str
+official metadata fact unchanged / crossfold groups / csv row,915,int
+official metadata fact unchanged / crossfold groups / esc10,"""True""",str
+official metadata fact unchanged / crossfold groups / filename,"""3-134049-A-1.wav""",str
+official metadata fact unchanged / crossfold groups / fold,3,int
+official metadata fact unchanged / crossfold groups / src file,"""134049""",str
+official metadata fact unchanged / crossfold groups / take,"""A""",str
+official metadata fact unchanged / crossfold groups / target,1,int
+official metadata fact unchanged / crossfold groups / category,"""clock_alarm""",str
+official metadata fact unchanged / crossfold groups / csv row,1543,int
+official metadata fact unchanged / crossfold groups / esc10,"""False""",str
+official metadata fact unchanged / crossfold groups / filename,"""4-209698-A-37.wav""",str
+official metadata fact unchanged / crossfold groups / fold,4,int
+official metadata fact unchanged / crossfold groups / src file,"""209698""",str
+official metadata fact unchanged / crossfold groups / take,"""A""",str
+official metadata fact unchanged / crossfold groups / target,37,int
+official metadata fact unchanged / crossfold groups / category,"""clock_tick""",str
+official metadata fact unchanged / crossfold groups / csv row,1785,int
+official metadata fact unchanged / crossfold groups / esc10,"""True""",str
+official metadata fact unchanged / crossfold groups / filename,"""5-209698-A-38.wav""",str
+official metadata fact unchanged / crossfold groups / fold,5,int
+official metadata fact unchanged / crossfold groups / src file,"""209698""",str
+official metadata fact unchanged / crossfold groups / take,"""A""",str
+official metadata fact unchanged / crossfold groups / target,38,int
+official metadata fact unchanged / crossfold groups / category,"""hen""",str
+official metadata fact unchanged / crossfold groups / csv row,1575,int
+official metadata fact unchanged / crossfold groups / esc10,"""False""",str
+official metadata fact unchanged / crossfold groups / filename,"""4-234879-A-6.wav""",str
+official metadata fact unchanged / crossfold groups / fold,4,int
+official metadata fact unchanged / crossfold groups / src file,"""234879""",str
+official metadata fact unchanged / crossfold groups / take,"""A""",str
+official metadata fact unchanged / crossfold groups / target,6,int
+official metadata fact unchanged / crossfold groups / category,"""rooster""",str
+official metadata fact unchanged / crossfold groups / csv row,1888,int
+official metadata fact unchanged / crossfold groups / esc10,"""True""",str
+official metadata fact unchanged / crossfold groups / filename,"""5-234879-A-1.wav""",str
+official metadata fact unchanged / crossfold groups / fold,5,int
+official metadata fact unchanged / crossfold groups / src file,"""234879""",str
+official metadata fact unchanged / crossfold groups / take,"""A""",str
+official metadata fact unchanged / crossfold groups / target,1,int
+official metadata fact unchanged / crossfold groups / category,"""rooster""",str
+official metadata fact unchanged / crossfold groups / csv row,1889,int
+official metadata fact unchanged / crossfold groups / esc10,"""True""",str
+official metadata fact unchanged / crossfold groups / filename,"""5-234879-B-1.wav""",str
+official metadata fact unchanged / crossfold groups / fold,5,int
+official metadata fact unchanged / crossfold groups / src file,"""234879""",str
+official metadata fact unchanged / crossfold groups / take,"""B""",str
+official metadata fact unchanged / crossfold groups / target,1,int
+official metadata fact unchanged / fold5 is metadata only,true,bool
+official metadata fact unchanged / groups,1524,int
+runtime axis / source correspondence CPU consumed,1,int
+runtime axis / source correspondence GPU consumed,0,int
+runtime axis / TEST only waveform rowgroups not projected,2,int
+runtime axis / actual BLAS pool witness / architecture,"""Haswell""",str
+runtime axis / actual BLAS pool witness / internal api,"""openblas""",str
+runtime axis / actual BLAS pool witness / num threads,1,int
+runtime axis / actual BLAS pool witness / prefix,"""libscipy_openblas""",str
+runtime axis / actual BLAS pool witness / threading layer,"""pthreads""",str
+runtime axis / actual BLAS pool witness / user api,"""blas""",str
+runtime axis / actual BLAS pool witness / version,"""0.3.29""",str
+runtime axis / actual BLAS pool witness / architecture,"""Haswell""",str
+runtime axis / actual BLAS pool witness / internal api,"""openblas""",str
+runtime axis / actual BLAS pool witness / num threads,1,int
+runtime axis / actual BLAS pool witness / prefix,"""libopenblas""",str
+runtime axis / actual BLAS pool witness / threading layer,"""pthreads""",str
+runtime axis / actual BLAS pool witness / user api,"""blas""",str
+runtime axis / actual BLAS pool witness / version,"""0.3.27""",str
+runtime axis / actual correlation matmul calls,650,int
+runtime axis / actual exec exit code,0,int
+runtime axis / actual wall seconds prefix,526.0,float
+runtime axis / all candidate pair cells,2560000,int
+runtime axis / counter source unknown,true,bool
+runtime axis / global exact two lifetime process certificate,false,bool
+runtime axis / mirror audio decode receipts,1600,int
+runtime axis / no classification fit or encoder inference,true,bool
+runtime axis / official TEST members left compressed,400,int
+runtime axis / official audio decode receipts,1600,int
+runtime axis / only these two PIDs external absent87,true,bool
+runtime axis / opaque TEST rows in mixed Parquet waveform rowgroups,24,int
+runtime axis / original TEST audio decodes,0,int
+runtime axis / resample poly receipts,1600,int
+runtime axis / resource protocol validated,false,bool
+runtime axis / source expression dot FLOP proxy,409600000000,int
+science axis / TRAIN,1200,int
+science axis / VALID,400,int
+science axis / ambiguous operational,0,int
+science axis / candidate universe per mirror row,1600,int
+science axis / exact canonical unique matches,0,int
+science axis / false match probability or statistical confidence,null,NoneType
+science axis / fold and category used as candidate filters,false,bool
+science axis / full1600 conditional candidate set LU computed,false,bool
+science axis / full current mirror shared VALID rows unconditional bound,0,int
+science axis / full current mirror shared VALID rows unconditional bound,400,int
+science axis / full current mirror shared source groups unconditional bound,0,int
+science axis / full current mirror shared source groups unconditional bound,400,int
+science axis / full target population,1600,int
+science axis / interpretation,"""Full1600 content comparison supplies1498 prior-rule supported unique correspondences with same reported category/fold/CSV row, and102 unmatched (77TRAIN/25VALID). No exact canonical match occurred. Assigned subset1129 source groups has no TRAIN/VALID shared group; this cannot certify full mirror zero source leakage or original waveform/native-byte identity, including102 unknowns and untested official5/out-of-library alternatives.""",str
+science axis / native payload equal selected pairs,0,int
+science axis / new accuracy or performance or generalization result,false,bool
+science axis / new independent data,false,bool
+science axis / no threshold recipe or candidate retuning,true,bool
+science axis / original extraction execution chronology recovered,false,bool
+science axis / split status counts / TRAIN / SUPPORTED UNIQUE OPERATIONAL,1123,int
+science axis / split status counts / TRAIN / UNMATCHED OPERATIONAL,77,int
+science axis / split status counts / VALID / SUPPORTED UNIQUE OPERATIONAL,375,int
+science axis / split status counts / VALID / UNMATCHED OPERATIONAL,25,int
+science axis / supported category mismatches,0,int
+science axis / supported direct relative L2 range,0.0001699382137455773,float
+science axis / supported direct relative L2 range,0.09867494733423594,float
+science axis / supported fold mismatches,0,int
+science axis / supported fraction of target population exact,"""749/800""",str
+science axis / supported original CSV row order mismatches,0,int
+science axis / supported rho range,0.9951789581114568,float
+science axis / supported rho range,0.999999990162143,float
+science axis / supported source groups assigned subset,1129,int
+science axis / supported source groups by split / TRAIN,853,int
+science axis / supported source groups by split / VALID,276,int
+science axis / supported unique operational correspondences,1498,int
+science axis / unmatched by category / brushing teeth,6,int
+science axis / unmatched by category / can opening,19,int
+science axis / unmatched by category / chirping birds,2,int
+science axis / unmatched by category / clock alarm,6,int
+science axis / unmatched by category / crackling fire,7,int
+science axis / unmatched by category / crickets,8,int
+science axis / unmatched by category / crying baby,1,int
+science axis / unmatched by category / door wood creaks,2,int
+science axis / unmatched by category / engine,1,int
+science axis / unmatched by category / footsteps,1,int
+science axis / unmatched by category / glass breaking,19,int
+science axis / unmatched by category / hand saw,1,int
+science axis / unmatched by category / helicopter,1,int
+science axis / unmatched by category / insects,1,int
+science axis / unmatched by category / keyboard typing,5,int
+science axis / unmatched by category / mouse click,13,int
+science axis / unmatched by category / pouring water,2,int
+science axis / unmatched by category / rain,4,int
+science axis / unmatched by category / sneezing,2,int
+science axis / unmatched by category / wind,1,int
+science axis / unmatched by fold,29,int
+science axis / unmatched by fold,20,int
+science axis / unmatched by fold,28,int
+science axis / unmatched by fold,25,int
+science axis / unmatched under fixed operational rule,102,int
+science axis / zero or invalid waveforms,0,int
+status,"""ACCEPT_FINITE_SCALAR_CORRESPONDENCE_EVIDENCE_WITH_UNRESOLVED_RESOURCE_PROTOCOL_ORIGINAL_STOP_FROZEN""",str
+closure validation / peer report checks,48342,int
+closure validation / peer report failed checks,0,int
+closure validation / peer report math helper exceptions or misreports,0,int
+closure validation / peer scope,"""Report-only visible witness/group/cost/AST consistency; not a second full scalar ranking/audio verification""",str
+code and runtime / source correspondence CPU consumed,1,int
+code and runtime / source correspondence GPU consumed,0,int
+code and runtime / actual campaign retries,0,int
+code and runtime / derived invocations,1,int
+code and runtime / derived scalar output bytes once,40960000,int
+code and runtime / derived scalar output members once,2,int
+code and runtime / distinct analytical versions invoked,2,int
+code and runtime / full global scalar pair cells reviewed by derived version,2560000,int
+code and runtime / initial frozen invocations,1,int
+code and runtime / initial frozen scalar reads,0,int
+code and runtime / new actual waveform or dot campaigns,1,int
+code and runtime / unique actual exit code,0,int
+code and runtime / unique actual wall prefix seconds,526.0,float
+costs remain positive / initial and derived publication seconds,10.091690599918365,float
+costs remain positive / initial and derived reports write retained bytes,2941568,int
+costs remain positive / peer cached original source AST bytes,50247,int
+costs remain positive / peer new metadata source file reads,3021815,int
+costs remain positive / peer own positive work and unmeasured costs / AST helper cached input bytes,109087,int
+costs remain positive / peer own positive work and unmeasured costs / AST helper source bytes,790,int
+costs remain positive / peer own positive work and unmeasured costs / AST helper stdout bytes,349,int
+costs remain positive / peer own positive work and unmeasured costs / derived source AST bytes,53871,int
+costs remain positive / peer own positive work and unmeasured costs / new metadata and derived source read bytes,3021815,int
+costs remain positive / peer own positive work and unmeasured costs / original source cached AST bytes,50247,int
+costs remain positive / peer own positive work and unmeasured costs / output fsync calls,1,int
+costs remain positive / peer own positive work and unmeasured costs / output write retained bytes,24855,int
+costs remain positive / peer own positive work and unmeasured costs / physical IO fullRSS total wall LLM cost not measured,true,bool
+costs remain positive / peer own positive work and unmeasured costs / receipt assembly exception corrected before first write,"""One Node object-assembly typo used undefined D; corrected from cached data before file creation, no analysis/evidence rerun.""",str
+costs remain positive / peer own positive work and unmeasured costs / report helper compressed cached input bytes,449572,int
+costs remain positive / peer own positive work and unmeasured costs / report helper decompressed RAM bytes,3061412,int
+costs remain positive / peer own positive work and unmeasured costs / report helper seconds,0.18273669993504882,float
+costs remain positive / peer own positive work and unmeasured costs / report helper source bytes,19474,int
+costs remain positive / peer own positive work and unmeasured costs / report helper stdout bytes,7228,int
+costs remain positive / peer own positive work and unmeasured costs / waveform or model or scalar matrix read bytes,0,int
+costs remain positive / peer receipt write retained bytes,24855,int
+costs remain positive / producer work IO reservations and actual counts,"""Full reported tables are retained in the scientific reference CSVs. No physicalIO/fullRAM claim is supplied.""",str
+costs remain positive / reporting or dispatch is not a new scientific gain,true,bool
+current finite question complete,true,bool
+derived completion status,"""COMPLETE_SCALAR_REVIEW_WITH_UNRESOLVED_RESOURCE_PROTOCOL""",str
+historical pending flags,"""Recorded work is retained; this note establishes no additional resource validation or scientific evidence.""",str
+observed TotalProcesses3 cause,"""UNRESOLVED; no attribution or replacement by a3==expected2 fiction""",str
+original first frozen terminal PASS,false,bool
+overall or resource protocol PASS,false,bool
+preserved,"""All old failed runs and expenditures""",str
+preserved,"""All1498 supported and102 unmatched records and source-group members""",str
+resource protocol validated,false,bool
+same scientific result already delivered to Theory cursor38,true,bool
+science / TRAIN supported unmatched,1123,int
+science / TRAIN supported unmatched,77,int
+science / VALID supported unmatched,375,int
+science / VALID supported unmatched,25,int
+science / all supported fold category CSVordinal consistent,true,bool
+science / all target rows,1600,int
+science / assigned source groups,1129,int
+science / assigned source groups TRAIN VALID,853,int
+science / assigned source groups TRAIN VALID,276,int
+science / assigned subset TRAIN VALID shared groups,0,int
+science / exact canonical unique,0,int
+science / new performance or clean or independent data gain,false,bool
+science / nominal official and mirror fold5 waveform decodes,0,int
+science / official metadata VALID4 TEST5 shared IDs,"""209698""",str
+science / official metadata VALID4 TEST5 shared IDs,"""234879""",str
+science / supported unique operational,1498,int
+science / unconditional whole current mirror shared VALID rows bound,0,int
+science / unconditional whole current mirror shared VALID rows bound,400,int
+science / unconditional whole current mirror shared source groups bound,0,int
+science / unconditional whole current mirror shared source groups bound,400,int
+science / unmatched,102,int
+status,"""CLOSED_FINITE_SCALAR_CORRESPONDENCE_EVIDENCE_WITH_UNRESOLVED_RESOURCE_PROTOCOL_INITIAL_STOP_FROZEN""",str
+elapsed seconds,0.12628070008940995,float
+error type,"""StopAudit""",str
+numeric asset or model reads,0,int
+own report publication cost / fsync calls,1,int
+own report publication cost / original deadline applies,true,bool
+own report publication cost / report cap,33554432,int
+read bytes,2142942,int
+require invocations before report publication,2134,int
+status,"""STOP_INVALID_OR_INSUFFICIENT_SCALAR_CORRESPONDENCE_EVIDENCE""",str
+source correspondence CPU consumed,1,int
+source correspondence GPU consumed,0,int
+allowed changes / budgets subtracted,true,bool
+allowed changes / changed existing function AST,"""native_success_before_scalar""",str
+allowed changes / changed existing function AST,"""run""",str
+allowed changes / changed existing function AST,"""main""",str
+allowed changes / distinct file and report,true,bool
+allowed changes / new metadata only function,"""annotate_derived""",str
+allowed changes / numeric and scalar functions AST unchanged,true,bool
+allowed changes / original total processes2 predicate removed with uncertainty not replaced by3,true,bool
+maximum derived invocations,1,int
+maximum further corrections or retries,0,int
+new independent research question,false,bool
+no overall or first frozen PASS,true,bool
+old spend / conservatively deducted wall seconds,1,int
+old spend / elapsed through publication seconds,0.16829800000414252,float
+old spend / predicate invocations before STOP publication,2134,int
+old spend / report readback bytes,6117,int
+old spend / report write and retain bytes,6117,int
+old spend / total read bytes,2149059,int
+remaining caps / read bytes,132068669,int
+remaining caps / report write retained bytes,33548315,int
+remaining caps / wall seconds,599,int
+resource protocol validated,false,bool
+unresolved,"""Whether third lifetime association was nested bookkeeping, failed extra association or another historical process""",str
+interpretation,"""For the declared current TRAIN folds1\u20133 versus VALID4, official metadata src_file sets are disjoint (919 versus297). This does not by itself verify current mirror audio identity or feature extraction execution.""",str
+interpretation,"""VALID4 versus originalTEST5 has two metadata source IDs in common:209698 and234879 (two VALID clips and three TEST clips). These are metadata records, not newly decoded TEST waveform evidence or a measured performance bias.""",str
+interpretation,"""These observations do not estimate performance-bias direction or magnitude and do not establish independent data or absence of source leakage.""",str
+official CSV rows,2000,int
+runtime axis / source correspondence CPU experimental campaigns consumed,0,int
+runtime axis / source correspondence GPU consumed,0,int
+runtime axis / NPZ or models opened,0,int
+runtime axis / TEST audio decodes,0,int
+runtime axis / network requests,0,int
+runtime axis / prior metadata orientation and library startup cost,"""positive, total unspecified; not scientific gain""",str
+runtime axis / waveform decodes,0,int
+runtime axis / waveform reads,0,int
+science axis / new classification or generalization result,false,bool
+source sets / TEST,310,int
+source sets / TRAIN,919,int
+source sets / VALID,297,int
+unique src file IDs,1524,int
+source correspondence CPU consumed,1,int
+source correspondence GPU consumed,0,int
+Native controller controlled IO prefix / controlled read bytes,652288,int
+Native controller controlled IO prefix / cumulative JSON write bytes,935,int
+Native controller controlled IO prefix / logical write bytes,935,int
+Native controller controlled IO prefix / physical IO including interpreter and OS,"""not_measured""",str
+Native controller controlled IO prefix / retained bytes,935,int
+Native worker JSON write bytes,1396,int
+all owned handles closed,true,bool
+cleanup reserve seconds,30,int
+compiled transitive binary closure,null,NoneType
+controller exit,null,NoneType
+explicit worker termination requested,false,bool
+failure,null,NoneType
+final publication tail / Native all metadata stdio bytes,5600,int
+final publication tail / cumulative Native JSON write bytes,5489,int
+final publication tail / parent final stdout bytes,111,int
+final publication tail / runtime JSON retained bytes,3158,int
+final publication tail / runtime JSON write bytes,3158,int
+native cleanup valid,true,bool
+scope,"""1600 TRAIN/VALID content correspondence; no match-count/sign acceptance gate""",str
+status,"""COMPLETE_STOP""",str
+stdio bytes / parent stderr,0,int
+stdio bytes / parent stdout,0,int
+stdio bytes / worker stderr,0,int
+stdio bytes / worker stdout,0,int
+total wall cap seconds,1800,int
+two Jobs two Native processes,true,bool
+wall seconds prefix,526.0,float
+worker exit,0,int
+worker result / Native worker controlled IO / controlled read bytes,664093,int
+worker result / Native worker controlled IO / cumulative JSON write bytes,0,int
+worker result / Native worker controlled IO / logical write bytes,0,int
+worker result / Native worker controlled IO / physical IO including interpreter and OS,"""not_measured""",str
+worker result / Native worker controlled IO / retained bytes,0,int
+worker result / counts / GPU campaigns,0,int
+worker result / counts / TEST only waveform rowgroups not projected,2,int
+worker result / counts / all pair cells,2560000,int
+worker result / counts / correlation matmul attempts,650,int
+worker result / counts / correlation matmul calls,650,int
+worker result / counts / encoder inference calls,0,int
+worker result / counts / mirror audio decode attempts,1600,int
+worker result / counts / mirror audio decodes,1600,int
+worker result / counts / official TEST members left compressed,400,int
+worker result / counts / official audio decode attempts,1600,int
+worker result / counts / official audio decodes,1600,int
+worker result / counts / opaque TEST rows in mixed waveform rowgroups,24,int
+worker result / counts / original TEST audio decodes,0,int
+worker result / counts / pair correlation resource_totals bytes,20480000,int
+worker result / counts / pair relative L2 resource_totals bytes,20480000,int
+worker result / counts / resample poly attempts,1600,int
+worker result / counts / resample poly calls,1600,int
+worker result / counts / scientific fit calls,0,int
+worker result / counts / target rows,1600,int
+worker result / counts / valid candidate cells,2560000,int
+worker result / counts / zero or invalid waveforms,0,int
+worker result / matching sign or match count gate,false,bool
+worker result / status,"""COMPLETE_CONTENT_CORRESPONDENCE_AUDIT""",str
+worker result / worker finished monotonic,1250934.687,float
+boundary,"""Read-only OpenProcess QUERY_LIMITED_INFORMATION checks of original two PIDs after real exit0; no process terminated or waveform/matrix/model opened.""",str
+exec exit code,0,int
+observer handles closed,true,bool
+original two PIDs absent,true,bool
+postexit checks executed outside sandbox process visibility,true,bool
+postexit process checks / QUERY LIMITED INFORMATION opened,false,bool
+postexit process checks / error,87,int
+postexit process checks / observer handle closed or not created,true,bool
+postexit process checks / QUERY LIMITED INFORMATION opened,false,bool
+postexit process checks / error,87,int
+postexit process checks / observer handle closed or not created,true,bool
+historical execution boundary / recorded model metadata date,"""2026-07-23""",str
+historical execution boundary / recorded download metadata date,"""2026-07-23""",str
+historical execution boundary / feature metadata created before manifests,true,bool
+historical execution boundary / claim,"""Encoder names/revisions and current matching weights are recoverable and verified. This is not a contemporaneous immutable per-row/device/library/batch execution receipt.""",str
+encoders / cifar100 dinov2 / encoder,"""facebook/dinov2-small""",str
+encoders / cifar100 dinov2 / metadata date,"""2026-07-23""",str
+encoders / cifar100 dinov2 / historical metadata availability,"""Historical encoder execution metadata are not included; see docs/COVERAGE.md.""",str
+encoders / esc50 ast / encoder,"""MIT/ast-finetuned-audioset-10-10-0.4593""",str
+encoders / esc50 ast / metadata date,"""2026-07-23""",str
+encoders / esc50 ast / historical metadata availability,"""Historical encoder execution metadata are not included; see docs/COVERAGE.md.""",str
+encoders / twenty newsgroups minilm / encoder,"""sentence-transformers/all-MiniLM-L6-v2""",str
+encoders / twenty newsgroups minilm / metadata date,"""2026-07-23""",str
+encoders / twenty newsgroups minilm / historical metadata availability,"""Historical encoder execution metadata are not included; see docs/COVERAGE.md.""",str
+verified current model files,12,int
+public fixed revision weight matches / name,"""dinov2_small""",str
+public fixed revision weight matches / expected bytes,88249960,int
+public fixed revision weight matches / pointer size,88249960,int
+public fixed revision weight matches / status,"""MATCH""",str
+public fixed revision weight matches / name,"""esc50_ast""",str
+public fixed revision weight matches / expected bytes,346404948,int
+public fixed revision weight matches / pointer size,346404948,int
+public fixed revision weight matches / status,"""MATCH""",str
+public fixed revision weight matches / name,"""minilm""",str
+public fixed revision weight matches / expected bytes,90868376,int
+public fixed revision weight matches / pointer size,90868376,int
+public fixed revision weight matches / status,"""MATCH""",str
+interpretation limits,"""Current source consistency is not historical per-row/device/library/batch execution proof.""",str
+interpretation limits,"""The full census verifies exact RGB/cleaned-text/token overlap within the stated TRAIN/VALID scope, not original TEST, near-duplicates or all ESC source IDs.""",str
+interpretation limits,"""Absent exact audio feature collisions do not establish absence of source leakage.""",str
+interpretation limits,"""No downstream performance effect, clean sensitivity or independent confirmation is supplied.""",str

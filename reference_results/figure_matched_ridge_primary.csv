@@ -1,0 +1,7 @@
+domain,seed,difference_n,difference_d,difference_pp,candidate,reference
+Image,64513,7,2880,0.24305555555555555,Tuned Robust Frequent Directions ridge,Selected exact ridge
+Image,64514,-1,2304,-0.043402777777777776,Tuned Robust Frequent Directions ridge,Selected exact ridge
+Audio,64613,0,1,0.0,Tuned Robust Frequent Directions ridge,Selected exact ridge
+Audio,64614,0,1,0.0,Tuned Robust Frequent Directions ridge,Selected exact ridge
+Text,64613,5,1152,0.4340277777777778,Tuned Robust Frequent Directions ridge,Selected exact ridge
+Text,64614,5,2304,0.2170138888888889,Tuned Robust Frequent Directions ridge,Selected exact ridge

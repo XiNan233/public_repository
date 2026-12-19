@@ -1,0 +1,5 @@
+class_capacity,retained_rows,replay_label_bytes,replay_bytes,packed_class_gram_bytes,packed_sample_weighted_global_gram_bytes,fixed_rfd_bytes,first_n_rfd_smaller_than_replay,first_n_class_gram_smaller_than_replay,first_n_global_gram_smaller_than_replay
+16,192,1,213184,1089792,99072,98688,81,1048,81
+40,120,1,163960,2724480,148608,246720,201,2619,106
+80,400,1,491920,5448960,231168,493440,402,5237,146
+500,10000,2,10772000,34056000,1098048,3084000,2507,32694,572

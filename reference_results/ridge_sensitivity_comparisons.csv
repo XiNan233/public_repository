@@ -1,0 +1,316 @@
+domain,comparison,candidate_method,candidate_lambda,reference_method,reference_lambda,endpoint,n,d,mean_difference_pp,beneficial_direction,positive_seeds,zero_seeds,negative_seeds,positive_pairs,zero_pairs,negative_pairs,NULL_pairs
+Image,selected_R6_minus_selected_E6,Robust Frequent Directions ridge,10,Exact ridge,100,heldout/arriving_class_f1,2443503470287461999497,324232500340334408659200,0.7536269398418142,positive,2,0,0,4,0,0,0
+Image,selected_R6_minus_selected_E6,Robust Frequent Directions ridge,10,Exact ridge,100,heldout/new_accuracy,4434201263818409,1945198810414828800,0.2279561986197586,positive,1,0,1,3,0,1,0
+Image,selected_R6_minus_selected_E6,Robust Frequent Directions ridge,10,Exact ridge,100,heldout/old_accuracy,637,12800,4.9765625,positive,2,0,0,4,0,0,0
+Image,selected_R6_minus_selected_E6,Robust Frequent Directions ridge,10,Exact ridge,100,heldout/old_class_f1,289016121061012865873044943,11997063830278540325632320000,2.4090571255575512,positive,2,0,0,4,0,0,0
+Image,selected_R6_minus_selected_E6,Robust Frequent Directions ridge,10,Exact ridge,100,heldout/open_world_f1,141301348286665440651932977734932398142735813,7882577016173723630995007351775094571936256000,1.7925780870486747,positive,2,0,0,4,0,0,0
+Image,selected_R6_minus_selected_E6,Robust Frequent Directions ridge,10,Exact ridge,100,heldout/permanent_unknown_false_accept_rate,0,1,0.0,negative,0,2,0,0,4,0,0
+Image,selected_R6_minus_selected_E6,Robust Frequent Directions ridge,10,Exact ridge,100,heldout/unknown_auroc,0,1,0.0,positive,0,2,0,0,4,0,0
+Image,selected_R6_minus_selected_E6,Robust Frequent Directions ridge,10,Exact ridge,100,primary,-19,7680,-0.24739583333333334,positive,1,0,1,2,0,2,0
+Image,selected_R6_minus_selected_E6,Robust Frequent Directions ridge,10,Exact ridge,100,stream/arriving_class_f1,100655046161686132931,9545182667586453888000,1.0545114710427774,positive,2,0,0,4,0,0,0
+Image,selected_R6_minus_selected_E6,Robust Frequent Directions ridge,10,Exact ridge,100,stream/new_accuracy,77575873207743377,12899739479593075200,0.6013755032066006,positive,2,0,0,4,0,0,0
+Image,selected_R6_minus_selected_E6,Robust Frequent Directions ridge,10,Exact ridge,100,stream/old_accuracy,317,6400,4.953125,positive,2,0,0,4,0,0,0
+Image,selected_R6_minus_selected_E6,Robust Frequent Directions ridge,10,Exact ridge,100,stream/old_class_f1,974632725408565,42010706770965504,2.3199626959910002,positive,2,0,0,4,0,0,0
+Image,selected_R6_minus_selected_E6,Robust Frequent Directions ridge,10,Exact ridge,100,stream/open_world_f1,854989047666116533031341653265796931463,44070423743809367332100775071535646080000,1.9400517967250497,positive,2,0,0,4,0,0,0
+Image,selected_R6_minus_selected_E6,Robust Frequent Directions ridge,10,Exact ridge,100,stream/permanent_unknown_false_accept_rate,0,1,0.0,negative,0,2,0,0,4,0,0
+Image,selected_R6_minus_selected_E6,Robust Frequent Directions ridge,10,Exact ridge,100,stream/unknown_auroc,0,1,0.0,positive,0,2,0,0,4,0,0
+Image,expanded_selected_E6_minus_old_selected_E10,Exact ridge,100,Exact ridge,10,heldout/arriving_class_f1,-31569789941588644838161,1671823829879849294649000,-1.8883442966510116,positive,0,0,2,0,0,4,0
+Image,expanded_selected_E6_minus_old_selected_E10,Exact ridge,100,Exact ridge,10,heldout/new_accuracy,-26454399423307161,2773709414850774400,-0.9537552593529488,positive,0,0,2,0,0,4,0
+Image,expanded_selected_E6_minus_old_selected_E10,Exact ridge,100,Exact ridge,10,heldout/old_accuracy,-477,6400,-7.453125,positive,0,0,2,0,0,4,0
+Image,expanded_selected_E6_minus_old_selected_E10,Exact ridge,100,Exact ridge,10,heldout/old_class_f1,-665105823433256064916948537,18555458724164142370311321600,-3.584421346410107,positive,0,0,2,0,0,4,0
+Image,expanded_selected_E6_minus_old_selected_E10,Exact ridge,100,Exact ridge,10,heldout/open_world_f1,-487369732540851851576978460329800045204211,16871954229823894758122875324861075710480000,-2.8886383041470527,positive,0,0,2,0,0,4,0
+Image,expanded_selected_E6_minus_old_selected_E10,Exact ridge,100,Exact ridge,10,heldout/permanent_unknown_false_accept_rate,0,1,0.0,negative,0,2,0,0,4,0,0
+Image,expanded_selected_E6_minus_old_selected_E10,Exact ridge,100,Exact ridge,10,heldout/unknown_auroc,0,1,0.0,positive,0,2,0,0,4,0,0
+Image,expanded_selected_E6_minus_old_selected_E10,Exact ridge,100,Exact ridge,10,primary,1,288,0.3472222222222222,positive,1,0,1,2,1,1,0
+Image,expanded_selected_E6_minus_old_selected_E10,Exact ridge,100,Exact ridge,10,stream/arriving_class_f1,-607476264332010872219,28635548002759361664000,-2.121406107798159,positive,0,0,2,0,0,4,0
+Image,expanded_selected_E6_minus_old_selected_E10,Exact ridge,100,Exact ridge,10,stream/new_accuracy,-143115647194825411,11094837659403097600,-1.2899300700766183,positive,0,0,2,0,0,4,0
+Image,expanded_selected_E6_minus_old_selected_E10,Exact ridge,100,Exact ridge,10,stream/old_accuracy,-1427,19200,-7.432291666666667,positive,0,0,2,0,0,4,0
+Image,expanded_selected_E6_minus_old_selected_E10,Exact ridge,100,Exact ridge,10,stream/old_class_f1,-15705982433226287,483675900323616000,-3.2472121151204325,positive,0,0,2,0,0,4,0
+Image,expanded_selected_E6_minus_old_selected_E10,Exact ridge,100,Exact ridge,10,stream/open_world_f1,-426530377850152761166563037372422569293,14449319260265366338393696744765785600000,-2.951906385120038,positive,0,0,2,0,0,4,0
+Image,expanded_selected_E6_minus_old_selected_E10,Exact ridge,100,Exact ridge,10,stream/permanent_unknown_false_accept_rate,0,1,0.0,negative,0,2,0,0,4,0,0
+Image,expanded_selected_E6_minus_old_selected_E10,Exact ridge,100,Exact ridge,10,stream/unknown_auroc,0,1,0.0,positive,0,2,0,0,4,0,0
+Image,expanded_selected_R6_minus_old_selected_R10,Robust Frequent Directions ridge,10,Robust Frequent Directions ridge,10,heldout/arriving_class_f1,0,1,0.0,positive,0,2,0,0,4,0,0
+Image,expanded_selected_R6_minus_old_selected_R10,Robust Frequent Directions ridge,10,Robust Frequent Directions ridge,10,heldout/new_accuracy,0,1,0.0,positive,0,2,0,0,4,0,0
+Image,expanded_selected_R6_minus_old_selected_R10,Robust Frequent Directions ridge,10,Robust Frequent Directions ridge,10,heldout/old_accuracy,0,1,0.0,positive,0,2,0,0,4,0,0
+Image,expanded_selected_R6_minus_old_selected_R10,Robust Frequent Directions ridge,10,Robust Frequent Directions ridge,10,heldout/old_class_f1,0,1,0.0,positive,0,2,0,0,4,0,0
+Image,expanded_selected_R6_minus_old_selected_R10,Robust Frequent Directions ridge,10,Robust Frequent Directions ridge,10,heldout/open_world_f1,0,1,0.0,positive,0,2,0,0,4,0,0
+Image,expanded_selected_R6_minus_old_selected_R10,Robust Frequent Directions ridge,10,Robust Frequent Directions ridge,10,heldout/permanent_unknown_false_accept_rate,0,1,0.0,negative,0,2,0,0,4,0,0
+Image,expanded_selected_R6_minus_old_selected_R10,Robust Frequent Directions ridge,10,Robust Frequent Directions ridge,10,heldout/unknown_auroc,0,1,0.0,positive,0,2,0,0,4,0,0
+Image,expanded_selected_R6_minus_old_selected_R10,Robust Frequent Directions ridge,10,Robust Frequent Directions ridge,10,primary,0,1,0.0,positive,0,2,0,0,4,0,0
+Image,expanded_selected_R6_minus_old_selected_R10,Robust Frequent Directions ridge,10,Robust Frequent Directions ridge,10,stream/arriving_class_f1,0,1,0.0,positive,0,2,0,0,4,0,0
+Image,expanded_selected_R6_minus_old_selected_R10,Robust Frequent Directions ridge,10,Robust Frequent Directions ridge,10,stream/new_accuracy,0,1,0.0,positive,0,2,0,0,4,0,0
+Image,expanded_selected_R6_minus_old_selected_R10,Robust Frequent Directions ridge,10,Robust Frequent Directions ridge,10,stream/old_accuracy,0,1,0.0,positive,0,2,0,0,4,0,0
+Image,expanded_selected_R6_minus_old_selected_R10,Robust Frequent Directions ridge,10,Robust Frequent Directions ridge,10,stream/old_class_f1,0,1,0.0,positive,0,2,0,0,4,0,0
+Image,expanded_selected_R6_minus_old_selected_R10,Robust Frequent Directions ridge,10,Robust Frequent Directions ridge,10,stream/open_world_f1,0,1,0.0,positive,0,2,0,0,4,0,0
+Image,expanded_selected_R6_minus_old_selected_R10,Robust Frequent Directions ridge,10,Robust Frequent Directions ridge,10,stream/permanent_unknown_false_accept_rate,0,1,0.0,negative,0,2,0,0,4,0,0
+Image,expanded_selected_R6_minus_old_selected_R10,Robust Frequent Directions ridge,10,Robust Frequent Directions ridge,10,stream/unknown_auroc,0,1,0.0,positive,0,2,0,0,4,0,0
+Image,R100_minus_E100,Robust Frequent Directions ridge,100,Exact ridge,100,heldout/arriving_class_f1,-359610383179694104894231,93622134473271560500344000,-0.3841082936240471,positive,0,0,2,0,0,4,0
+Image,R100_minus_E100,Robust Frequent Directions ridge,100,Exact ridge,100,heldout/new_accuracy,-13074007130410747,2936868792194937600,-0.44516824058181986,positive,0,0,2,0,0,4,0
+Image,R100_minus_E100,Robust Frequent Directions ridge,100,Exact ridge,100,heldout/old_accuracy,-159,25600,-0.62109375,positive,0,0,2,0,0,4,0
+Image,R100_minus_E100,Robust Frequent Directions ridge,100,Exact ridge,100,heldout/old_class_f1,-14888077654540763,2714786794399680000,-0.5484068835627646,positive,0,0,2,0,0,4,0
+Image,R100_minus_E100,Robust Frequent Directions ridge,100,Exact ridge,100,heldout/open_world_f1,-34422035107713373259534076996768690737,8151554175360252910699474334365113600000,-0.42227573254387546,positive,0,0,2,0,0,4,0
+Image,R100_minus_E100,Robust Frequent Directions ridge,100,Exact ridge,100,heldout/permanent_unknown_false_accept_rate,0,1,0.0,negative,0,2,0,0,4,0,0
+Image,R100_minus_E100,Robust Frequent Directions ridge,100,Exact ridge,100,heldout/unknown_auroc,0,1,0.0,positive,0,2,0,0,4,0,0
+Image,R100_minus_E100,Robust Frequent Directions ridge,100,Exact ridge,100,primary,-1,1440,-0.06944444444444445,positive,0,0,2,0,1,3,0
+Image,R100_minus_E100,Robust Frequent Directions ridge,100,Exact ridge,100,stream/arriving_class_f1,-5974547753560837729,1997828930425071744000,-0.29905201904797984,positive,0,0,2,0,0,4,0
+Image,R100_minus_E100,Robust Frequent Directions ridge,100,Exact ridge,100,stream/new_accuracy,-33046867607414561,8753394646866729600,-0.37753201975468637,positive,0,0,2,0,0,4,0
+Image,R100_minus_E100,Robust Frequent Directions ridge,100,Exact ridge,100,stream/old_accuracy,-113,19200,-0.5885416666666666,positive,0,0,2,0,0,4,0
+Image,R100_minus_E100,Robust Frequent Directions ridge,100,Exact ridge,100,stream/old_class_f1,-5915804621,1529779680000,-0.3867095829773344,positive,0,0,2,0,0,4,0
+Image,R100_minus_E100,Robust Frequent Directions ridge,100,Exact ridge,100,stream/open_world_f1,-2771851235997046234443386020435378385233,881408474876187346642015501430712921600000,-0.31447975768401953,positive,0,0,2,0,0,4,0
+Image,R100_minus_E100,Robust Frequent Directions ridge,100,Exact ridge,100,stream/permanent_unknown_false_accept_rate,0,1,0.0,negative,0,2,0,0,4,0,0
+Image,R100_minus_E100,Robust Frequent Directions ridge,100,Exact ridge,100,stream/unknown_auroc,0,1,0.0,positive,0,2,0,0,4,0,0
+Image,E100_minus_E10,Exact ridge,100,Exact ridge,10,heldout/arriving_class_f1,-31569789941588644838161,1671823829879849294649000,-1.8883442966510116,positive,0,0,2,0,0,4,0
+Image,E100_minus_E10,Exact ridge,100,Exact ridge,10,heldout/new_accuracy,-26454399423307161,2773709414850774400,-0.9537552593529488,positive,0,0,2,0,0,4,0
+Image,E100_minus_E10,Exact ridge,100,Exact ridge,10,heldout/old_accuracy,-477,6400,-7.453125,positive,0,0,2,0,0,4,0
+Image,E100_minus_E10,Exact ridge,100,Exact ridge,10,heldout/old_class_f1,-665105823433256064916948537,18555458724164142370311321600,-3.584421346410107,positive,0,0,2,0,0,4,0
+Image,E100_minus_E10,Exact ridge,100,Exact ridge,10,heldout/open_world_f1,-487369732540851851576978460329800045204211,16871954229823894758122875324861075710480000,-2.8886383041470527,positive,0,0,2,0,0,4,0
+Image,E100_minus_E10,Exact ridge,100,Exact ridge,10,heldout/permanent_unknown_false_accept_rate,0,1,0.0,negative,0,2,0,0,4,0,0
+Image,E100_minus_E10,Exact ridge,100,Exact ridge,10,heldout/unknown_auroc,0,1,0.0,positive,0,2,0,0,4,0,0
+Image,E100_minus_E10,Exact ridge,100,Exact ridge,10,primary,1,288,0.3472222222222222,positive,1,0,1,2,1,1,0
+Image,E100_minus_E10,Exact ridge,100,Exact ridge,10,stream/arriving_class_f1,-607476264332010872219,28635548002759361664000,-2.121406107798159,positive,0,0,2,0,0,4,0
+Image,E100_minus_E10,Exact ridge,100,Exact ridge,10,stream/new_accuracy,-143115647194825411,11094837659403097600,-1.2899300700766183,positive,0,0,2,0,0,4,0
+Image,E100_minus_E10,Exact ridge,100,Exact ridge,10,stream/old_accuracy,-1427,19200,-7.432291666666667,positive,0,0,2,0,0,4,0
+Image,E100_minus_E10,Exact ridge,100,Exact ridge,10,stream/old_class_f1,-15705982433226287,483675900323616000,-3.2472121151204325,positive,0,0,2,0,0,4,0
+Image,E100_minus_E10,Exact ridge,100,Exact ridge,10,stream/open_world_f1,-426530377850152761166563037372422569293,14449319260265366338393696744765785600000,-2.951906385120038,positive,0,0,2,0,0,4,0
+Image,E100_minus_E10,Exact ridge,100,Exact ridge,10,stream/permanent_unknown_false_accept_rate,0,1,0.0,negative,0,2,0,0,4,0,0
+Image,E100_minus_E10,Exact ridge,100,Exact ridge,10,stream/unknown_auroc,0,1,0.0,positive,0,2,0,0,4,0,0
+Image,R100_minus_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,heldout/arriving_class_f1,-80390340394354623188603,7065821469680872490592000,-1.1377352334658613,positive,0,0,2,0,0,4,0
+Image,R100_minus_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,heldout/new_accuracy,-2145123108436097,318681507238174080,-0.6731244392015785,positive,0,0,2,0,0,4,0
+Image,R100_minus_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,heldout/old_accuracy,-1433,25600,-5.59765625,positive,0,0,2,0,0,4,0
+Image,R100_minus_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,heldout/old_class_f1,-19787416351959023870797901,669067021303995518160264000,-2.957464009120316,positive,0,0,2,0,0,4,0
+Image,R100_minus_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,heldout/open_world_f1,-140796417842780799536683289041673897194144673,6356916948527196476608876896592818203174400000,-2.21485381959255,positive,0,0,2,0,0,4,0
+Image,R100_minus_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,heldout/permanent_unknown_false_accept_rate,0,1,0.0,negative,0,2,0,0,4,0,0
+Image,R100_minus_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,heldout/unknown_auroc,0,1,0.0,positive,0,2,0,0,4,0,0
+Image,R100_minus_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,primary,41,23040,0.1779513888888889,positive,1,0,1,2,0,2,0
+Image,R100_minus_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,stream/arriving_class_f1,-14180499620223063643,1047642000100952256000,-1.3535634900907572,positive,0,0,2,0,0,4,0
+Image,R100_minus_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,stream/new_accuracy,-2399253883954731871,245095050112268428800,-0.9789075229612869,positive,0,0,2,0,0,4,0
+Image,R100_minus_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,stream/old_accuracy,-133,2400,-5.541666666666667,positive,0,0,2,0,0,4,0
+Image,R100_minus_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,stream/old_class_f1,-710682596480247793,26256691731853440000,-2.706672278968335,positive,0,0,2,0,0,4,0
+Image,R100_minus_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,stream/open_world_f1,-23079712182717046335737768972998045313,1023703222852714688318252614902105600000,-2.2545315544090694,positive,0,0,2,0,0,4,0
+Image,R100_minus_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,stream/permanent_unknown_false_accept_rate,0,1,0.0,negative,0,2,0,0,4,0,0
+Image,R100_minus_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,stream/unknown_auroc,0,1,0.0,positive,0,2,0,0,4,0,0
+Image,old_selected_R10_minus_old_selected_E10,Robust Frequent Directions ridge,10,Exact ridge,10,heldout/arriving_class_f1,-243699400053554959817,21476661002069521248000,-1.1347173568091975,positive,0,0,2,0,0,4,0
+Image,old_selected_R10_minus_old_selected_E10,Robust Frequent Directions ridge,10,Exact ridge,10,heldout/new_accuracy,-1087104071544569201,149780308401941817600,-0.7257990607331901,positive,0,0,2,0,0,4,0
+Image,old_selected_R10_minus_old_selected_E10,Robust Frequent Directions ridge,10,Exact ridge,10,heldout/old_accuracy,-317,12800,-2.4765625,positive,0,0,2,0,0,4,0
+Image,old_selected_R10_minus_old_selected_E10,Robust Frequent Directions ridge,10,Exact ridge,10,heldout/old_class_f1,-4119608147729403067,350496303583345920000,-1.175364220852556,positive,0,0,2,0,0,4,0
+Image,old_selected_R10_minus_old_selected_E10,Robust Frequent Directions ridge,10,Exact ridge,10,heldout/open_world_f1,-2467629027650431566074234877665624683,225136264336190893139722988871191040000,-1.0960602170983778,positive,0,0,2,0,0,4,0
+Image,old_selected_R10_minus_old_selected_E10,Robust Frequent Directions ridge,10,Exact ridge,10,heldout/permanent_unknown_false_accept_rate,0,1,0.0,negative,0,2,0,0,4,0,0
+Image,old_selected_R10_minus_old_selected_E10,Robust Frequent Directions ridge,10,Exact ridge,10,heldout/unknown_auroc,0,1,0.0,positive,0,2,0,0,4,0,0
+Image,old_selected_R10_minus_old_selected_E10,Robust Frequent Directions ridge,10,Exact ridge,10,primary,23,23040,0.0998263888888889,positive,1,0,1,3,0,1,0
+Image,old_selected_R10_minus_old_selected_E10,Robust Frequent Directions ridge,10,Exact ridge,10,stream/arriving_class_f1,-7876840247691241,738295983157824000,-1.0668946367553818,positive,0,0,2,0,0,4,0
+Image,old_selected_R10_minus_old_selected_E10,Robust Frequent Directions ridge,10,Exact ridge,10,stream/new_accuracy,-9874332323363941,1434066782571783360,-0.6885545668700177,positive,0,0,2,0,0,4,0
+Image,old_selected_R10_minus_old_selected_E10,Robust Frequent Directions ridge,10,Exact ridge,10,stream/old_accuracy,-119,4800,-2.4791666666666665,positive,0,0,2,0,0,4,0
+Image,old_selected_R10_minus_old_selected_E10,Robust Frequent Directions ridge,10,Exact ridge,10,stream/old_class_f1,-6492029601979,700138438272000,-0.9272494191294325,positive,0,0,2,0,0,4,0
+Image,old_selected_R10_minus_old_selected_E10,Robust Frequent Directions ridge,10,Exact ridge,10,stream/open_world_f1,-31075164095947692580256140119867031699,3071109668558144064954757844706316800000,-1.011854588394988,positive,0,0,2,0,0,4,0
+Image,old_selected_R10_minus_old_selected_E10,Robust Frequent Directions ridge,10,Exact ridge,10,stream/permanent_unknown_false_accept_rate,0,1,0.0,negative,0,2,0,0,4,0,0
+Image,old_selected_R10_minus_old_selected_E10,Robust Frequent Directions ridge,10,Exact ridge,10,stream/unknown_auroc,0,1,0.0,positive,0,2,0,0,4,0,0
+Audio,selected_R6_minus_selected_E6,Robust Frequent Directions ridge,100,Exact ridge,100,heldout/arriving_class_f1,-1,20655,-0.004841442749939482,positive,0,1,1,0,2,2,0
+Audio,selected_R6_minus_selected_E6,Robust Frequent Directions ridge,100,Exact ridge,100,heldout/new_accuracy,-13,75600,-0.017195767195767195,positive,0,0,2,0,2,2,0
+Audio,selected_R6_minus_selected_E6,Robust Frequent Directions ridge,100,Exact ridge,100,heldout/old_accuracy,-1,1600,-0.0625,positive,0,1,1,0,2,2,0
+Audio,selected_R6_minus_selected_E6,Robust Frequent Directions ridge,100,Exact ridge,100,heldout/old_class_f1,-5513,9282000,-0.05939452704158586,positive,0,1,1,0,2,2,0
+Audio,selected_R6_minus_selected_E6,Robust Frequent Directions ridge,100,Exact ridge,100,heldout/open_world_f1,-566393,2180341800,-0.025977257327268598,positive,0,1,1,0,2,2,0
+Audio,selected_R6_minus_selected_E6,Robust Frequent Directions ridge,100,Exact ridge,100,heldout/permanent_unknown_false_accept_rate,0,1,0.0,negative,0,2,0,0,4,0,0
+Audio,selected_R6_minus_selected_E6,Robust Frequent Directions ridge,100,Exact ridge,100,heldout/unknown_auroc,0,1,0.0,positive,0,2,0,0,4,0,0
+Audio,selected_R6_minus_selected_E6,Robust Frequent Directions ridge,100,Exact ridge,100,primary,0,1,0.0,positive,0,2,0,0,4,0,0
+Audio,selected_R6_minus_selected_E6,Robust Frequent Directions ridge,100,Exact ridge,100,stream/arriving_class_f1,0,1,0.0,positive,0,2,0,0,4,0,0
+Audio,selected_R6_minus_selected_E6,Robust Frequent Directions ridge,100,Exact ridge,100,stream/new_accuracy,0,1,0.0,positive,0,2,0,0,4,0,0
+Audio,selected_R6_minus_selected_E6,Robust Frequent Directions ridge,100,Exact ridge,100,stream/old_accuracy,0,1,0.0,positive,0,2,0,0,4,0,0
+Audio,selected_R6_minus_selected_E6,Robust Frequent Directions ridge,100,Exact ridge,100,stream/old_class_f1,-1,4800,-0.020833333333333332,positive,0,1,1,0,3,1,0
+Audio,selected_R6_minus_selected_E6,Robust Frequent Directions ridge,100,Exact ridge,100,stream/open_world_f1,-1,14880,-0.006720430107526882,positive,0,1,1,0,3,1,0
+Audio,selected_R6_minus_selected_E6,Robust Frequent Directions ridge,100,Exact ridge,100,stream/permanent_unknown_false_accept_rate,0,1,0.0,negative,0,2,0,0,4,0,0
+Audio,selected_R6_minus_selected_E6,Robust Frequent Directions ridge,100,Exact ridge,100,stream/unknown_auroc,0,1,0.0,positive,0,2,0,0,4,0,0
+Audio,expanded_selected_E6_minus_old_selected_E10,Exact ridge,100,Exact ridge,10,heldout/arriving_class_f1,-118289010481,11565134380800,-1.0228070559852633,positive,0,0,2,0,0,4,0
+Audio,expanded_selected_E6_minus_old_selected_E10,Exact ridge,100,Exact ridge,10,heldout/new_accuracy,1299411382429,173905354022400,0.7471945816352661,positive,1,0,1,2,0,2,0
+Audio,expanded_selected_E6_minus_old_selected_E10,Exact ridge,100,Exact ridge,10,heldout/old_accuracy,-169,6400,-2.640625,positive,0,0,2,0,0,4,0
+Audio,expanded_selected_E6_minus_old_selected_E10,Exact ridge,100,Exact ridge,10,heldout/old_class_f1,-691118203,232792560000,-0.296881568294107,positive,1,0,1,2,0,2,0
+Audio,expanded_selected_E6_minus_old_selected_E10,Exact ridge,100,Exact ridge,10,heldout/open_world_f1,-697043981469735010477,74035398321087643440000,-0.9415009539716283,positive,0,0,2,0,0,4,0
+Audio,expanded_selected_E6_minus_old_selected_E10,Exact ridge,100,Exact ridge,10,heldout/permanent_unknown_false_accept_rate,0,1,0.0,negative,0,2,0,0,4,0,0
+Audio,expanded_selected_E6_minus_old_selected_E10,Exact ridge,100,Exact ridge,10,heldout/unknown_auroc,0,1,0.0,positive,0,2,0,0,4,0,0
+Audio,expanded_selected_E6_minus_old_selected_E10,Exact ridge,100,Exact ridge,10,primary,-49,11520,-0.4253472222222222,positive,0,0,2,0,0,4,0
+Audio,expanded_selected_E6_minus_old_selected_E10,Exact ridge,100,Exact ridge,10,stream/arriving_class_f1,-37,6480,-0.5709876543209876,positive,0,0,2,0,0,4,0
+Audio,expanded_selected_E6_minus_old_selected_E10,Exact ridge,100,Exact ridge,10,stream/new_accuracy,3499091231,100951250400,3.4661197529852488,positive,1,0,1,2,0,2,0
+Audio,expanded_selected_E6_minus_old_selected_E10,Exact ridge,100,Exact ridge,10,stream/old_accuracy,-21,800,-2.625,positive,0,0,2,0,0,4,0
+Audio,expanded_selected_E6_minus_old_selected_E10,Exact ridge,100,Exact ridge,10,stream/old_class_f1,-67,4800,-1.3958333333333333,positive,0,0,2,0,0,4,0
+Audio,expanded_selected_E6_minus_old_selected_E10,Exact ridge,100,Exact ridge,10,stream/open_world_f1,-319846983317053,32057588742379200,-0.9977262665866837,positive,0,0,2,0,0,4,0
+Audio,expanded_selected_E6_minus_old_selected_E10,Exact ridge,100,Exact ridge,10,stream/permanent_unknown_false_accept_rate,0,1,0.0,negative,0,2,0,0,4,0,0
+Audio,expanded_selected_E6_minus_old_selected_E10,Exact ridge,100,Exact ridge,10,stream/unknown_auroc,0,1,0.0,positive,0,2,0,0,4,0,0
+Audio,expanded_selected_R6_minus_old_selected_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,heldout/arriving_class_f1,-652678603,61845638400,-1.0553348948856514,positive,0,0,2,0,0,4,0
+Audio,expanded_selected_R6_minus_old_selected_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,heldout/new_accuracy,1851214512167,260858031033600,0.7096636069941634,positive,1,0,1,2,0,2,0
+Audio,expanded_selected_R6_minus_old_selected_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,heldout/old_accuracy,-41,1600,-2.5625,positive,0,0,2,0,0,4,0
+Audio,expanded_selected_R6_minus_old_selected_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,heldout/old_class_f1,-269417711,77597520000,-0.3471988679535119,positive,1,0,1,2,0,2,0
+Audio,expanded_selected_R6_minus_old_selected_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,heldout/open_world_f1,-8725860119028982822709,888424779853051721280000,-0.9821720776937658,positive,0,0,2,0,0,4,0
+Audio,expanded_selected_R6_minus_old_selected_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,heldout/permanent_unknown_false_accept_rate,0,1,0.0,negative,0,2,0,0,4,0,0
+Audio,expanded_selected_R6_minus_old_selected_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,heldout/unknown_auroc,0,1,0.0,positive,0,2,0,0,4,0,0
+Audio,expanded_selected_R6_minus_old_selected_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,primary,-49,11520,-0.4253472222222222,positive,0,0,2,0,0,4,0
+Audio,expanded_selected_R6_minus_old_selected_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,stream/arriving_class_f1,-5,864,-0.5787037037037037,positive,0,0,2,0,0,4,0
+Audio,expanded_selected_R6_minus_old_selected_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,stream/new_accuracy,1781736703,50475625200,3.5298952631893306,positive,1,0,1,2,0,2,0
+Audio,expanded_selected_R6_minus_old_selected_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,stream/old_accuracy,-21,800,-2.625,positive,0,0,2,0,0,4,0
+Audio,expanded_selected_R6_minus_old_selected_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,stream/old_class_f1,-17,1200,-1.4166666666666667,positive,0,0,2,0,0,4,0
+Audio,expanded_selected_R6_minus_old_selected_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,stream/open_world_f1,-5185415580208933,512921419878067200,-1.0109571133608772,positive,0,0,2,0,0,4,0
+Audio,expanded_selected_R6_minus_old_selected_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,stream/permanent_unknown_false_accept_rate,0,1,0.0,negative,0,2,0,0,4,0,0
+Audio,expanded_selected_R6_minus_old_selected_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,stream/unknown_auroc,0,1,0.0,positive,0,2,0,0,4,0,0
+Audio,R100_minus_E100,Robust Frequent Directions ridge,100,Exact ridge,100,heldout/arriving_class_f1,-1,20655,-0.004841442749939482,positive,0,1,1,0,2,2,0
+Audio,R100_minus_E100,Robust Frequent Directions ridge,100,Exact ridge,100,heldout/new_accuracy,-13,75600,-0.017195767195767195,positive,0,0,2,0,2,2,0
+Audio,R100_minus_E100,Robust Frequent Directions ridge,100,Exact ridge,100,heldout/old_accuracy,-1,1600,-0.0625,positive,0,1,1,0,2,2,0
+Audio,R100_minus_E100,Robust Frequent Directions ridge,100,Exact ridge,100,heldout/old_class_f1,-5513,9282000,-0.05939452704158586,positive,0,1,1,0,2,2,0
+Audio,R100_minus_E100,Robust Frequent Directions ridge,100,Exact ridge,100,heldout/open_world_f1,-566393,2180341800,-0.025977257327268598,positive,0,1,1,0,2,2,0
+Audio,R100_minus_E100,Robust Frequent Directions ridge,100,Exact ridge,100,heldout/permanent_unknown_false_accept_rate,0,1,0.0,negative,0,2,0,0,4,0,0
+Audio,R100_minus_E100,Robust Frequent Directions ridge,100,Exact ridge,100,heldout/unknown_auroc,0,1,0.0,positive,0,2,0,0,4,0,0
+Audio,R100_minus_E100,Robust Frequent Directions ridge,100,Exact ridge,100,primary,0,1,0.0,positive,0,2,0,0,4,0,0
+Audio,R100_minus_E100,Robust Frequent Directions ridge,100,Exact ridge,100,stream/arriving_class_f1,0,1,0.0,positive,0,2,0,0,4,0,0
+Audio,R100_minus_E100,Robust Frequent Directions ridge,100,Exact ridge,100,stream/new_accuracy,0,1,0.0,positive,0,2,0,0,4,0,0
+Audio,R100_minus_E100,Robust Frequent Directions ridge,100,Exact ridge,100,stream/old_accuracy,0,1,0.0,positive,0,2,0,0,4,0,0
+Audio,R100_minus_E100,Robust Frequent Directions ridge,100,Exact ridge,100,stream/old_class_f1,-1,4800,-0.020833333333333332,positive,0,1,1,0,3,1,0
+Audio,R100_minus_E100,Robust Frequent Directions ridge,100,Exact ridge,100,stream/open_world_f1,-1,14880,-0.006720430107526882,positive,0,1,1,0,3,1,0
+Audio,R100_minus_E100,Robust Frequent Directions ridge,100,Exact ridge,100,stream/permanent_unknown_false_accept_rate,0,1,0.0,negative,0,2,0,0,4,0,0
+Audio,R100_minus_E100,Robust Frequent Directions ridge,100,Exact ridge,100,stream/unknown_auroc,0,1,0.0,positive,0,2,0,0,4,0,0
+Audio,E100_minus_E10,Exact ridge,100,Exact ridge,10,heldout/arriving_class_f1,-118289010481,11565134380800,-1.0228070559852633,positive,0,0,2,0,0,4,0
+Audio,E100_minus_E10,Exact ridge,100,Exact ridge,10,heldout/new_accuracy,1299411382429,173905354022400,0.7471945816352661,positive,1,0,1,2,0,2,0
+Audio,E100_minus_E10,Exact ridge,100,Exact ridge,10,heldout/old_accuracy,-169,6400,-2.640625,positive,0,0,2,0,0,4,0
+Audio,E100_minus_E10,Exact ridge,100,Exact ridge,10,heldout/old_class_f1,-691118203,232792560000,-0.296881568294107,positive,1,0,1,2,0,2,0
+Audio,E100_minus_E10,Exact ridge,100,Exact ridge,10,heldout/open_world_f1,-697043981469735010477,74035398321087643440000,-0.9415009539716283,positive,0,0,2,0,0,4,0
+Audio,E100_minus_E10,Exact ridge,100,Exact ridge,10,heldout/permanent_unknown_false_accept_rate,0,1,0.0,negative,0,2,0,0,4,0,0
+Audio,E100_minus_E10,Exact ridge,100,Exact ridge,10,heldout/unknown_auroc,0,1,0.0,positive,0,2,0,0,4,0,0
+Audio,E100_minus_E10,Exact ridge,100,Exact ridge,10,primary,-49,11520,-0.4253472222222222,positive,0,0,2,0,0,4,0
+Audio,E100_minus_E10,Exact ridge,100,Exact ridge,10,stream/arriving_class_f1,-37,6480,-0.5709876543209876,positive,0,0,2,0,0,4,0
+Audio,E100_minus_E10,Exact ridge,100,Exact ridge,10,stream/new_accuracy,3499091231,100951250400,3.4661197529852488,positive,1,0,1,2,0,2,0
+Audio,E100_minus_E10,Exact ridge,100,Exact ridge,10,stream/old_accuracy,-21,800,-2.625,positive,0,0,2,0,0,4,0
+Audio,E100_minus_E10,Exact ridge,100,Exact ridge,10,stream/old_class_f1,-67,4800,-1.3958333333333333,positive,0,0,2,0,0,4,0
+Audio,E100_minus_E10,Exact ridge,100,Exact ridge,10,stream/open_world_f1,-319846983317053,32057588742379200,-0.9977262665866837,positive,0,0,2,0,0,4,0
+Audio,E100_minus_E10,Exact ridge,100,Exact ridge,10,stream/permanent_unknown_false_accept_rate,0,1,0.0,negative,0,2,0,0,4,0,0
+Audio,E100_minus_E10,Exact ridge,100,Exact ridge,10,stream/unknown_auroc,0,1,0.0,positive,0,2,0,0,4,0,0
+Audio,R100_minus_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,heldout/arriving_class_f1,-652678603,61845638400,-1.0553348948856514,positive,0,0,2,0,0,4,0
+Audio,R100_minus_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,heldout/new_accuracy,1851214512167,260858031033600,0.7096636069941634,positive,1,0,1,2,0,2,0
+Audio,R100_minus_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,heldout/old_accuracy,-41,1600,-2.5625,positive,0,0,2,0,0,4,0
+Audio,R100_minus_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,heldout/old_class_f1,-269417711,77597520000,-0.3471988679535119,positive,1,0,1,2,0,2,0
+Audio,R100_minus_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,heldout/open_world_f1,-8725860119028982822709,888424779853051721280000,-0.9821720776937658,positive,0,0,2,0,0,4,0
+Audio,R100_minus_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,heldout/permanent_unknown_false_accept_rate,0,1,0.0,negative,0,2,0,0,4,0,0
+Audio,R100_minus_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,heldout/unknown_auroc,0,1,0.0,positive,0,2,0,0,4,0,0
+Audio,R100_minus_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,primary,-49,11520,-0.4253472222222222,positive,0,0,2,0,0,4,0
+Audio,R100_minus_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,stream/arriving_class_f1,-5,864,-0.5787037037037037,positive,0,0,2,0,0,4,0
+Audio,R100_minus_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,stream/new_accuracy,1781736703,50475625200,3.5298952631893306,positive,1,0,1,2,0,2,0
+Audio,R100_minus_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,stream/old_accuracy,-21,800,-2.625,positive,0,0,2,0,0,4,0
+Audio,R100_minus_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,stream/old_class_f1,-17,1200,-1.4166666666666667,positive,0,0,2,0,0,4,0
+Audio,R100_minus_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,stream/open_world_f1,-5185415580208933,512921419878067200,-1.0109571133608772,positive,0,0,2,0,0,4,0
+Audio,R100_minus_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,stream/permanent_unknown_false_accept_rate,0,1,0.0,negative,0,2,0,0,4,0,0
+Audio,R100_minus_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,stream/unknown_auroc,0,1,0.0,positive,0,2,0,0,4,0,0
+Audio,old_selected_R10_minus_old_selected_E10,Robust Frequent Directions ridge,10,Exact ridge,10,heldout/arriving_class_f1,183179,661620960,0.027686396150448437,positive,1,0,1,3,0,1,0
+Audio,old_selected_R10_minus_old_selected_E10,Robust Frequent Directions ridge,10,Exact ridge,10,heldout/new_accuracy,3317761,16315353600,0.020335207445335415,positive,1,0,1,2,0,2,0
+Audio,old_selected_R10_minus_old_selected_E10,Robust Frequent Directions ridge,10,Exact ridge,10,heldout/old_accuracy,-9,6400,-0.140625,positive,0,0,2,0,1,3,0
+Audio,old_selected_R10_minus_old_selected_E10,Robust Frequent Directions ridge,10,Exact ridge,10,heldout/old_class_f1,-2111,23256000,-0.009077227382180943,positive,1,0,1,1,1,2,0
+Audio,old_selected_R10_minus_old_selected_E10,Robust Frequent Directions ridge,10,Exact ridge,10,heldout/open_world_f1,4802308090361,32682399317568000,0.01469386639486894,positive,2,0,0,3,0,1,0
+Audio,old_selected_R10_minus_old_selected_E10,Robust Frequent Directions ridge,10,Exact ridge,10,heldout/permanent_unknown_false_accept_rate,0,1,0.0,negative,0,2,0,0,4,0,0
+Audio,old_selected_R10_minus_old_selected_E10,Robust Frequent Directions ridge,10,Exact ridge,10,heldout/unknown_auroc,0,1,0.0,positive,0,2,0,0,4,0,0
+Audio,old_selected_R10_minus_old_selected_E10,Robust Frequent Directions ridge,10,Exact ridge,10,primary,0,1,0.0,positive,0,2,0,0,4,0,0
+Audio,old_selected_R10_minus_old_selected_E10,Robust Frequent Directions ridge,10,Exact ridge,10,stream/arriving_class_f1,1,12960,0.007716049382716049,positive,1,0,1,1,2,1,0
+Audio,old_selected_R10_minus_old_selected_E10,Robust Frequent Directions ridge,10,Exact ridge,10,stream/new_accuracy,-1,1568,-0.06377551020408163,positive,0,1,1,0,3,1,0
+Audio,old_selected_R10_minus_old_selected_E10,Robust Frequent Directions ridge,10,Exact ridge,10,stream/old_accuracy,0,1,0.0,positive,0,2,0,0,4,0,0
+Audio,old_selected_R10_minus_old_selected_E10,Robust Frequent Directions ridge,10,Exact ridge,10,stream/old_class_f1,0,1,0.0,positive,1,0,1,1,2,1,0
+Audio,old_selected_R10_minus_old_selected_E10,Robust Frequent Directions ridge,10,Exact ridge,10,stream/open_world_f1,1,15360,0.006510416666666667,positive,1,1,0,1,3,0,0
+Audio,old_selected_R10_minus_old_selected_E10,Robust Frequent Directions ridge,10,Exact ridge,10,stream/permanent_unknown_false_accept_rate,0,1,0.0,negative,0,2,0,0,4,0,0
+Audio,old_selected_R10_minus_old_selected_E10,Robust Frequent Directions ridge,10,Exact ridge,10,stream/unknown_auroc,0,1,0.0,positive,0,2,0,0,4,0,0
+Text,selected_R6_minus_selected_E6,Robust Frequent Directions ridge,10,Exact ridge,10,heldout/arriving_class_f1,-24708760779077,6180738245510400,-0.39977038013258515,positive,0,0,2,1,0,3,0
+Text,selected_R6_minus_selected_E6,Robust Frequent Directions ridge,10,Exact ridge,10,heldout/new_accuracy,99,44800,0.22098214285714285,positive,1,0,1,2,0,2,0
+Text,selected_R6_minus_selected_E6,Robust Frequent Directions ridge,10,Exact ridge,10,heldout/old_accuracy,-9,640,-1.40625,positive,0,0,2,0,0,4,0
+Text,selected_R6_minus_selected_E6,Robust Frequent Directions ridge,10,Exact ridge,10,heldout/old_class_f1,-5708481298782727,1299253539145161600,-0.4393662304386408,positive,1,0,1,2,0,2,0
+Text,selected_R6_minus_selected_E6,Robust Frequent Directions ridge,10,Exact ridge,10,heldout/open_world_f1,-5411152012674534529367,1498844867828641324992000,-0.36102148586688665,positive,1,0,1,1,0,3,0
+Text,selected_R6_minus_selected_E6,Robust Frequent Directions ridge,10,Exact ridge,10,heldout/permanent_unknown_false_accept_rate,0,1,0.0,negative,0,2,0,0,4,0,0
+Text,selected_R6_minus_selected_E6,Robust Frequent Directions ridge,10,Exact ridge,10,heldout/unknown_auroc,0,1,0.0,positive,0,2,0,0,4,0,0
+Text,selected_R6_minus_selected_E6,Robust Frequent Directions ridge,10,Exact ridge,10,primary,5,1536,0.3255208333333333,positive,2,0,0,4,0,0,0
+Text,selected_R6_minus_selected_E6,Robust Frequent Directions ridge,10,Exact ridge,10,stream/arriving_class_f1,-241630002664189,62382334850035200,-0.38733722173922874,positive,1,0,1,2,0,2,0
+Text,selected_R6_minus_selected_E6,Robust Frequent Directions ridge,10,Exact ridge,10,stream/new_accuracy,1109,147840,0.7501352813852814,positive,1,0,1,3,0,1,0
+Text,selected_R6_minus_selected_E6,Robust Frequent Directions ridge,10,Exact ridge,10,stream/old_accuracy,-1,40,-2.5,positive,0,0,2,0,0,4,0
+Text,selected_R6_minus_selected_E6,Robust Frequent Directions ridge,10,Exact ridge,10,stream/old_class_f1,-3946277829231709,379227616200576000,-1.0406092965403912,positive,0,0,2,0,0,4,0
+Text,selected_R6_minus_selected_E6,Robust Frequent Directions ridge,10,Exact ridge,10,stream/open_world_f1,-4899320744326373190571,1003197359068517733120000,-0.48837057833520003,positive,0,0,2,0,0,4,0
+Text,selected_R6_minus_selected_E6,Robust Frequent Directions ridge,10,Exact ridge,10,stream/permanent_unknown_false_accept_rate,0,1,0.0,negative,0,2,0,0,4,0,0
+Text,selected_R6_minus_selected_E6,Robust Frequent Directions ridge,10,Exact ridge,10,stream/unknown_auroc,0,1,0.0,positive,0,2,0,0,4,0,0
+Text,expanded_selected_E6_minus_old_selected_E10,Exact ridge,10,Exact ridge,10,heldout/arriving_class_f1,0,1,0.0,positive,0,2,0,0,4,0,0
+Text,expanded_selected_E6_minus_old_selected_E10,Exact ridge,10,Exact ridge,10,heldout/new_accuracy,0,1,0.0,positive,0,2,0,0,4,0,0
+Text,expanded_selected_E6_minus_old_selected_E10,Exact ridge,10,Exact ridge,10,heldout/old_accuracy,0,1,0.0,positive,0,2,0,0,4,0,0
+Text,expanded_selected_E6_minus_old_selected_E10,Exact ridge,10,Exact ridge,10,heldout/old_class_f1,0,1,0.0,positive,0,2,0,0,4,0,0
+Text,expanded_selected_E6_minus_old_selected_E10,Exact ridge,10,Exact ridge,10,heldout/open_world_f1,0,1,0.0,positive,0,2,0,0,4,0,0
+Text,expanded_selected_E6_minus_old_selected_E10,Exact ridge,10,Exact ridge,10,heldout/permanent_unknown_false_accept_rate,0,1,0.0,negative,0,2,0,0,4,0,0
+Text,expanded_selected_E6_minus_old_selected_E10,Exact ridge,10,Exact ridge,10,heldout/unknown_auroc,0,1,0.0,positive,0,2,0,0,4,0,0
+Text,expanded_selected_E6_minus_old_selected_E10,Exact ridge,10,Exact ridge,10,primary,0,1,0.0,positive,0,2,0,0,4,0,0
+Text,expanded_selected_E6_minus_old_selected_E10,Exact ridge,10,Exact ridge,10,stream/arriving_class_f1,0,1,0.0,positive,0,2,0,0,4,0,0
+Text,expanded_selected_E6_minus_old_selected_E10,Exact ridge,10,Exact ridge,10,stream/new_accuracy,0,1,0.0,positive,0,2,0,0,4,0,0
+Text,expanded_selected_E6_minus_old_selected_E10,Exact ridge,10,Exact ridge,10,stream/old_accuracy,0,1,0.0,positive,0,2,0,0,4,0,0
+Text,expanded_selected_E6_minus_old_selected_E10,Exact ridge,10,Exact ridge,10,stream/old_class_f1,0,1,0.0,positive,0,2,0,0,4,0,0
+Text,expanded_selected_E6_minus_old_selected_E10,Exact ridge,10,Exact ridge,10,stream/open_world_f1,0,1,0.0,positive,0,2,0,0,4,0,0
+Text,expanded_selected_E6_minus_old_selected_E10,Exact ridge,10,Exact ridge,10,stream/permanent_unknown_false_accept_rate,0,1,0.0,negative,0,2,0,0,4,0,0
+Text,expanded_selected_E6_minus_old_selected_E10,Exact ridge,10,Exact ridge,10,stream/unknown_auroc,0,1,0.0,positive,0,2,0,0,4,0,0
+Text,expanded_selected_R6_minus_old_selected_R10,Robust Frequent Directions ridge,10,Robust Frequent Directions ridge,10,heldout/arriving_class_f1,0,1,0.0,positive,0,2,0,0,4,0,0
+Text,expanded_selected_R6_minus_old_selected_R10,Robust Frequent Directions ridge,10,Robust Frequent Directions ridge,10,heldout/new_accuracy,0,1,0.0,positive,0,2,0,0,4,0,0
+Text,expanded_selected_R6_minus_old_selected_R10,Robust Frequent Directions ridge,10,Robust Frequent Directions ridge,10,heldout/old_accuracy,0,1,0.0,positive,0,2,0,0,4,0,0
+Text,expanded_selected_R6_minus_old_selected_R10,Robust Frequent Directions ridge,10,Robust Frequent Directions ridge,10,heldout/old_class_f1,0,1,0.0,positive,0,2,0,0,4,0,0
+Text,expanded_selected_R6_minus_old_selected_R10,Robust Frequent Directions ridge,10,Robust Frequent Directions ridge,10,heldout/open_world_f1,0,1,0.0,positive,0,2,0,0,4,0,0
+Text,expanded_selected_R6_minus_old_selected_R10,Robust Frequent Directions ridge,10,Robust Frequent Directions ridge,10,heldout/permanent_unknown_false_accept_rate,0,1,0.0,negative,0,2,0,0,4,0,0
+Text,expanded_selected_R6_minus_old_selected_R10,Robust Frequent Directions ridge,10,Robust Frequent Directions ridge,10,heldout/unknown_auroc,0,1,0.0,positive,0,2,0,0,4,0,0
+Text,expanded_selected_R6_minus_old_selected_R10,Robust Frequent Directions ridge,10,Robust Frequent Directions ridge,10,primary,0,1,0.0,positive,0,2,0,0,4,0,0
+Text,expanded_selected_R6_minus_old_selected_R10,Robust Frequent Directions ridge,10,Robust Frequent Directions ridge,10,stream/arriving_class_f1,0,1,0.0,positive,0,2,0,0,4,0,0
+Text,expanded_selected_R6_minus_old_selected_R10,Robust Frequent Directions ridge,10,Robust Frequent Directions ridge,10,stream/new_accuracy,0,1,0.0,positive,0,2,0,0,4,0,0
+Text,expanded_selected_R6_minus_old_selected_R10,Robust Frequent Directions ridge,10,Robust Frequent Directions ridge,10,stream/old_accuracy,0,1,0.0,positive,0,2,0,0,4,0,0
+Text,expanded_selected_R6_minus_old_selected_R10,Robust Frequent Directions ridge,10,Robust Frequent Directions ridge,10,stream/old_class_f1,0,1,0.0,positive,0,2,0,0,4,0,0
+Text,expanded_selected_R6_minus_old_selected_R10,Robust Frequent Directions ridge,10,Robust Frequent Directions ridge,10,stream/open_world_f1,0,1,0.0,positive,0,2,0,0,4,0,0
+Text,expanded_selected_R6_minus_old_selected_R10,Robust Frequent Directions ridge,10,Robust Frequent Directions ridge,10,stream/permanent_unknown_false_accept_rate,0,1,0.0,negative,0,2,0,0,4,0,0
+Text,expanded_selected_R6_minus_old_selected_R10,Robust Frequent Directions ridge,10,Robust Frequent Directions ridge,10,stream/unknown_auroc,0,1,0.0,positive,0,2,0,0,4,0,0
+Text,R100_minus_E100,Robust Frequent Directions ridge,100,Exact ridge,100,heldout/arriving_class_f1,-21096544863572648108629031,11935658421162221036222131200,-0.17675225043444562,positive,1,0,1,2,0,2,0
+Text,R100_minus_E100,Robust Frequent Directions ridge,100,Exact ridge,100,heldout/new_accuracy,-813,246400,-0.3299512987012987,positive,1,0,1,2,0,2,0
+Text,R100_minus_E100,Robust Frequent Directions ridge,100,Exact ridge,100,heldout/old_accuracy,-1,160,-0.625,positive,0,0,2,0,0,4,0
+Text,R100_minus_E100,Robust Frequent Directions ridge,100,Exact ridge,100,heldout/old_class_f1,-148675811412514849,25773810044830848000,-0.5768484021334401,positive,0,0,2,0,0,4,0
+Text,R100_minus_E100,Robust Frequent Directions ridge,100,Exact ridge,100,heldout/open_world_f1,-541869097204485056554909122067,223478626632899863596264653760000,-0.2424702108513462,positive,1,0,1,2,0,2,0
+Text,R100_minus_E100,Robust Frequent Directions ridge,100,Exact ridge,100,heldout/permanent_unknown_false_accept_rate,0,1,0.0,negative,0,2,0,0,4,0,0
+Text,R100_minus_E100,Robust Frequent Directions ridge,100,Exact ridge,100,heldout/unknown_auroc,0,1,0.0,positive,0,2,0,0,4,0,0
+Text,R100_minus_E100,Robust Frequent Directions ridge,100,Exact ridge,100,primary,-1,1536,-0.06510416666666667,positive,1,0,1,2,0,2,0
+Text,R100_minus_E100,Robust Frequent Directions ridge,100,Exact ridge,100,stream/arriving_class_f1,-791028701457014583617,191255317976324368166400,-0.4135982778554354,positive,0,0,2,1,0,3,0
+Text,R100_minus_E100,Robust Frequent Directions ridge,100,Exact ridge,100,stream/new_accuracy,-293,100800,-0.2906746031746032,positive,0,0,2,1,0,3,0
+Text,R100_minus_E100,Robust Frequent Directions ridge,100,Exact ridge,100,stream/old_accuracy,-11,960,-1.1458333333333333,positive,0,0,2,0,0,4,0
+Text,R100_minus_E100,Robust Frequent Directions ridge,100,Exact ridge,100,stream/old_class_f1,-208073856577,25780455500800,-0.8070992251108333,positive,0,0,2,0,0,4,0
+Text,R100_minus_E100,Robust Frequent Directions ridge,100,Exact ridge,100,stream/open_world_f1,-110765798129192535646140029,23387975317598119235175168000,-0.4736014837755006,positive,0,0,2,0,0,4,0
+Text,R100_minus_E100,Robust Frequent Directions ridge,100,Exact ridge,100,stream/permanent_unknown_false_accept_rate,0,1,0.0,negative,0,2,0,0,4,0,0
+Text,R100_minus_E100,Robust Frequent Directions ridge,100,Exact ridge,100,stream/unknown_auroc,0,1,0.0,positive,0,2,0,0,4,0,0
+Text,E100_minus_E10,Exact ridge,100,Exact ridge,10,heldout/arriving_class_f1,-809455851927902608961863,41587660004049550648857600,-1.9463847012529265,positive,0,0,2,0,0,4,0
+Text,E100_minus_E10,Exact ridge,100,Exact ridge,10,heldout/new_accuracy,2771,369600,0.7497294372294372,positive,1,0,1,2,0,2,0
+Text,E100_minus_E10,Exact ridge,100,Exact ridge,10,heldout/old_accuracy,-189,2560,-7.3828125,positive,0,0,2,0,0,4,0
+Text,E100_minus_E10,Exact ridge,100,Exact ridge,10,heldout/old_class_f1,-8564793579180988463,340320604447055232000,-2.5166838173365553,positive,1,0,1,2,0,2,0
+Text,E100_minus_E10,Exact ridge,100,Exact ridge,10,heldout/open_world_f1,-54991989665523885251957695789,3381769885995962626929603840000,-1.626130444098157,positive,1,0,1,2,0,2,0
+Text,E100_minus_E10,Exact ridge,100,Exact ridge,10,heldout/permanent_unknown_false_accept_rate,0,1,0.0,negative,0,2,0,0,4,0,0
+Text,E100_minus_E10,Exact ridge,100,Exact ridge,10,heldout/unknown_auroc,0,1,0.0,positive,0,2,0,0,4,0,0
+Text,E100_minus_E10,Exact ridge,100,Exact ridge,10,primary,-7,4608,-0.1519097222222222,positive,1,0,1,2,0,2,0
+Text,E100_minus_E10,Exact ridge,100,Exact ridge,10,stream/arriving_class_f1,-478173705627791171,21877753143024979200,-2.1856618570551953,positive,0,0,2,0,0,4,0
+Text,E100_minus_E10,Exact ridge,100,Exact ridge,10,stream/new_accuracy,14429,1108800,1.3013167388167388,positive,1,0,1,3,0,1,0
+Text,E100_minus_E10,Exact ridge,100,Exact ridge,10,stream/old_accuracy,-229,1920,-11.927083333333334,positive,0,0,2,0,0,4,0
+Text,E100_minus_E10,Exact ridge,100,Exact ridge,10,stream/old_class_f1,-21523519646717016503,421715085662812032000,-5.103805952990364,positive,0,0,2,0,0,4,0
+Text,E100_minus_E10,Exact ridge,100,Exact ridge,10,stream/open_world_f1,-282838729483356435276259693,9174804147196070710607280000,-3.0827767540933864,positive,0,0,2,0,0,4,0
+Text,E100_minus_E10,Exact ridge,100,Exact ridge,10,stream/permanent_unknown_false_accept_rate,0,1,0.0,negative,0,2,0,0,4,0,0
+Text,E100_minus_E10,Exact ridge,100,Exact ridge,10,stream/unknown_auroc,0,1,0.0,positive,0,2,0,0,4,0,0
+Text,R100_minus_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,heldout/arriving_class_f1,-6914587445383675372697,401225575539942888134400,-1.7233665715547868,positive,0,0,2,0,0,4,0
+Text,R100_minus_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,heldout/new_accuracy,2939,1478400,0.19879599567099568,positive,1,0,1,2,0,2,0
+Text,R100_minus_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,heldout/old_accuracy,-169,2560,-6.6015625,positive,0,0,2,0,0,4,0
+Text,R100_minus_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,heldout/old_class_f1,-123773811858530957323,4663378717459285824000,-2.6541659890313545,positive,1,0,1,1,0,3,0
+Text,R100_minus_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,heldout/open_world_f1,-201141326714597898289607235661,13342007560173126184851621120000,-1.5075791690826166,positive,1,0,1,1,0,3,0
+Text,R100_minus_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,heldout/permanent_unknown_false_accept_rate,0,1,0.0,negative,0,2,0,0,4,0,0
+Text,R100_minus_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,heldout/unknown_auroc,0,1,0.0,positive,0,2,0,0,4,0,0
+Text,R100_minus_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,primary,-25,4608,-0.5425347222222222,positive,1,0,1,2,0,2,0
+Text,R100_minus_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,stream/arriving_class_f1,-1199778843158577001,54241440152105606400,-2.2119229131714024,positive,0,0,2,0,0,4,0
+Text,R100_minus_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,stream/new_accuracy,5777,2217600,0.26050685425685427,positive,1,0,1,3,0,1,0
+Text,R100_minus_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,stream/old_accuracy,-203,1920,-10.572916666666666,positive,0,0,2,0,0,4,0
+Text,R100_minus_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,stream/old_class_f1,-407890251814637,8375061017523200,-4.870295881560807,positive,0,0,2,0,0,4,0
+Text,R100_minus_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,stream/open_world_f1,-502623195680693794019629,16382722973940963319680000,-3.068007659533687,positive,0,0,2,0,0,4,0
+Text,R100_minus_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,stream/permanent_unknown_false_accept_rate,0,1,0.0,negative,0,2,0,0,4,0,0
+Text,R100_minus_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,stream/unknown_auroc,0,1,0.0,positive,0,2,0,0,4,0,0
+Text,old_selected_R10_minus_old_selected_E10,Robust Frequent Directions ridge,10,Exact ridge,10,heldout/arriving_class_f1,-24708760779077,6180738245510400,-0.39977038013258515,positive,0,0,2,1,0,3,0
+Text,old_selected_R10_minus_old_selected_E10,Robust Frequent Directions ridge,10,Exact ridge,10,heldout/new_accuracy,99,44800,0.22098214285714285,positive,1,0,1,2,0,2,0
+Text,old_selected_R10_minus_old_selected_E10,Robust Frequent Directions ridge,10,Exact ridge,10,heldout/old_accuracy,-9,640,-1.40625,positive,0,0,2,0,0,4,0
+Text,old_selected_R10_minus_old_selected_E10,Robust Frequent Directions ridge,10,Exact ridge,10,heldout/old_class_f1,-5708481298782727,1299253539145161600,-0.4393662304386408,positive,1,0,1,2,0,2,0
+Text,old_selected_R10_minus_old_selected_E10,Robust Frequent Directions ridge,10,Exact ridge,10,heldout/open_world_f1,-5411152012674534529367,1498844867828641324992000,-0.36102148586688665,positive,1,0,1,1,0,3,0
+Text,old_selected_R10_minus_old_selected_E10,Robust Frequent Directions ridge,10,Exact ridge,10,heldout/permanent_unknown_false_accept_rate,0,1,0.0,negative,0,2,0,0,4,0,0
+Text,old_selected_R10_minus_old_selected_E10,Robust Frequent Directions ridge,10,Exact ridge,10,heldout/unknown_auroc,0,1,0.0,positive,0,2,0,0,4,0,0
+Text,old_selected_R10_minus_old_selected_E10,Robust Frequent Directions ridge,10,Exact ridge,10,primary,5,1536,0.3255208333333333,positive,2,0,0,4,0,0,0
+Text,old_selected_R10_minus_old_selected_E10,Robust Frequent Directions ridge,10,Exact ridge,10,stream/arriving_class_f1,-241630002664189,62382334850035200,-0.38733722173922874,positive,1,0,1,2,0,2,0
+Text,old_selected_R10_minus_old_selected_E10,Robust Frequent Directions ridge,10,Exact ridge,10,stream/new_accuracy,1109,147840,0.7501352813852814,positive,1,0,1,3,0,1,0
+Text,old_selected_R10_minus_old_selected_E10,Robust Frequent Directions ridge,10,Exact ridge,10,stream/old_accuracy,-1,40,-2.5,positive,0,0,2,0,0,4,0
+Text,old_selected_R10_minus_old_selected_E10,Robust Frequent Directions ridge,10,Exact ridge,10,stream/old_class_f1,-3946277829231709,379227616200576000,-1.0406092965403912,positive,0,0,2,0,0,4,0
+Text,old_selected_R10_minus_old_selected_E10,Robust Frequent Directions ridge,10,Exact ridge,10,stream/open_world_f1,-4899320744326373190571,1003197359068517733120000,-0.48837057833520003,positive,0,0,2,0,0,4,0
+Text,old_selected_R10_minus_old_selected_E10,Robust Frequent Directions ridge,10,Exact ridge,10,stream/permanent_unknown_false_accept_rate,0,1,0.0,negative,0,2,0,0,4,0,0
+Text,old_selected_R10_minus_old_selected_E10,Robust Frequent Directions ridge,10,Exact ridge,10,stream/unknown_auroc,0,1,0.0,positive,0,2,0,0,4,0,0

@@ -1,0 +1,73 @@
+domain,delay,method,seed,seed_percent,mean_percent,n,d,mean_n,mean_d,cohort
+Image,4,Exact ridge,64511,7.847222222222222,8.33767361111111,113,1440,1921,23040,Four paired protocol seeds
+Image,4,Exact ridge,64512,7.65625,8.33767361111111,49,640,1921,23040,Four paired protocol seeds
+Image,4,Exact ridge,64513,10.32986111111111,8.33767361111111,119,1152,1921,23040,Four paired protocol seeds
+Image,4,Exact ridge,64514,7.517361111111111,8.33767361111111,433,5760,1921,23040,Four paired protocol seeds
+Image,4,Correction-matched exact ridge,64511,17.083333333333332,17.38715277777778,41,240,2003,11520,Four paired protocol seeds
+Image,4,Correction-matched exact ridge,64512,14.98263888888889,17.38715277777778,863,5760,2003,11520,Four paired protocol seeds
+Image,4,Correction-matched exact ridge,64513,18.663194444444443,17.38715277777778,215,1152,2003,11520,Four paired protocol seeds
+Image,4,Correction-matched exact ridge,64514,18.819444444444443,17.38715277777778,271,1440,2003,11520,Four paired protocol seeds
+Image,4,Robust Frequent Directions ridge,64511,16.961805555555557,17.24392361111111,977,5760,3973,23040,Four paired protocol seeds
+Image,4,Robust Frequent Directions ridge,64512,14.913194444444445,17.24392361111111,859,5760,3973,23040,Four paired protocol seeds
+Image,4,Robust Frequent Directions ridge,64513,18.541666666666668,17.24392361111111,89,480,3973,23040,Four paired protocol seeds
+Image,4,Robust Frequent Directions ridge,64514,18.55902777777778,17.24392361111111,1069,5760,3973,23040,Four paired protocol seeds
+Image,8,Exact ridge,64511,1.7361111111111112,2.0659722222222223,5,288,119,5760,Four paired protocol seeds
+Image,8,Exact ridge,64512,1.7534722222222223,2.0659722222222223,101,5760,119,5760,Four paired protocol seeds
+Image,8,Exact ridge,64513,3.1597222222222223,2.0659722222222223,91,2880,119,5760,Four paired protocol seeds
+Image,8,Exact ridge,64514,1.6145833333333333,2.0659722222222223,31,1920,119,5760,Four paired protocol seeds
+Image,8,Correction-matched exact ridge,64511,6.180555555555555,6.258680555555555,89,1440,721,11520,Four paired protocol seeds
+Image,8,Correction-matched exact ridge,64512,4.670138888888889,6.258680555555555,269,5760,721,11520,Four paired protocol seeds
+Image,8,Correction-matched exact ridge,64513,7.1875,6.258680555555555,23,320,721,11520,Four paired protocol seeds
+Image,8,Correction-matched exact ridge,64514,6.996527777777778,6.258680555555555,403,5760,721,11520,Four paired protocol seeds
+Image,8,Robust Frequent Directions ridge,64511,6.145833333333333,6.197916666666667,59,960,119,1920,Four paired protocol seeds
+Image,8,Robust Frequent Directions ridge,64512,4.652777777777778,6.197916666666667,67,1440,119,1920,Four paired protocol seeds
+Image,8,Robust Frequent Directions ridge,64513,7.100694444444445,6.197916666666667,409,5760,119,1920,Four paired protocol seeds
+Image,8,Robust Frequent Directions ridge,64514,6.892361111111111,6.197916666666667,397,5760,119,1920,Four paired protocol seeds
+Audio,4,Exact ridge,64611,22.63888888888889,21.70138888888889,163,720,125,576,Four paired protocol seeds
+Audio,4,Exact ridge,64612,19.0625,21.70138888888889,61,320,125,576,Four paired protocol seeds
+Audio,4,Exact ridge,64613,24.54861111111111,21.70138888888889,707,2880,125,576,Four paired protocol seeds
+Audio,4,Exact ridge,64614,20.555555555555557,21.70138888888889,37,180,125,576,Four paired protocol seeds
+Audio,4,Correction-matched exact ridge,64611,27.32638888888889,25.859375,787,2880,331,1280,Four paired protocol seeds
+Audio,4,Correction-matched exact ridge,64612,23.57638888888889,25.859375,679,2880,331,1280,Four paired protocol seeds
+Audio,4,Correction-matched exact ridge,64613,29.618055555555557,25.859375,853,2880,331,1280,Four paired protocol seeds
+Audio,4,Correction-matched exact ridge,64614,22.916666666666668,25.859375,11,48,331,1280,Four paired protocol seeds
+Audio,4,Robust Frequent Directions ridge,64611,27.256944444444443,25.84201388888889,157,576,2977,11520,Four paired protocol seeds
+Audio,4,Robust Frequent Directions ridge,64612,23.541666666666668,25.84201388888889,113,480,2977,11520,Four paired protocol seeds
+Audio,4,Robust Frequent Directions ridge,64613,29.65277777777778,25.84201388888889,427,1440,2977,11520,Four paired protocol seeds
+Audio,4,Robust Frequent Directions ridge,64614,22.916666666666668,25.84201388888889,11,48,2977,11520,Four paired protocol seeds
+Audio,8,Exact ridge,64611,9.131944444444445,8.871527777777779,263,2880,511,5760,Four paired protocol seeds
+Audio,8,Exact ridge,64612,7.256944444444445,8.871527777777779,209,2880,511,5760,Four paired protocol seeds
+Audio,8,Exact ridge,64613,10.79861111111111,8.871527777777779,311,2880,511,5760,Four paired protocol seeds
+Audio,8,Exact ridge,64614,8.29861111111111,8.871527777777779,239,2880,511,5760,Four paired protocol seeds
+Audio,8,Correction-matched exact ridge,64611,9.791666666666666,9.51388888888889,47,480,137,1440,Four paired protocol seeds
+Audio,8,Correction-matched exact ridge,64612,8.090277777777779,9.51388888888889,233,2880,137,1440,Four paired protocol seeds
+Audio,8,Correction-matched exact ridge,64613,11.527777777777779,9.51388888888889,83,720,137,1440,Four paired protocol seeds
+Audio,8,Correction-matched exact ridge,64614,8.645833333333334,9.51388888888889,83,960,137,1440,Four paired protocol seeds
+Audio,8,Robust Frequent Directions ridge,64611,9.722222222222221,9.505208333333334,7,72,73,768,Four paired protocol seeds
+Audio,8,Robust Frequent Directions ridge,64612,8.125,9.505208333333334,13,160,73,768,Four paired protocol seeds
+Audio,8,Robust Frequent Directions ridge,64613,11.527777777777779,9.505208333333334,83,720,73,768,Four paired protocol seeds
+Audio,8,Robust Frequent Directions ridge,64614,8.645833333333334,9.505208333333334,83,960,73,768,Four paired protocol seeds
+Text,4,Exact ridge,64611,11.979166666666666,8.57204861111111,23,192,395,4608,Four paired protocol seeds
+Text,4,Exact ridge,64612,7.725694444444445,8.57204861111111,89,1152,395,4608,Four paired protocol seeds
+Text,4,Exact ridge,64613,5.46875,8.57204861111111,7,128,395,4608,Four paired protocol seeds
+Text,4,Exact ridge,64614,9.114583333333334,8.57204861111111,35,384,395,4608,Four paired protocol seeds
+Text,4,Correction-matched exact ridge,64611,25.17361111111111,22.200520833333332,145,576,341,1536,Four paired protocol seeds
+Text,4,Correction-matched exact ridge,64612,20.3125,22.200520833333332,13,64,341,1536,Four paired protocol seeds
+Text,4,Correction-matched exact ridge,64613,20.572916666666668,22.200520833333332,79,384,341,1536,Four paired protocol seeds
+Text,4,Correction-matched exact ridge,64614,22.743055555555557,22.200520833333332,131,576,341,1536,Four paired protocol seeds
+Text,4,Robust Frequent Directions ridge,64611,25.520833333333332,21.83159722222222,49,192,503,2304,Four paired protocol seeds
+Text,4,Robust Frequent Directions ridge,64612,19.87847222222222,21.83159722222222,229,1152,503,2304,Four paired protocol seeds
+Text,4,Robust Frequent Directions ridge,64613,19.53125,21.83159722222222,25,128,503,2304,Four paired protocol seeds
+Text,4,Robust Frequent Directions ridge,64614,22.395833333333332,21.83159722222222,43,192,503,2304,Four paired protocol seeds
+Text,8,Exact ridge,64611,4.774305555555555,3.2769097222222223,55,1152,151,4608,Four paired protocol seeds
+Text,8,Exact ridge,64612,3.298611111111111,3.2769097222222223,19,576,151,4608,Four paired protocol seeds
+Text,8,Exact ridge,64613,1.9965277777777777,3.2769097222222223,23,1152,151,4608,Four paired protocol seeds
+Text,8,Exact ridge,64614,3.0381944444444446,3.2769097222222223,35,1152,151,4608,Four paired protocol seeds
+Text,8,Correction-matched exact ridge,64611,10.503472222222221,9.071180555555555,121,1152,209,2304,Four paired protocol seeds
+Text,8,Correction-matched exact ridge,64612,8.159722222222221,9.071180555555555,47,576,209,2304,Four paired protocol seeds
+Text,8,Correction-matched exact ridge,64613,8.506944444444445,9.071180555555555,49,576,209,2304,Four paired protocol seeds
+Text,8,Correction-matched exact ridge,64614,9.114583333333334,9.071180555555555,35,384,209,2304,Four paired protocol seeds
+Text,8,Robust Frequent Directions ridge,64611,10.503472222222221,8.875868055555555,121,1152,409,4608,Four paired protocol seeds
+Text,8,Robust Frequent Directions ridge,64612,7.986111111111111,8.875868055555555,23,288,409,4608,Four paired protocol seeds
+Text,8,Robust Frequent Directions ridge,64613,7.986111111111111,8.875868055555555,23,288,409,4608,Four paired protocol seeds
+Text,8,Robust Frequent Directions ridge,64614,9.027777777777779,8.875868055555555,13,144,409,4608,Four paired protocol seeds

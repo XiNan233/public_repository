@@ -1,0 +1,13 @@
+domain,comparison,candidate_method,candidate_lambda,reference_method,reference_lambda,endpoint,seed,n,d,difference_pp,direction,grid
+Image,selected_R6_minus_selected_E6,Robust Frequent Directions ridge,10,Exact ridge,100,primary,64513,-77,11520,-0.6684027777777778,negative,six candidates
+Image,selected_R6_minus_selected_E6,Robust Frequent Directions ridge,10,Exact ridge,100,primary,64514,1,576,0.1736111111111111,positive,six candidates
+Image,old_selected_R10_minus_old_selected_E10,Robust Frequent Directions ridge,10,Exact ridge,10,primary,64513,7,2880,0.24305555555555555,positive,five candidates
+Image,old_selected_R10_minus_old_selected_E10,Robust Frequent Directions ridge,10,Exact ridge,10,primary,64514,-1,2304,-0.043402777777777776,negative,five candidates
+Audio,selected_R6_minus_selected_E6,Robust Frequent Directions ridge,100,Exact ridge,100,primary,64613,0,1,0.0,zero,six candidates
+Audio,selected_R6_minus_selected_E6,Robust Frequent Directions ridge,100,Exact ridge,100,primary,64614,0,1,0.0,zero,six candidates
+Audio,old_selected_R10_minus_old_selected_E10,Robust Frequent Directions ridge,10,Exact ridge,10,primary,64613,0,1,0.0,zero,five candidates
+Audio,old_selected_R10_minus_old_selected_E10,Robust Frequent Directions ridge,10,Exact ridge,10,primary,64614,0,1,0.0,zero,five candidates
+Text,selected_R6_minus_selected_E6,Robust Frequent Directions ridge,10,Exact ridge,10,primary,64613,5,1152,0.4340277777777778,positive,six candidates
+Text,selected_R6_minus_selected_E6,Robust Frequent Directions ridge,10,Exact ridge,10,primary,64614,5,2304,0.2170138888888889,positive,six candidates
+Text,old_selected_R10_minus_old_selected_E10,Robust Frequent Directions ridge,10,Exact ridge,10,primary,64613,5,1152,0.4340277777777778,positive,five candidates
+Text,old_selected_R10_minus_old_selected_E10,Robust Frequent Directions ridge,10,Exact ridge,10,primary,64614,5,2304,0.2170138888888889,positive,five candidates

@@ -1,0 +1,10 @@
+include LICENSE README.md THIRD_PARTY.md requirements-tested.txt
+recursive-include configs *.json
+recursive-include docs *.md
+recursive-include reference_results *.csv *.md
+recursive-include analyses *.py *.md *.json *.csv
+recursive-include lean_proofs *.lean *.toml README.md lean-toolchain
+recursive-include tests *.py
+global-exclude *.py[cod]
+prune build
+prune dist

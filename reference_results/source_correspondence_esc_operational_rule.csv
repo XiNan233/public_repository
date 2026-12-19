@@ -1,0 +1,2 @@
+recipe_json
+"{""candidate_universe"":""all official CSV folds1-4, no mirror fold/category filter"",""rho_min"":0.995,""relative_L2_max"":0.1,""both_global_rho_gaps_min"":0.005,""relative_L2_denominator"":""mirror raw L2 norm"",""sample_count"":80000,""poly_up"":160,""poly_down"":441,""window"":[""kaiser"",5],""padtype"":""constant"",""cval"":0,""gain_fit"":false,""lag_fit"":false,""zero_norm"":""UNRESOLVED even if canonical representations coincide""}"

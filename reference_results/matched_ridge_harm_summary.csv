@@ -1,0 +1,19 @@
+domain,comparison,harm_scope,negative_correct_effects,positive_wrong_effects,total
+Image,Tuned RFD minus selected exact ridge,primary_class,29,not-applicable,240
+Image,Tuned RFD minus selected exact ridge,scope_class,398,398,800
+Image,Tuned RFD minus canonical RFD,primary_class,20,not-applicable,240
+Image,Tuned RFD minus canonical RFD,scope_class,277,277,800
+Image,Canonical RFD minus selected exact ridge,primary_class,57,not-applicable,240
+Image,Canonical RFD minus selected exact ridge,scope_class,382,382,800
+Audio,Tuned RFD minus selected exact ridge,primary_class,0,not-applicable,120
+Audio,Tuned RFD minus selected exact ridge,scope_class,5,5,400
+Audio,Tuned RFD minus canonical RFD,primary_class,2,not-applicable,120
+Audio,Tuned RFD minus canonical RFD,scope_class,15,15,400
+Audio,Canonical RFD minus selected exact ridge,primary_class,15,not-applicable,120
+Audio,Canonical RFD minus selected exact ridge,scope_class,36,36,400
+Text,Tuned RFD minus selected exact ridge,primary_class,12,not-applicable,48
+Text,Tuned RFD minus selected exact ridge,scope_class,60,60,160
+Text,Tuned RFD minus canonical RFD,primary_class,4,not-applicable,48
+Text,Tuned RFD minus canonical RFD,scope_class,39,39,160
+Text,Canonical RFD minus selected exact ridge,primary_class,21,not-applicable,48
+Text,Canonical RFD minus selected exact ridge,scope_class,52,52,160

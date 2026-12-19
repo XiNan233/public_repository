@@ -1,0 +1,1225 @@
+domain,comparison,seed,delay,class_label,difference_n,difference_d,difference_pp,negative_effect
+Image,Tuned RFD minus selected exact ridge,64513,4,32,-1,48,-2.0833333333333335,True
+Image,Tuned RFD minus selected exact ridge,64513,4,43,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,4,55,1,48,2.0833333333333335,False
+Image,Tuned RFD minus selected exact ridge,64513,4,87,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,4,46,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,4,92,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,4,53,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,4,75,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,4,56,-1,96,-1.0416666666666667,True
+Image,Tuned RFD minus selected exact ridge,64513,4,19,-1,96,-1.0416666666666667,True
+Image,Tuned RFD minus selected exact ridge,64513,4,17,-1,48,-2.0833333333333335,True
+Image,Tuned RFD minus selected exact ridge,64513,4,69,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,4,62,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,4,39,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,4,18,-1,96,-1.0416666666666667,True
+Image,Tuned RFD minus selected exact ridge,64513,4,37,1,96,1.0416666666666667,False
+Image,Tuned RFD minus selected exact ridge,64513,4,70,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,4,78,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,4,84,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,4,13,1,48,2.0833333333333335,False
+Image,Tuned RFD minus selected exact ridge,64513,4,79,1,96,1.0416666666666667,False
+Image,Tuned RFD minus selected exact ridge,64513,4,65,-1,48,-2.0833333333333335,True
+Image,Tuned RFD minus selected exact ridge,64513,4,83,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,4,89,-1,48,-2.0833333333333335,True
+Image,Tuned RFD minus selected exact ridge,64513,4,36,1,32,3.125,False
+Image,Tuned RFD minus selected exact ridge,64513,4,31,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,4,38,1,96,1.0416666666666667,False
+Image,Tuned RFD minus selected exact ridge,64513,4,57,1,48,2.0833333333333335,False
+Image,Tuned RFD minus selected exact ridge,64513,4,0,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,4,48,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,4,10,1,96,1.0416666666666667,False
+Image,Tuned RFD minus selected exact ridge,64513,4,96,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,4,71,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,4,40,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,4,86,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,4,74,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,4,3,1,32,3.125,False
+Image,Tuned RFD minus selected exact ridge,64513,4,44,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,4,8,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,4,67,1,96,1.0416666666666667,False
+Image,Tuned RFD minus selected exact ridge,64513,4,95,1,48,2.0833333333333335,False
+Image,Tuned RFD minus selected exact ridge,64513,4,98,-1,48,-2.0833333333333335,True
+Image,Tuned RFD minus selected exact ridge,64513,4,7,1,48,2.0833333333333335,False
+Image,Tuned RFD minus selected exact ridge,64513,4,91,1,96,1.0416666666666667,False
+Image,Tuned RFD minus selected exact ridge,64513,4,52,1,48,2.0833333333333335,False
+Image,Tuned RFD minus selected exact ridge,64513,4,33,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,4,80,1,96,1.0416666666666667,False
+Image,Tuned RFD minus selected exact ridge,64513,4,88,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,4,35,1,96,1.0416666666666667,False
+Image,Tuned RFD minus selected exact ridge,64513,4,68,-1,96,-1.0416666666666667,True
+Image,Tuned RFD minus selected exact ridge,64513,4,82,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,4,54,-1,96,-1.0416666666666667,True
+Image,Tuned RFD minus selected exact ridge,64513,4,45,1,12,8.333333333333334,False
+Image,Tuned RFD minus selected exact ridge,64513,4,90,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,4,27,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,4,25,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,4,51,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,4,30,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,4,49,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,4,63,-1,96,-1.0416666666666667,True
+Image,Tuned RFD minus selected exact ridge,64513,8,32,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,8,43,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,8,55,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,8,87,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,8,46,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,8,92,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,8,53,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,8,75,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,8,56,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,8,19,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,8,17,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,8,69,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,8,62,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,8,39,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,8,18,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,8,37,1,96,1.0416666666666667,False
+Image,Tuned RFD minus selected exact ridge,64513,8,70,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,8,78,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,8,84,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,8,13,1,48,2.0833333333333335,False
+Image,Tuned RFD minus selected exact ridge,64513,8,79,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,8,65,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,8,83,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,8,89,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,8,36,1,48,2.0833333333333335,False
+Image,Tuned RFD minus selected exact ridge,64513,8,31,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,8,38,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,8,57,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,8,0,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,8,48,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,8,10,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,8,96,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,8,71,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,8,40,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,8,86,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,8,74,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,8,3,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,8,44,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,8,8,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,8,67,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,8,95,1,48,2.0833333333333335,False
+Image,Tuned RFD minus selected exact ridge,64513,8,98,-1,96,-1.0416666666666667,True
+Image,Tuned RFD minus selected exact ridge,64513,8,7,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,8,91,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,8,52,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,8,33,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,8,80,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,8,88,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,8,35,1,48,2.0833333333333335,False
+Image,Tuned RFD minus selected exact ridge,64513,8,68,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,8,82,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,8,54,-1,96,-1.0416666666666667,True
+Image,Tuned RFD minus selected exact ridge,64513,8,45,1,48,2.0833333333333335,False
+Image,Tuned RFD minus selected exact ridge,64513,8,90,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,8,27,1,96,1.0416666666666667,False
+Image,Tuned RFD minus selected exact ridge,64513,8,25,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,8,51,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,8,30,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,8,49,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64513,8,63,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,4,86,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,4,20,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,4,42,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,4,59,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,4,13,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,4,7,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,4,21,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,4,67,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,4,65,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,4,52,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,4,14,-1,48,-2.0833333333333335,True
+Image,Tuned RFD minus selected exact ridge,64514,4,63,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,4,48,-1,96,-1.0416666666666667,True
+Image,Tuned RFD minus selected exact ridge,64514,4,92,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,4,66,-1,96,-1.0416666666666667,True
+Image,Tuned RFD minus selected exact ridge,64514,4,41,-1,96,-1.0416666666666667,True
+Image,Tuned RFD minus selected exact ridge,64514,4,73,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,4,31,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,4,46,1,48,2.0833333333333335,False
+Image,Tuned RFD minus selected exact ridge,64514,4,25,-1,96,-1.0416666666666667,True
+Image,Tuned RFD minus selected exact ridge,64514,4,69,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,4,79,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,4,40,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,4,45,1,96,1.0416666666666667,False
+Image,Tuned RFD minus selected exact ridge,64514,4,78,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,4,28,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,4,35,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,4,88,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,4,22,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,4,27,-1,96,-1.0416666666666667,True
+Image,Tuned RFD minus selected exact ridge,64514,4,44,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,4,30,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,4,70,-1,48,-2.0833333333333335,True
+Image,Tuned RFD minus selected exact ridge,64514,4,68,-1,96,-1.0416666666666667,True
+Image,Tuned RFD minus selected exact ridge,64514,4,96,-1,96,-1.0416666666666667,True
+Image,Tuned RFD minus selected exact ridge,64514,4,64,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,4,23,1,48,2.0833333333333335,False
+Image,Tuned RFD minus selected exact ridge,64514,4,98,1,48,2.0833333333333335,False
+Image,Tuned RFD minus selected exact ridge,64514,4,57,1,96,1.0416666666666667,False
+Image,Tuned RFD minus selected exact ridge,64514,4,49,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,4,18,1,96,1.0416666666666667,False
+Image,Tuned RFD minus selected exact ridge,64514,4,85,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,4,55,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,4,76,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,4,97,-5,96,-5.208333333333333,True
+Image,Tuned RFD minus selected exact ridge,64514,4,89,1,32,3.125,False
+Image,Tuned RFD minus selected exact ridge,64514,4,2,1,96,1.0416666666666667,False
+Image,Tuned RFD minus selected exact ridge,64514,4,99,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,4,77,-1,96,-1.0416666666666667,True
+Image,Tuned RFD minus selected exact ridge,64514,4,12,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,4,60,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,4,38,-1,48,-2.0833333333333335,True
+Image,Tuned RFD minus selected exact ridge,64514,4,90,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,4,34,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,4,75,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,4,62,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,4,32,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,4,3,-1,48,-2.0833333333333335,True
+Image,Tuned RFD minus selected exact ridge,64514,4,83,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,4,10,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,8,86,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,8,20,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,8,42,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,8,59,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,8,13,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,8,7,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,8,21,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,8,67,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,8,65,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,8,52,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,8,14,-1,96,-1.0416666666666667,True
+Image,Tuned RFD minus selected exact ridge,64514,8,63,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,8,48,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,8,92,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,8,66,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,8,41,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,8,73,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,8,31,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,8,46,1,96,1.0416666666666667,False
+Image,Tuned RFD minus selected exact ridge,64514,8,25,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,8,69,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,8,79,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,8,40,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,8,45,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,8,78,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,8,28,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,8,35,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,8,88,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,8,22,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,8,27,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,8,44,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,8,30,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,8,70,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,8,68,-1,96,-1.0416666666666667,True
+Image,Tuned RFD minus selected exact ridge,64514,8,96,-1,96,-1.0416666666666667,True
+Image,Tuned RFD minus selected exact ridge,64514,8,64,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,8,23,1,96,1.0416666666666667,False
+Image,Tuned RFD minus selected exact ridge,64514,8,98,1,48,2.0833333333333335,False
+Image,Tuned RFD minus selected exact ridge,64514,8,57,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,8,49,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,8,18,1,96,1.0416666666666667,False
+Image,Tuned RFD minus selected exact ridge,64514,8,85,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,8,55,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,8,76,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,8,97,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,8,89,1,96,1.0416666666666667,False
+Image,Tuned RFD minus selected exact ridge,64514,8,2,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,8,99,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,8,77,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,8,12,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,8,60,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,8,38,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,8,90,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,8,34,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,8,75,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,8,62,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,8,32,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,8,3,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,8,83,0,1,0.0,False
+Image,Tuned RFD minus selected exact ridge,64514,8,10,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,4,32,-1,32,-3.125,True
+Image,Tuned RFD minus canonical RFD,64513,4,43,7,96,7.291666666666667,False
+Image,Tuned RFD minus canonical RFD,64513,4,55,1,48,2.0833333333333335,False
+Image,Tuned RFD minus canonical RFD,64513,4,87,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,4,46,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,4,92,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,4,53,1,96,1.0416666666666667,False
+Image,Tuned RFD minus canonical RFD,64513,4,75,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,4,56,1,24,4.166666666666667,False
+Image,Tuned RFD minus canonical RFD,64513,4,19,1,32,3.125,False
+Image,Tuned RFD minus canonical RFD,64513,4,17,-1,96,-1.0416666666666667,True
+Image,Tuned RFD minus canonical RFD,64513,4,69,1,48,2.0833333333333335,False
+Image,Tuned RFD minus canonical RFD,64513,4,62,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,4,39,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,4,18,-1,32,-3.125,True
+Image,Tuned RFD minus canonical RFD,64513,4,37,1,24,4.166666666666667,False
+Image,Tuned RFD minus canonical RFD,64513,4,70,1,96,1.0416666666666667,False
+Image,Tuned RFD minus canonical RFD,64513,4,78,-1,96,-1.0416666666666667,True
+Image,Tuned RFD minus canonical RFD,64513,4,84,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,4,13,1,96,1.0416666666666667,False
+Image,Tuned RFD minus canonical RFD,64513,4,79,1,48,2.0833333333333335,False
+Image,Tuned RFD minus canonical RFD,64513,4,65,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,4,83,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,4,89,-1,48,-2.0833333333333335,True
+Image,Tuned RFD minus canonical RFD,64513,4,36,1,16,6.25,False
+Image,Tuned RFD minus canonical RFD,64513,4,31,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,4,38,1,96,1.0416666666666667,False
+Image,Tuned RFD minus canonical RFD,64513,4,57,1,32,3.125,False
+Image,Tuned RFD minus canonical RFD,64513,4,0,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,4,48,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,4,10,1,96,1.0416666666666667,False
+Image,Tuned RFD minus canonical RFD,64513,4,96,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,4,71,-1,96,-1.0416666666666667,True
+Image,Tuned RFD minus canonical RFD,64513,4,40,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,4,86,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,4,74,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,4,3,1,24,4.166666666666667,False
+Image,Tuned RFD minus canonical RFD,64513,4,44,1,32,3.125,False
+Image,Tuned RFD minus canonical RFD,64513,4,8,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,4,67,1,96,1.0416666666666667,False
+Image,Tuned RFD minus canonical RFD,64513,4,95,1,48,2.0833333333333335,False
+Image,Tuned RFD minus canonical RFD,64513,4,98,-1,96,-1.0416666666666667,True
+Image,Tuned RFD minus canonical RFD,64513,4,7,1,96,1.0416666666666667,False
+Image,Tuned RFD minus canonical RFD,64513,4,91,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,4,52,1,96,1.0416666666666667,False
+Image,Tuned RFD minus canonical RFD,64513,4,33,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,4,80,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,4,88,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,4,35,1,48,2.0833333333333335,False
+Image,Tuned RFD minus canonical RFD,64513,4,68,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,4,82,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,4,54,1,96,1.0416666666666667,False
+Image,Tuned RFD minus canonical RFD,64513,4,45,1,16,6.25,False
+Image,Tuned RFD minus canonical RFD,64513,4,90,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,4,27,1,48,2.0833333333333335,False
+Image,Tuned RFD minus canonical RFD,64513,4,25,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,4,51,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,4,30,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,4,49,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,4,63,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,8,32,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,8,43,1,16,6.25,False
+Image,Tuned RFD minus canonical RFD,64513,8,55,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,8,87,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,8,46,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,8,92,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,8,53,1,96,1.0416666666666667,False
+Image,Tuned RFD minus canonical RFD,64513,8,75,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,8,56,1,32,3.125,False
+Image,Tuned RFD minus canonical RFD,64513,8,19,1,96,1.0416666666666667,False
+Image,Tuned RFD minus canonical RFD,64513,8,17,1,96,1.0416666666666667,False
+Image,Tuned RFD minus canonical RFD,64513,8,69,1,48,2.0833333333333335,False
+Image,Tuned RFD minus canonical RFD,64513,8,62,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,8,39,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,8,18,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,8,37,1,24,4.166666666666667,False
+Image,Tuned RFD minus canonical RFD,64513,8,70,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,8,78,1,96,1.0416666666666667,False
+Image,Tuned RFD minus canonical RFD,64513,8,84,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,8,13,1,32,3.125,False
+Image,Tuned RFD minus canonical RFD,64513,8,79,1,96,1.0416666666666667,False
+Image,Tuned RFD minus canonical RFD,64513,8,65,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,8,83,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,8,89,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,8,36,1,24,4.166666666666667,False
+Image,Tuned RFD minus canonical RFD,64513,8,31,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,8,38,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,8,57,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,8,0,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,8,48,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,8,10,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,8,96,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,8,71,-1,96,-1.0416666666666667,True
+Image,Tuned RFD minus canonical RFD,64513,8,40,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,8,86,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,8,74,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,8,3,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,8,44,1,48,2.0833333333333335,False
+Image,Tuned RFD minus canonical RFD,64513,8,8,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,8,67,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,8,95,1,48,2.0833333333333335,False
+Image,Tuned RFD minus canonical RFD,64513,8,98,-1,96,-1.0416666666666667,True
+Image,Tuned RFD minus canonical RFD,64513,8,7,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,8,91,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,8,52,1,96,1.0416666666666667,False
+Image,Tuned RFD minus canonical RFD,64513,8,33,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,8,80,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,8,88,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,8,35,1,48,2.0833333333333335,False
+Image,Tuned RFD minus canonical RFD,64513,8,68,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,8,82,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,8,54,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,8,45,1,48,2.0833333333333335,False
+Image,Tuned RFD minus canonical RFD,64513,8,90,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,8,27,1,48,2.0833333333333335,False
+Image,Tuned RFD minus canonical RFD,64513,8,25,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,8,51,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,8,30,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,8,49,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64513,8,63,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,4,86,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,4,20,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,4,42,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,4,59,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,4,13,1,24,4.166666666666667,False
+Image,Tuned RFD minus canonical RFD,64514,4,7,1,96,1.0416666666666667,False
+Image,Tuned RFD minus canonical RFD,64514,4,21,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,4,67,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,4,65,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,4,52,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,4,14,-1,48,-2.0833333333333335,True
+Image,Tuned RFD minus canonical RFD,64514,4,63,1,96,1.0416666666666667,False
+Image,Tuned RFD minus canonical RFD,64514,4,48,-1,96,-1.0416666666666667,True
+Image,Tuned RFD minus canonical RFD,64514,4,92,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,4,66,-1,96,-1.0416666666666667,True
+Image,Tuned RFD minus canonical RFD,64514,4,41,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,4,73,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,4,31,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,4,46,1,48,2.0833333333333335,False
+Image,Tuned RFD minus canonical RFD,64514,4,25,-1,96,-1.0416666666666667,True
+Image,Tuned RFD minus canonical RFD,64514,4,69,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,4,79,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,4,40,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,4,45,1,96,1.0416666666666667,False
+Image,Tuned RFD minus canonical RFD,64514,4,78,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,4,28,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,4,35,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,4,88,1,48,2.0833333333333335,False
+Image,Tuned RFD minus canonical RFD,64514,4,22,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,4,27,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,4,44,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,4,30,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,4,70,-1,48,-2.0833333333333335,True
+Image,Tuned RFD minus canonical RFD,64514,4,68,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,4,96,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,4,64,1,48,2.0833333333333335,False
+Image,Tuned RFD minus canonical RFD,64514,4,23,1,96,1.0416666666666667,False
+Image,Tuned RFD minus canonical RFD,64514,4,98,1,24,4.166666666666667,False
+Image,Tuned RFD minus canonical RFD,64514,4,57,1,32,3.125,False
+Image,Tuned RFD minus canonical RFD,64514,4,49,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,4,18,1,96,1.0416666666666667,False
+Image,Tuned RFD minus canonical RFD,64514,4,85,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,4,55,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,4,76,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,4,97,-1,32,-3.125,True
+Image,Tuned RFD minus canonical RFD,64514,4,89,1,32,3.125,False
+Image,Tuned RFD minus canonical RFD,64514,4,2,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,4,99,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,4,77,-1,48,-2.0833333333333335,True
+Image,Tuned RFD minus canonical RFD,64514,4,12,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,4,60,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,4,38,-1,96,-1.0416666666666667,True
+Image,Tuned RFD minus canonical RFD,64514,4,90,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,4,34,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,4,75,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,4,62,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,4,32,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,4,3,-1,96,-1.0416666666666667,True
+Image,Tuned RFD minus canonical RFD,64514,4,83,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,4,10,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,8,86,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,8,20,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,8,42,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,8,59,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,8,13,1,32,3.125,False
+Image,Tuned RFD minus canonical RFD,64514,8,7,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,8,21,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,8,67,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,8,65,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,8,52,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,8,14,-1,96,-1.0416666666666667,True
+Image,Tuned RFD minus canonical RFD,64514,8,63,1,96,1.0416666666666667,False
+Image,Tuned RFD minus canonical RFD,64514,8,48,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,8,92,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,8,66,-1,96,-1.0416666666666667,True
+Image,Tuned RFD minus canonical RFD,64514,8,41,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,8,73,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,8,31,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,8,46,1,96,1.0416666666666667,False
+Image,Tuned RFD minus canonical RFD,64514,8,25,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,8,69,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,8,79,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,8,40,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,8,45,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,8,78,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,8,28,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,8,35,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,8,88,1,48,2.0833333333333335,False
+Image,Tuned RFD minus canonical RFD,64514,8,22,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,8,27,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,8,44,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,8,30,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,8,70,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,8,68,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,8,96,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,8,64,1,48,2.0833333333333335,False
+Image,Tuned RFD minus canonical RFD,64514,8,23,1,96,1.0416666666666667,False
+Image,Tuned RFD minus canonical RFD,64514,8,98,1,24,4.166666666666667,False
+Image,Tuned RFD minus canonical RFD,64514,8,57,1,96,1.0416666666666667,False
+Image,Tuned RFD minus canonical RFD,64514,8,49,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,8,18,1,96,1.0416666666666667,False
+Image,Tuned RFD minus canonical RFD,64514,8,85,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,8,55,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,8,76,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,8,97,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,8,89,1,96,1.0416666666666667,False
+Image,Tuned RFD minus canonical RFD,64514,8,2,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,8,99,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,8,77,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,8,12,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,8,60,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,8,38,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,8,90,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,8,34,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,8,75,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,8,62,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,8,32,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,8,3,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,8,83,0,1,0.0,False
+Image,Tuned RFD minus canonical RFD,64514,8,10,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,4,32,1,96,1.0416666666666667,False
+Image,Canonical RFD minus selected exact ridge,64513,4,43,-7,96,-7.291666666666667,True
+Image,Canonical RFD minus selected exact ridge,64513,4,55,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,4,87,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,4,46,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,4,92,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,4,53,-1,96,-1.0416666666666667,True
+Image,Canonical RFD minus selected exact ridge,64513,4,75,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,4,56,-5,96,-5.208333333333333,True
+Image,Canonical RFD minus selected exact ridge,64513,4,19,-1,24,-4.166666666666667,True
+Image,Canonical RFD minus selected exact ridge,64513,4,17,-1,96,-1.0416666666666667,True
+Image,Canonical RFD minus selected exact ridge,64513,4,69,-1,48,-2.0833333333333335,True
+Image,Canonical RFD minus selected exact ridge,64513,4,62,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,4,39,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,4,18,1,48,2.0833333333333335,False
+Image,Canonical RFD minus selected exact ridge,64513,4,37,-1,32,-3.125,True
+Image,Canonical RFD minus selected exact ridge,64513,4,70,-1,96,-1.0416666666666667,True
+Image,Canonical RFD minus selected exact ridge,64513,4,78,1,96,1.0416666666666667,False
+Image,Canonical RFD minus selected exact ridge,64513,4,84,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,4,13,1,96,1.0416666666666667,False
+Image,Canonical RFD minus selected exact ridge,64513,4,79,-1,96,-1.0416666666666667,True
+Image,Canonical RFD minus selected exact ridge,64513,4,65,-1,48,-2.0833333333333335,True
+Image,Canonical RFD minus selected exact ridge,64513,4,83,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,4,89,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,4,36,-1,32,-3.125,True
+Image,Canonical RFD minus selected exact ridge,64513,4,31,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,4,38,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,4,57,-1,96,-1.0416666666666667,True
+Image,Canonical RFD minus selected exact ridge,64513,4,0,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,4,48,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,4,10,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,4,96,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,4,71,1,96,1.0416666666666667,False
+Image,Canonical RFD minus selected exact ridge,64513,4,40,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,4,86,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,4,74,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,4,3,-1,96,-1.0416666666666667,True
+Image,Canonical RFD minus selected exact ridge,64513,4,44,-1,32,-3.125,True
+Image,Canonical RFD minus selected exact ridge,64513,4,8,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,4,67,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,4,95,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,4,98,-1,96,-1.0416666666666667,True
+Image,Canonical RFD minus selected exact ridge,64513,4,7,1,96,1.0416666666666667,False
+Image,Canonical RFD minus selected exact ridge,64513,4,91,1,96,1.0416666666666667,False
+Image,Canonical RFD minus selected exact ridge,64513,4,52,1,96,1.0416666666666667,False
+Image,Canonical RFD minus selected exact ridge,64513,4,33,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,4,80,1,96,1.0416666666666667,False
+Image,Canonical RFD minus selected exact ridge,64513,4,88,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,4,35,-1,96,-1.0416666666666667,True
+Image,Canonical RFD minus selected exact ridge,64513,4,68,-1,96,-1.0416666666666667,True
+Image,Canonical RFD minus selected exact ridge,64513,4,82,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,4,54,-1,48,-2.0833333333333335,True
+Image,Canonical RFD minus selected exact ridge,64513,4,45,1,48,2.0833333333333335,False
+Image,Canonical RFD minus selected exact ridge,64513,4,90,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,4,27,-1,48,-2.0833333333333335,True
+Image,Canonical RFD minus selected exact ridge,64513,4,25,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,4,51,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,4,30,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,4,49,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,4,63,-1,96,-1.0416666666666667,True
+Image,Canonical RFD minus selected exact ridge,64513,8,32,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,8,43,-1,16,-6.25,True
+Image,Canonical RFD minus selected exact ridge,64513,8,55,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,8,87,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,8,46,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,8,92,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,8,53,-1,96,-1.0416666666666667,True
+Image,Canonical RFD minus selected exact ridge,64513,8,75,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,8,56,-1,32,-3.125,True
+Image,Canonical RFD minus selected exact ridge,64513,8,19,-1,96,-1.0416666666666667,True
+Image,Canonical RFD minus selected exact ridge,64513,8,17,-1,96,-1.0416666666666667,True
+Image,Canonical RFD minus selected exact ridge,64513,8,69,-1,48,-2.0833333333333335,True
+Image,Canonical RFD minus selected exact ridge,64513,8,62,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,8,39,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,8,18,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,8,37,-1,32,-3.125,True
+Image,Canonical RFD minus selected exact ridge,64513,8,70,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,8,78,-1,96,-1.0416666666666667,True
+Image,Canonical RFD minus selected exact ridge,64513,8,84,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,8,13,-1,96,-1.0416666666666667,True
+Image,Canonical RFD minus selected exact ridge,64513,8,79,-1,96,-1.0416666666666667,True
+Image,Canonical RFD minus selected exact ridge,64513,8,65,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,8,83,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,8,89,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,8,36,-1,48,-2.0833333333333335,True
+Image,Canonical RFD minus selected exact ridge,64513,8,31,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,8,38,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,8,57,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,8,0,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,8,48,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,8,10,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,8,96,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,8,71,1,96,1.0416666666666667,False
+Image,Canonical RFD minus selected exact ridge,64513,8,40,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,8,86,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,8,74,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,8,3,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,8,44,-1,48,-2.0833333333333335,True
+Image,Canonical RFD minus selected exact ridge,64513,8,8,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,8,67,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,8,95,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,8,98,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,8,7,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,8,91,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,8,52,-1,96,-1.0416666666666667,True
+Image,Canonical RFD minus selected exact ridge,64513,8,33,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,8,80,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,8,88,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,8,35,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,8,68,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,8,82,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,8,54,-1,96,-1.0416666666666667,True
+Image,Canonical RFD minus selected exact ridge,64513,8,45,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,8,90,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,8,27,-1,96,-1.0416666666666667,True
+Image,Canonical RFD minus selected exact ridge,64513,8,25,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,8,51,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,8,30,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,8,49,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64513,8,63,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,4,86,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,4,20,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,4,42,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,4,59,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,4,13,-1,24,-4.166666666666667,True
+Image,Canonical RFD minus selected exact ridge,64514,4,7,-1,96,-1.0416666666666667,True
+Image,Canonical RFD minus selected exact ridge,64514,4,21,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,4,67,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,4,65,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,4,52,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,4,14,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,4,63,-1,96,-1.0416666666666667,True
+Image,Canonical RFD minus selected exact ridge,64514,4,48,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,4,92,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,4,66,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,4,41,-1,96,-1.0416666666666667,True
+Image,Canonical RFD minus selected exact ridge,64514,4,73,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,4,31,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,4,46,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,4,25,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,4,69,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,4,79,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,4,40,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,4,45,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,4,78,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,4,28,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,4,35,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,4,88,-1,48,-2.0833333333333335,True
+Image,Canonical RFD minus selected exact ridge,64514,4,22,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,4,27,-1,96,-1.0416666666666667,True
+Image,Canonical RFD minus selected exact ridge,64514,4,44,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,4,30,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,4,70,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,4,68,-1,96,-1.0416666666666667,True
+Image,Canonical RFD minus selected exact ridge,64514,4,96,-1,96,-1.0416666666666667,True
+Image,Canonical RFD minus selected exact ridge,64514,4,64,-1,48,-2.0833333333333335,True
+Image,Canonical RFD minus selected exact ridge,64514,4,23,1,96,1.0416666666666667,False
+Image,Canonical RFD minus selected exact ridge,64514,4,98,-1,48,-2.0833333333333335,True
+Image,Canonical RFD minus selected exact ridge,64514,4,57,-1,48,-2.0833333333333335,True
+Image,Canonical RFD minus selected exact ridge,64514,4,49,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,4,18,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,4,85,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,4,55,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,4,76,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,4,97,-1,48,-2.0833333333333335,True
+Image,Canonical RFD minus selected exact ridge,64514,4,89,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,4,2,1,96,1.0416666666666667,False
+Image,Canonical RFD minus selected exact ridge,64514,4,99,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,4,77,1,96,1.0416666666666667,False
+Image,Canonical RFD minus selected exact ridge,64514,4,12,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,4,60,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,4,38,-1,96,-1.0416666666666667,True
+Image,Canonical RFD minus selected exact ridge,64514,4,90,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,4,34,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,4,75,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,4,62,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,4,32,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,4,3,-1,96,-1.0416666666666667,True
+Image,Canonical RFD minus selected exact ridge,64514,4,83,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,4,10,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,8,86,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,8,20,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,8,42,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,8,59,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,8,13,-1,32,-3.125,True
+Image,Canonical RFD minus selected exact ridge,64514,8,7,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,8,21,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,8,67,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,8,65,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,8,52,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,8,14,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,8,63,-1,96,-1.0416666666666667,True
+Image,Canonical RFD minus selected exact ridge,64514,8,48,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,8,92,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,8,66,1,96,1.0416666666666667,False
+Image,Canonical RFD minus selected exact ridge,64514,8,41,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,8,73,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,8,31,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,8,46,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,8,25,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,8,69,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,8,79,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,8,40,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,8,45,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,8,78,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,8,28,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,8,35,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,8,88,-1,48,-2.0833333333333335,True
+Image,Canonical RFD minus selected exact ridge,64514,8,22,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,8,27,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,8,44,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,8,30,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,8,70,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,8,68,-1,96,-1.0416666666666667,True
+Image,Canonical RFD minus selected exact ridge,64514,8,96,-1,96,-1.0416666666666667,True
+Image,Canonical RFD minus selected exact ridge,64514,8,64,-1,48,-2.0833333333333335,True
+Image,Canonical RFD minus selected exact ridge,64514,8,23,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,8,98,-1,48,-2.0833333333333335,True
+Image,Canonical RFD minus selected exact ridge,64514,8,57,-1,96,-1.0416666666666667,True
+Image,Canonical RFD minus selected exact ridge,64514,8,49,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,8,18,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,8,85,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,8,55,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,8,76,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,8,97,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,8,89,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,8,2,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,8,99,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,8,77,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,8,12,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,8,60,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,8,38,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,8,90,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,8,34,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,8,75,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,8,62,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,8,32,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,8,3,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,8,83,0,1,0.0,False
+Image,Canonical RFD minus selected exact ridge,64514,8,10,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64613,4,46,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64613,4,45,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64613,4,34,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64613,4,22,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64613,4,31,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64613,4,25,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64613,4,7,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64613,4,33,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64613,4,19,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64613,4,36,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64613,4,35,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64613,4,20,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64613,4,9,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64613,4,11,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64613,4,15,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64613,4,38,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64613,4,26,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64613,4,41,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64613,4,39,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64613,4,32,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64613,4,18,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64613,4,10,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64613,4,30,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64613,4,6,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64613,4,28,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64613,4,48,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64613,4,29,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64613,4,14,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64613,4,12,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64613,4,3,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64613,8,46,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64613,8,45,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64613,8,34,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64613,8,22,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64613,8,31,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64613,8,25,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64613,8,7,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64613,8,33,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64613,8,19,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64613,8,36,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64613,8,35,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64613,8,20,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64613,8,9,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64613,8,11,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64613,8,15,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64613,8,38,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64613,8,26,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64613,8,41,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64613,8,39,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64613,8,32,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64613,8,18,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64613,8,10,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64613,8,30,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64613,8,6,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64613,8,28,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64613,8,48,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64613,8,29,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64613,8,14,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64613,8,12,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64613,8,3,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64614,4,45,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64614,4,48,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64614,4,2,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64614,4,22,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64614,4,30,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64614,4,23,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64614,4,41,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64614,4,47,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64614,4,25,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64614,4,11,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64614,4,7,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64614,4,8,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64614,4,46,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64614,4,40,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64614,4,17,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64614,4,0,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64614,4,26,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64614,4,24,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64614,4,31,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64614,4,43,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64614,4,32,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64614,4,34,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64614,4,9,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64614,4,27,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64614,4,42,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64614,4,20,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64614,4,29,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64614,4,21,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64614,4,14,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64614,4,16,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64614,8,45,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64614,8,48,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64614,8,2,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64614,8,22,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64614,8,30,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64614,8,23,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64614,8,41,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64614,8,47,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64614,8,25,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64614,8,11,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64614,8,7,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64614,8,8,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64614,8,46,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64614,8,40,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64614,8,17,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64614,8,0,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64614,8,26,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64614,8,24,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64614,8,31,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64614,8,43,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64614,8,32,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64614,8,34,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64614,8,9,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64614,8,27,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64614,8,42,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64614,8,20,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64614,8,29,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64614,8,21,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64614,8,14,0,1,0.0,False
+Audio,Tuned RFD minus selected exact ridge,64614,8,16,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64613,4,46,1,96,1.0416666666666667,False
+Audio,Tuned RFD minus canonical RFD,64613,4,45,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64613,4,34,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64613,4,22,1,96,1.0416666666666667,False
+Audio,Tuned RFD minus canonical RFD,64613,4,31,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64613,4,25,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64613,4,7,1,32,3.125,False
+Audio,Tuned RFD minus canonical RFD,64613,4,33,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64613,4,19,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64613,4,36,1,48,2.0833333333333335,False
+Audio,Tuned RFD minus canonical RFD,64613,4,35,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64613,4,20,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64613,4,9,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64613,4,11,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64613,4,15,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64613,4,38,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64613,4,26,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64613,4,41,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64613,4,39,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64613,4,32,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64613,4,18,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64613,4,10,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64613,4,30,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64613,4,6,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64613,4,28,5,96,5.208333333333333,False
+Audio,Tuned RFD minus canonical RFD,64613,4,48,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64613,4,29,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64613,4,14,-1,96,-1.0416666666666667,True
+Audio,Tuned RFD minus canonical RFD,64613,4,12,1,96,1.0416666666666667,False
+Audio,Tuned RFD minus canonical RFD,64613,4,3,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64613,8,46,1,96,1.0416666666666667,False
+Audio,Tuned RFD minus canonical RFD,64613,8,45,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64613,8,34,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64613,8,22,1,96,1.0416666666666667,False
+Audio,Tuned RFD minus canonical RFD,64613,8,31,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64613,8,25,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64613,8,7,1,96,1.0416666666666667,False
+Audio,Tuned RFD minus canonical RFD,64613,8,33,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64613,8,19,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64613,8,36,1,48,2.0833333333333335,False
+Audio,Tuned RFD minus canonical RFD,64613,8,35,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64613,8,20,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64613,8,9,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64613,8,11,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64613,8,15,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64613,8,38,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64613,8,26,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64613,8,41,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64613,8,39,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64613,8,32,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64613,8,18,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64613,8,10,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64613,8,30,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64613,8,6,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64613,8,28,1,96,1.0416666666666667,False
+Audio,Tuned RFD minus canonical RFD,64613,8,48,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64613,8,29,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64613,8,14,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64613,8,12,1,96,1.0416666666666667,False
+Audio,Tuned RFD minus canonical RFD,64613,8,3,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64614,4,45,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64614,4,48,1,48,2.0833333333333335,False
+Audio,Tuned RFD minus canonical RFD,64614,4,2,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64614,4,22,-1,48,-2.0833333333333335,True
+Audio,Tuned RFD minus canonical RFD,64614,4,30,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64614,4,23,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64614,4,41,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64614,4,47,1,48,2.0833333333333335,False
+Audio,Tuned RFD minus canonical RFD,64614,4,25,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64614,4,11,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64614,4,7,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64614,4,8,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64614,4,46,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64614,4,40,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64614,4,17,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64614,4,0,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64614,4,26,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64614,4,24,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64614,4,31,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64614,4,43,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64614,4,32,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64614,4,34,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64614,4,9,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64614,4,27,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64614,4,42,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64614,4,20,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64614,4,29,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64614,4,21,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64614,4,14,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64614,4,16,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64614,8,45,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64614,8,48,1,48,2.0833333333333335,False
+Audio,Tuned RFD minus canonical RFD,64614,8,2,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64614,8,22,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64614,8,30,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64614,8,23,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64614,8,41,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64614,8,47,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64614,8,25,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64614,8,11,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64614,8,7,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64614,8,8,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64614,8,46,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64614,8,40,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64614,8,17,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64614,8,0,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64614,8,26,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64614,8,24,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64614,8,31,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64614,8,43,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64614,8,32,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64614,8,34,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64614,8,9,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64614,8,27,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64614,8,42,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64614,8,20,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64614,8,29,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64614,8,21,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64614,8,14,0,1,0.0,False
+Audio,Tuned RFD minus canonical RFD,64614,8,16,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64613,4,46,-1,96,-1.0416666666666667,True
+Audio,Canonical RFD minus selected exact ridge,64613,4,45,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64613,4,34,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64613,4,22,-1,96,-1.0416666666666667,True
+Audio,Canonical RFD minus selected exact ridge,64613,4,31,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64613,4,25,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64613,4,7,-1,32,-3.125,True
+Audio,Canonical RFD minus selected exact ridge,64613,4,33,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64613,4,19,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64613,4,36,-1,48,-2.0833333333333335,True
+Audio,Canonical RFD minus selected exact ridge,64613,4,35,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64613,4,20,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64613,4,9,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64613,4,11,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64613,4,15,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64613,4,38,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64613,4,26,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64613,4,41,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64613,4,39,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64613,4,32,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64613,4,18,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64613,4,10,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64613,4,30,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64613,4,6,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64613,4,28,-5,96,-5.208333333333333,True
+Audio,Canonical RFD minus selected exact ridge,64613,4,48,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64613,4,29,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64613,4,14,1,96,1.0416666666666667,False
+Audio,Canonical RFD minus selected exact ridge,64613,4,12,-1,96,-1.0416666666666667,True
+Audio,Canonical RFD minus selected exact ridge,64613,4,3,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64613,8,46,-1,96,-1.0416666666666667,True
+Audio,Canonical RFD minus selected exact ridge,64613,8,45,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64613,8,34,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64613,8,22,-1,96,-1.0416666666666667,True
+Audio,Canonical RFD minus selected exact ridge,64613,8,31,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64613,8,25,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64613,8,7,-1,96,-1.0416666666666667,True
+Audio,Canonical RFD minus selected exact ridge,64613,8,33,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64613,8,19,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64613,8,36,-1,48,-2.0833333333333335,True
+Audio,Canonical RFD minus selected exact ridge,64613,8,35,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64613,8,20,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64613,8,9,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64613,8,11,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64613,8,15,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64613,8,38,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64613,8,26,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64613,8,41,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64613,8,39,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64613,8,32,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64613,8,18,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64613,8,10,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64613,8,30,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64613,8,6,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64613,8,28,-1,96,-1.0416666666666667,True
+Audio,Canonical RFD minus selected exact ridge,64613,8,48,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64613,8,29,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64613,8,14,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64613,8,12,-1,96,-1.0416666666666667,True
+Audio,Canonical RFD minus selected exact ridge,64613,8,3,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64614,4,45,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64614,4,48,-1,48,-2.0833333333333335,True
+Audio,Canonical RFD minus selected exact ridge,64614,4,2,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64614,4,22,1,48,2.0833333333333335,False
+Audio,Canonical RFD minus selected exact ridge,64614,4,30,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64614,4,23,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64614,4,41,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64614,4,47,-1,48,-2.0833333333333335,True
+Audio,Canonical RFD minus selected exact ridge,64614,4,25,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64614,4,11,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64614,4,7,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64614,4,8,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64614,4,46,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64614,4,40,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64614,4,17,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64614,4,0,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64614,4,26,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64614,4,24,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64614,4,31,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64614,4,43,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64614,4,32,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64614,4,34,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64614,4,9,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64614,4,27,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64614,4,42,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64614,4,20,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64614,4,29,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64614,4,21,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64614,4,14,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64614,4,16,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64614,8,45,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64614,8,48,-1,48,-2.0833333333333335,True
+Audio,Canonical RFD minus selected exact ridge,64614,8,2,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64614,8,22,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64614,8,30,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64614,8,23,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64614,8,41,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64614,8,47,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64614,8,25,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64614,8,11,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64614,8,7,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64614,8,8,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64614,8,46,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64614,8,40,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64614,8,17,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64614,8,0,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64614,8,26,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64614,8,24,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64614,8,31,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64614,8,43,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64614,8,32,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64614,8,34,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64614,8,9,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64614,8,27,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64614,8,42,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64614,8,20,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64614,8,29,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64614,8,21,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64614,8,14,0,1,0.0,False
+Audio,Canonical RFD minus selected exact ridge,64614,8,16,0,1,0.0,False
+Text,Tuned RFD minus selected exact ridge,64613,4,0,-1,32,-3.125,True
+Text,Tuned RFD minus selected exact ridge,64613,4,9,1,96,1.0416666666666667,False
+Text,Tuned RFD minus selected exact ridge,64613,4,6,1,96,1.0416666666666667,False
+Text,Tuned RFD minus selected exact ridge,64613,4,4,1,48,2.0833333333333335,False
+Text,Tuned RFD minus selected exact ridge,64613,4,3,0,1,0.0,False
+Text,Tuned RFD minus selected exact ridge,64613,4,15,1,32,3.125,False
+Text,Tuned RFD minus selected exact ridge,64613,4,17,-1,96,-1.0416666666666667,True
+Text,Tuned RFD minus selected exact ridge,64613,4,18,5,96,5.208333333333333,False
+Text,Tuned RFD minus selected exact ridge,64613,4,16,1,96,1.0416666666666667,False
+Text,Tuned RFD minus selected exact ridge,64613,4,1,-1,96,-1.0416666666666667,True
+Text,Tuned RFD minus selected exact ridge,64613,4,8,0,1,0.0,False
+Text,Tuned RFD minus selected exact ridge,64613,4,12,0,1,0.0,False
+Text,Tuned RFD minus selected exact ridge,64613,8,0,-1,96,-1.0416666666666667,True
+Text,Tuned RFD minus selected exact ridge,64613,8,9,1,96,1.0416666666666667,False
+Text,Tuned RFD minus selected exact ridge,64613,8,6,0,1,0.0,False
+Text,Tuned RFD minus selected exact ridge,64613,8,4,0,1,0.0,False
+Text,Tuned RFD minus selected exact ridge,64613,8,3,0,1,0.0,False
+Text,Tuned RFD minus selected exact ridge,64613,8,15,1,96,1.0416666666666667,False
+Text,Tuned RFD minus selected exact ridge,64613,8,17,-1,96,-1.0416666666666667,True
+Text,Tuned RFD minus selected exact ridge,64613,8,18,1,48,2.0833333333333335,False
+Text,Tuned RFD minus selected exact ridge,64613,8,16,1,96,1.0416666666666667,False
+Text,Tuned RFD minus selected exact ridge,64613,8,1,-1,96,-1.0416666666666667,True
+Text,Tuned RFD minus selected exact ridge,64613,8,8,0,1,0.0,False
+Text,Tuned RFD minus selected exact ridge,64613,8,12,0,1,0.0,False
+Text,Tuned RFD minus selected exact ridge,64614,4,17,-1,48,-2.0833333333333335,True
+Text,Tuned RFD minus selected exact ridge,64614,4,14,-1,96,-1.0416666666666667,True
+Text,Tuned RFD minus selected exact ridge,64614,4,9,1,96,1.0416666666666667,False
+Text,Tuned RFD minus selected exact ridge,64614,4,8,1,96,1.0416666666666667,False
+Text,Tuned RFD minus selected exact ridge,64614,4,11,1,96,1.0416666666666667,False
+Text,Tuned RFD minus selected exact ridge,64614,4,15,1,32,3.125,False
+Text,Tuned RFD minus selected exact ridge,64614,4,0,1,96,1.0416666666666667,False
+Text,Tuned RFD minus selected exact ridge,64614,4,16,-1,48,-2.0833333333333335,True
+Text,Tuned RFD minus selected exact ridge,64614,4,12,0,1,0.0,False
+Text,Tuned RFD minus selected exact ridge,64614,4,10,0,1,0.0,False
+Text,Tuned RFD minus selected exact ridge,64614,4,2,-1,96,-1.0416666666666667,True
+Text,Tuned RFD minus selected exact ridge,64614,4,5,1,96,1.0416666666666667,False
+Text,Tuned RFD minus selected exact ridge,64614,8,17,-1,96,-1.0416666666666667,True
+Text,Tuned RFD minus selected exact ridge,64614,8,14,0,1,0.0,False
+Text,Tuned RFD minus selected exact ridge,64614,8,9,1,96,1.0416666666666667,False
+Text,Tuned RFD minus selected exact ridge,64614,8,8,1,96,1.0416666666666667,False
+Text,Tuned RFD minus selected exact ridge,64614,8,11,1,96,1.0416666666666667,False
+Text,Tuned RFD minus selected exact ridge,64614,8,15,1,96,1.0416666666666667,False
+Text,Tuned RFD minus selected exact ridge,64614,8,0,1,96,1.0416666666666667,False
+Text,Tuned RFD minus selected exact ridge,64614,8,16,-1,96,-1.0416666666666667,True
+Text,Tuned RFD minus selected exact ridge,64614,8,12,0,1,0.0,False
+Text,Tuned RFD minus selected exact ridge,64614,8,10,0,1,0.0,False
+Text,Tuned RFD minus selected exact ridge,64614,8,2,0,1,0.0,False
+Text,Tuned RFD minus selected exact ridge,64614,8,5,0,1,0.0,False
+Text,Tuned RFD minus canonical RFD,64613,4,0,-1,96,-1.0416666666666667,True
+Text,Tuned RFD minus canonical RFD,64613,4,9,1,48,2.0833333333333335,False
+Text,Tuned RFD minus canonical RFD,64613,4,6,5,96,5.208333333333333,False
+Text,Tuned RFD minus canonical RFD,64613,4,4,1,32,3.125,False
+Text,Tuned RFD minus canonical RFD,64613,4,3,0,1,0.0,False
+Text,Tuned RFD minus canonical RFD,64613,4,15,1,24,4.166666666666667,False
+Text,Tuned RFD minus canonical RFD,64613,4,17,-1,48,-2.0833333333333335,True
+Text,Tuned RFD minus canonical RFD,64613,4,18,5,96,5.208333333333333,False
+Text,Tuned RFD minus canonical RFD,64613,4,16,0,1,0.0,False
+Text,Tuned RFD minus canonical RFD,64613,4,1,1,96,1.0416666666666667,False
+Text,Tuned RFD minus canonical RFD,64613,4,8,0,1,0.0,False
+Text,Tuned RFD minus canonical RFD,64613,4,12,0,1,0.0,False
+Text,Tuned RFD minus canonical RFD,64613,8,0,-1,96,-1.0416666666666667,True
+Text,Tuned RFD minus canonical RFD,64613,8,9,1,48,2.0833333333333335,False
+Text,Tuned RFD minus canonical RFD,64613,8,6,5,96,5.208333333333333,False
+Text,Tuned RFD minus canonical RFD,64613,8,4,1,96,1.0416666666666667,False
+Text,Tuned RFD minus canonical RFD,64613,8,3,0,1,0.0,False
+Text,Tuned RFD minus canonical RFD,64613,8,15,1,48,2.0833333333333335,False
+Text,Tuned RFD minus canonical RFD,64613,8,17,-1,48,-2.0833333333333335,True
+Text,Tuned RFD minus canonical RFD,64613,8,18,1,32,3.125,False
+Text,Tuned RFD minus canonical RFD,64613,8,16,0,1,0.0,False
+Text,Tuned RFD minus canonical RFD,64613,8,1,0,1,0.0,False
+Text,Tuned RFD minus canonical RFD,64613,8,8,0,1,0.0,False
+Text,Tuned RFD minus canonical RFD,64613,8,12,0,1,0.0,False
+Text,Tuned RFD minus canonical RFD,64614,4,17,1,96,1.0416666666666667,False
+Text,Tuned RFD minus canonical RFD,64614,4,14,0,1,0.0,False
+Text,Tuned RFD minus canonical RFD,64614,4,9,1,48,2.0833333333333335,False
+Text,Tuned RFD minus canonical RFD,64614,4,8,1,96,1.0416666666666667,False
+Text,Tuned RFD minus canonical RFD,64614,4,11,1,96,1.0416666666666667,False
+Text,Tuned RFD minus canonical RFD,64614,4,15,1,96,1.0416666666666667,False
+Text,Tuned RFD minus canonical RFD,64614,4,0,1,96,1.0416666666666667,False
+Text,Tuned RFD minus canonical RFD,64614,4,16,0,1,0.0,False
+Text,Tuned RFD minus canonical RFD,64614,4,12,0,1,0.0,False
+Text,Tuned RFD minus canonical RFD,64614,4,10,0,1,0.0,False
+Text,Tuned RFD minus canonical RFD,64614,4,2,1,96,1.0416666666666667,False
+Text,Tuned RFD minus canonical RFD,64614,4,5,0,1,0.0,False
+Text,Tuned RFD minus canonical RFD,64614,8,17,1,48,2.0833333333333335,False
+Text,Tuned RFD minus canonical RFD,64614,8,14,1,96,1.0416666666666667,False
+Text,Tuned RFD minus canonical RFD,64614,8,9,1,48,2.0833333333333335,False
+Text,Tuned RFD minus canonical RFD,64614,8,8,1,96,1.0416666666666667,False
+Text,Tuned RFD minus canonical RFD,64614,8,11,1,96,1.0416666666666667,False
+Text,Tuned RFD minus canonical RFD,64614,8,15,1,96,1.0416666666666667,False
+Text,Tuned RFD minus canonical RFD,64614,8,0,1,96,1.0416666666666667,False
+Text,Tuned RFD minus canonical RFD,64614,8,16,0,1,0.0,False
+Text,Tuned RFD minus canonical RFD,64614,8,12,0,1,0.0,False
+Text,Tuned RFD minus canonical RFD,64614,8,10,0,1,0.0,False
+Text,Tuned RFD minus canonical RFD,64614,8,2,0,1,0.0,False
+Text,Tuned RFD minus canonical RFD,64614,8,5,0,1,0.0,False
+Text,Canonical RFD minus selected exact ridge,64613,4,0,-1,48,-2.0833333333333335,True
+Text,Canonical RFD minus selected exact ridge,64613,4,9,-1,96,-1.0416666666666667,True
+Text,Canonical RFD minus selected exact ridge,64613,4,6,-1,24,-4.166666666666667,True
+Text,Canonical RFD minus selected exact ridge,64613,4,4,-1,96,-1.0416666666666667,True
+Text,Canonical RFD minus selected exact ridge,64613,4,3,0,1,0.0,False
+Text,Canonical RFD minus selected exact ridge,64613,4,15,-1,96,-1.0416666666666667,True
+Text,Canonical RFD minus selected exact ridge,64613,4,17,1,96,1.0416666666666667,False
+Text,Canonical RFD minus selected exact ridge,64613,4,18,0,1,0.0,False
+Text,Canonical RFD minus selected exact ridge,64613,4,16,1,96,1.0416666666666667,False
+Text,Canonical RFD minus selected exact ridge,64613,4,1,-1,48,-2.0833333333333335,True
+Text,Canonical RFD minus selected exact ridge,64613,4,8,0,1,0.0,False
+Text,Canonical RFD minus selected exact ridge,64613,4,12,0,1,0.0,False
+Text,Canonical RFD minus selected exact ridge,64613,8,0,0,1,0.0,False
+Text,Canonical RFD minus selected exact ridge,64613,8,9,-1,96,-1.0416666666666667,True
+Text,Canonical RFD minus selected exact ridge,64613,8,6,-5,96,-5.208333333333333,True
+Text,Canonical RFD minus selected exact ridge,64613,8,4,-1,96,-1.0416666666666667,True
+Text,Canonical RFD minus selected exact ridge,64613,8,3,0,1,0.0,False
+Text,Canonical RFD minus selected exact ridge,64613,8,15,-1,96,-1.0416666666666667,True
+Text,Canonical RFD minus selected exact ridge,64613,8,17,1,96,1.0416666666666667,False
+Text,Canonical RFD minus selected exact ridge,64613,8,18,-1,96,-1.0416666666666667,True
+Text,Canonical RFD minus selected exact ridge,64613,8,16,1,96,1.0416666666666667,False
+Text,Canonical RFD minus selected exact ridge,64613,8,1,-1,96,-1.0416666666666667,True
+Text,Canonical RFD minus selected exact ridge,64613,8,8,0,1,0.0,False
+Text,Canonical RFD minus selected exact ridge,64613,8,12,0,1,0.0,False
+Text,Canonical RFD minus selected exact ridge,64614,4,17,-1,32,-3.125,True
+Text,Canonical RFD minus selected exact ridge,64614,4,14,-1,96,-1.0416666666666667,True
+Text,Canonical RFD minus selected exact ridge,64614,4,9,-1,96,-1.0416666666666667,True
+Text,Canonical RFD minus selected exact ridge,64614,4,8,0,1,0.0,False
+Text,Canonical RFD minus selected exact ridge,64614,4,11,0,1,0.0,False
+Text,Canonical RFD minus selected exact ridge,64614,4,15,1,48,2.0833333333333335,False
+Text,Canonical RFD minus selected exact ridge,64614,4,0,0,1,0.0,False
+Text,Canonical RFD minus selected exact ridge,64614,4,16,-1,48,-2.0833333333333335,True
+Text,Canonical RFD minus selected exact ridge,64614,4,12,0,1,0.0,False
+Text,Canonical RFD minus selected exact ridge,64614,4,10,0,1,0.0,False
+Text,Canonical RFD minus selected exact ridge,64614,4,2,-1,48,-2.0833333333333335,True
+Text,Canonical RFD minus selected exact ridge,64614,4,5,1,96,1.0416666666666667,False
+Text,Canonical RFD minus selected exact ridge,64614,8,17,-1,32,-3.125,True
+Text,Canonical RFD minus selected exact ridge,64614,8,14,-1,96,-1.0416666666666667,True
+Text,Canonical RFD minus selected exact ridge,64614,8,9,-1,96,-1.0416666666666667,True
+Text,Canonical RFD minus selected exact ridge,64614,8,8,0,1,0.0,False
+Text,Canonical RFD minus selected exact ridge,64614,8,11,0,1,0.0,False
+Text,Canonical RFD minus selected exact ridge,64614,8,15,0,1,0.0,False
+Text,Canonical RFD minus selected exact ridge,64614,8,0,0,1,0.0,False
+Text,Canonical RFD minus selected exact ridge,64614,8,16,-1,96,-1.0416666666666667,True
+Text,Canonical RFD minus selected exact ridge,64614,8,12,0,1,0.0,False
+Text,Canonical RFD minus selected exact ridge,64614,8,10,0,1,0.0,False
+Text,Canonical RFD minus selected exact ridge,64614,8,2,0,1,0.0,False
+Text,Canonical RFD minus selected exact ridge,64614,8,5,0,1,0.0,False

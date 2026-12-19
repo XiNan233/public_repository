@@ -1,0 +1,105 @@
+{
+  "manuscript": "publication_packages/pattern_analysis_and_applications_evidence_revision/latex/main.tex",
+  "version": "2.0",
+  "widths_mm": {
+    "single": 131.7,
+    "double": 131.7
+  },
+  "register": {
+    "font_family": "serif",
+    "font_name": "Times New Roman",
+    "font_serif": ["Times New Roman", "STIXGeneral", "DejaVu Serif"],
+    "mathtext_fontset": "stix",
+    "spines_box": false,
+    "tick_direction": "out",
+    "grid_alpha": 0.85,
+    "base_pt": 8.5,
+    "title_size_pt": 9.0,
+    "label_size_pt": 8.5,
+    "tick_size_pt": 7.9,
+    "legend_size_pt": 7.7,
+    "pdf_fonttype": 42,
+    "ps_fonttype": 42
+  },
+  "palette_source": "domain-semantic",
+  "palette_rationale": "Deep Archival Mineral 5-role hierarchy: Prussian Cobalt (#1B4F72) isolates the proposed interior Pareto shifts and post-crossover storage savings; Warm Terracotta (#C05621) encodes standard RFD and pre-crossover penalties for high CVD and luminance contrast; Archival Charcoal (#2D3748) anchors the Exact oracle; Mineral Teal (#1D7874) marks Frob-RFD and structural eligibility; Deep Burgundy Plum (#8E244D) is reserved strictly for collapse, bursty tail spikes, and RanPAC-Norm deficits; peer baselines stay in muted slate/indigo/taupe.",
+  "semantic_roles": {
+    "hero": {
+      "color": "#1B4F72",
+      "tint": "#D6EAF8",
+      "ls": "-",
+      "marker": "D",
+      "lw": 1.9,
+      "mfc": "#1B4F72"
+    },
+    "rfd": {
+      "color": "#C05621",
+      "tint": "#FDEBD0",
+      "ls": "--",
+      "marker": "^",
+      "lw": 1.6,
+      "mfc": "#C05621"
+    },
+    "exact": {
+      "color": "#2D3748",
+      "tint": "#E2E8F0",
+      "ls": ":",
+      "marker": "o",
+      "lw": 1.4,
+      "mfc": "#2D3748"
+    },
+    "teal": {
+      "color": "#1D7874",
+      "tint": "#D1ECEB",
+      "ls": "-.",
+      "marker": "s",
+      "lw": 1.5,
+      "mfc": "#1D7874"
+    },
+    "plum": {
+      "color": "#8E244D",
+      "tint": "#F5D6E0",
+      "ls": ":",
+      "marker": "X",
+      "lw": 1.5,
+      "mfc": "#8E244D"
+    },
+    "ranpac_la": {
+      "color": "#5B5F97",
+      "tint": "#E8E9F5",
+      "ls": "-",
+      "marker": "s",
+      "lw": 1.3,
+      "mfc": "#5B5F97"
+    },
+    "slda": {
+      "color": "#64748B",
+      "tint": "#F1F5F9",
+      "ls": "--",
+      "marker": "s",
+      "lw": 1.2,
+      "mfc": "white"
+    },
+    "ranpac_wa": {
+      "color": "#8B7355",
+      "tint": "#F3EFE9",
+      "ls": "-.",
+      "marker": "v",
+      "lw": 1.2,
+      "mfc": "#8B7355"
+    }
+  },
+  "neutral": {
+    "ink": "#1A202C",
+    "axis": "#2D3748",
+    "subtext": "#4A5568",
+    "muted": "#94A3B8",
+    "grid": "#E2E8F0",
+    "band": "#F7FAFC"
+  },
+  "colormaps": {
+    "sequential": "YlGnBu",
+    "diverging": "RdBu_r",
+    "cyclic": "twilight"
+  }
+}

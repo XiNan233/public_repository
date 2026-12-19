@@ -1,0 +1,239 @@
+{
+  "schema": "factorial-readouts-study-v1",
+  "version": "0.1.0",
+  "bases": [
+    0.001,
+    1.0,
+    10.0
+  ],
+  "model_order": [
+    "exact@0.001",
+    "exact_plus_beta@0.001",
+    "fd@0.001",
+    "fd_plus_beta@0.001",
+    "exact@1",
+    "exact_plus_beta@1",
+    "fd@1",
+    "fd_plus_beta@1",
+    "exact@10",
+    "exact_plus_beta@10",
+    "fd@10",
+    "fd_plus_beta@10",
+    "mean",
+    "dynamic_classes",
+    "dynamic_trace"
+  ],
+  "models_per_prefix": 15,
+  "ordinary_exact_anchor": 10.0,
+  "corrected_fd_base": 1.0,
+  "principal_candidate": "fd_plus_beta@1",
+  "principal_reference": "exact@10",
+  "original_DEV_winners": {
+    "exact": 10.0,
+    "exact_plus_beta": 0.1,
+    "fd": 10.0,
+    "fd_plus_beta": 1.0
+  },
+  "heldout_selection": false,
+  "estimator_trajectories": 90,
+  "maximum_head_solves": 1680,
+  "main_population": "eligible",
+  "sensitivity_population": "full",
+  "development_parameters": {
+    "version": "factorial_readouts_v1",
+    "input_role": "development",
+    "seeds": [
+      88601,
+      88602,
+      88603
+    ],
+    "delays": [
+      4,
+      8
+    ],
+    "allowed_class_counts": [
+      19
+    ],
+    "input_dimensions": 135,
+    "role_rule": "old=floor(C/5);arriving=floor(3C/5);withheld=remainder",
+    "development_train_subjects": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "development_validation_subjects": [
+      5,
+      6
+    ],
+    "dynamic_exact_rules": [
+      "classes_over_warm_classes",
+      "trace_over_warm_trace"
+    ],
+    "episodes": 20,
+    "arrival_episodes": [
+      2,
+      5,
+      8
+    ],
+    "warm_train_per_class": 2,
+    "warm_calibration_per_class": 2,
+    "stream_rows_per_class": 6,
+    "queries_per_episode": 24,
+    "evaluation_rows_per_class": 8,
+    "primary_ages": 12,
+    "projection_width": 128,
+    "rank": 4,
+    "projection_block_width": 32,
+    "normalization_clip": 6.0,
+    "warm_scale_floor": 1e-06,
+    "moment_shrinkage": 0.1,
+    "moment_variance_floor": 0.0001,
+    "calibration_capacity": 64,
+    "known_rejection_quantile": 0.9,
+    "ridge_grid": [
+      0.001,
+      0.01,
+      0.1,
+      1.0,
+      10.0,
+      100.0,
+      1000.0,
+      10000.0
+    ],
+    "fixed_ridge_baseline": 1.0,
+    "near_optimal_primary_tolerance": 0.005,
+    "practical_primary_improvement_strictly_greater_than": 0.005,
+    "practical_maximum_old_accuracy_loss": 0.01,
+    "selection_tie_tolerance": 0.0,
+    "diagnostic_tolerance": 1e-10,
+    "geometry_scaled_tolerance": 1e-08,
+    "solve_residual_multiplier": 1e-10,
+    "threads": 1,
+    "max_seconds": 1800,
+    "max_svd_calls": 2000,
+    "max_head_solves": 4080,
+    "max_eigendecompositions": 240,
+    "max_output_bytes": 536870912,
+    "max_score_member_payload_bytes": 268435456,
+    "max_episode_score_payload_bytes": 2097152,
+    "max_input_payload_bytes": 134217728,
+    "max_input_dimensions": 4096
+  },
+  "confirmation_parameters": {
+    "version": "factorial_readouts_v1",
+    "input_role": "confirmation",
+    "classes": 19,
+    "input_dimensions": 135,
+    "train_subjects": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "validation_subjects": [
+      7,
+      8
+    ],
+    "expected_train_rows": 4560,
+    "expected_validation_rows": 2280,
+    "full_rows_per_subject_activity": 60,
+    "collision_comparison_development_rows": 6840,
+    "primary_population": "eligible",
+    "sensitivity_population": "full",
+    "eligible_mask_true_semantics": "no_exact_raw_or_feature_collision_with_any_of_6840_DEV_rows",
+    "seeds": [
+      88601,
+      88602,
+      88603
+    ],
+    "delays": [
+      4,
+      8
+    ],
+    "episodes": 20,
+    "arrival_episodes": [
+      2,
+      5,
+      8
+    ],
+    "warm_train_per_class": 2,
+    "warm_calibration_per_class": 2,
+    "stream_rows_per_class": 6,
+    "queries_per_episode": 24,
+    "evaluation_rows_per_class": "all",
+    "primary_ages": 12,
+    "projection_width": 128,
+    "rank": 4,
+    "projection_block_width": 32,
+    "normalization_clip": 6.0,
+    "warm_scale_floor": 1e-06,
+    "moment_shrinkage": 0.1,
+    "moment_variance_floor": 0.0001,
+    "calibration_capacity": 64,
+    "known_rejection_quantile": 0.9,
+    "development_grid": [
+      0.001,
+      0.01,
+      0.1,
+      1.0,
+      10.0,
+      100.0,
+      1000.0,
+      10000.0
+    ],
+    "policy_bases_rule": "unique_sorted(.001,DEV_ordinary_Exact_winner,DEV_corrected_FD_winner)",
+    "dynamic_exact_rules": [
+      "classes_over_warm_classes",
+      "trace_over_warm_trace"
+    ],
+    "practical_primary_improvement_strictly_greater_than": 0.005,
+    "practical_maximum_old_accuracy_loss": 0.01,
+    "diagnostic_tolerance": 1e-10,
+    "geometry_scaled_tolerance": 1e-08,
+    "threads": 1,
+    "max_seconds": 1800,
+    "max_svd_calls": 2000,
+    "max_head_solves": 1680,
+    "max_eigendecompositions": 240,
+    "max_input_payload_bytes": 134217728,
+    "max_input_dimensions": 135,
+    "max_episode_score_payload_bytes": 16777216,
+    "max_score_member_payload_bytes": 536870912,
+    "max_output_bytes": 1073741824
+  },
+  "selection_rule": {
+    "candidates": [
+      0.001,
+      0.01,
+      0.1,
+      1.0,
+      10.0,
+      100.0,
+      1000.0,
+      10000.0
+    ],
+    "criterion": "Equal development-seed and delay mean primary",
+    "tie": "Smallest base at an exact primary tie",
+    "near_optimal_tolerance_rate": 0.005,
+    "confirmation_selection": false
+  },
+  "analysis": {
+    "primary_population": "eligible",
+    "sensitivity_population": "full",
+    "coverage_strata": [
+      "beta == 0",
+      "beta > 0"
+    ],
+    "person_unit": "Two confirmation persons; seed, delay, age and segment are repeated conditions",
+    "required_missing_support": "NULL_REQUIRED",
+    "old_accuracy": "Original pooled numeric definition",
+    "old_guard": "Undefined if any required old activity/person has zero eligible support",
+    "age_partitions": [
+      "unadmitted",
+      "admitted_rejected",
+      "accepted_wrong",
+      "accepted_correct"
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+domain,method,base_lambda,selected_lambda,selection_primary_n,selection_primary_d,selection_primary_percent,selected
+Image,Exact ridge,1/1000,100,547,11520,4.748263888888889,False
+Image,Exact ridge,1/100,100,77,1536,5.013020833333333,False
+Image,Exact ridge,1/10,100,247,3840,6.432291666666667,False
+Image,Exact ridge,1,100,257,2880,8.92361111111111,False
+Image,Exact ridge,10,100,281,2560,10.9765625,False
+Image,Exact ridge,100,100,43,384,11.197916666666666,True
+Image,Robust Frequent Directions ridge,1/1000,10,1229,11520,10.668402777777779,False
+Image,Robust Frequent Directions ridge,1/100,10,1229,11520,10.668402777777779,False
+Image,Robust Frequent Directions ridge,1/10,10,41,384,10.677083333333334,False
+Image,Robust Frequent Directions ridge,1,10,83,768,10.807291666666666,False
+Image,Robust Frequent Directions ridge,10,10,1289,11520,11.18923611111111,True
+Image,Robust Frequent Directions ridge,100,10,161,1440,11.180555555555555,False
+Audio,Exact ridge,1/1000,100,1673,11520,14.522569444444445,False
+Audio,Exact ridge,1/100,100,73,480,15.208333333333334,False
+Audio,Exact ridge,1/10,100,1889,11520,16.397569444444443,False
+Audio,Exact ridge,1,100,979,5760,16.99652777777778,False
+Audio,Exact ridge,10,100,677,3840,17.630208333333332,False
+Audio,Exact ridge,100,100,2041,11520,17.71701388888889,True
+Audio,Robust Frequent Directions ridge,1/1000,100,659,3840,17.161458333333332,False
+Audio,Robust Frequent Directions ridge,1/100,100,659,3840,17.161458333333332,False
+Audio,Robust Frequent Directions ridge,1/10,100,991,5760,17.20486111111111,False
+Audio,Robust Frequent Directions ridge,1,100,997,5760,17.30902777777778,False
+Audio,Robust Frequent Directions ridge,10,100,113,640,17.65625,False
+Audio,Robust Frequent Directions ridge,100,100,1021,5760,17.725694444444443,True
+Text,Exact ridge,1/1000,10,5,72,6.944444444444445,False
+Text,Exact ridge,1/100,10,41,512,8.0078125,False
+Text,Exact ridge,1/10,10,497,4608,10.785590277777779,False
+Text,Exact ridge,1,10,295,2304,12.803819444444445,False
+Text,Exact ridge,10,10,245,1536,15.950520833333334,True
+Text,Exact ridge,100,10,733,4608,15.907118055555555,False
+Text,Robust Frequent Directions ridge,1/1000,10,23,144,15.972222222222221,False
+Text,Robust Frequent Directions ridge,1/100,10,23,144,15.972222222222221,False
+Text,Robust Frequent Directions ridge,1/10,10,23,144,15.972222222222221,False
+Text,Robust Frequent Directions ridge,1,10,23,144,15.972222222222221,False
+Text,Robust Frequent Directions ridge,10,10,373,2304,16.18923611111111,True
+Text,Robust Frequent Directions ridge,100,10,181,1152,15.711805555555555,False

@@ -1,0 +1,5 @@
+src_file,members_json,metadata_only
+131943,"[{""category"":""clock_tick"",""filename"":""2-131943-A-38.wav"",""fold"":2,""official_target"":38,""take"":""A""},{""category"":""clock_alarm"",""filename"":""3-131943-A-37.wav"",""fold"":3,""official_target"":37,""take"":""A""}]",True
+134049,"[{""category"":""hen"",""filename"":""2-134049-A-6.wav"",""fold"":2,""official_target"":6,""take"":""A""},{""category"":""rooster"",""filename"":""3-134049-A-1.wav"",""fold"":3,""official_target"":1,""take"":""A""}]",True
+209698,"[{""category"":""clock_alarm"",""filename"":""4-209698-A-37.wav"",""fold"":4,""official_target"":37,""take"":""A""},{""category"":""clock_tick"",""filename"":""5-209698-A-38.wav"",""fold"":5,""official_target"":38,""take"":""A""}]",True
+234879,"[{""category"":""hen"",""filename"":""4-234879-A-6.wav"",""fold"":4,""official_target"":6,""take"":""A""},{""category"":""rooster"",""filename"":""5-234879-A-1.wav"",""fold"":5,""official_target"":1,""take"":""A""},{""category"":""rooster"",""filename"":""5-234879-B-1.wav"",""fold"":5,""official_target"":1,""take"":""B""}]",True

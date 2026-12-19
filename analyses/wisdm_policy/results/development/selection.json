@@ -1,0 +1,192 @@
+{
+  "role": "development",
+  "participants": [
+    1609,
+    1611,
+    1615,
+    1618,
+    1623,
+    1628,
+    1629,
+    1633,
+    1634,
+    1645,
+    1648,
+    1650
+  ],
+  "structurally_excluded": [
+    1643
+  ],
+  "schedules": [
+    81241,
+    81247,
+    81257
+  ],
+  "delays": [
+    4,
+    8
+  ],
+  "development_fd10_old_fraction": "6757/17280",
+  "development_old_floor_fraction": "32921/86400",
+  "development_old_floor_percent": 38.10300925925926,
+  "candidates": [
+    {
+      "arm": "fd",
+      "base": 0.001,
+      "mean_q_fraction": "3703/31104",
+      "mean_old_fraction": "11179/34560",
+      "mean_q_percent": 11.905221193415638,
+      "mean_old_percent": 32.34664351851852,
+      "eligible_by_old_floor": false
+    },
+    {
+      "arm": "fd_plus_beta",
+      "base": 0.001,
+      "mean_q_fraction": "145/2592",
+      "mean_old_fraction": "13847/34560",
+      "mean_q_percent": 5.594135802469136,
+      "mean_old_percent": 40.066550925925924,
+      "eligible_by_old_floor": true
+    },
+    {
+      "arm": "fd",
+      "base": 0.01,
+      "mean_q_fraction": "155/1728",
+      "mean_old_fraction": "1523/4320",
+      "mean_q_percent": 8.969907407407407,
+      "mean_old_percent": 35.254629629629626,
+      "eligible_by_old_floor": false
+    },
+    {
+      "arm": "fd_plus_beta",
+      "base": 0.01,
+      "mean_q_fraction": "193/3456",
+      "mean_old_fraction": "513/1280",
+      "mean_q_percent": 5.5844907407407405,
+      "mean_old_percent": 40.078125,
+      "eligible_by_old_floor": true
+    },
+    {
+      "arm": "fd",
+      "base": 0.1,
+      "mean_q_fraction": "1319/15552",
+      "mean_old_fraction": "3113/8640",
+      "mean_q_percent": 8.481224279835391,
+      "mean_old_percent": 36.030092592592595,
+      "eligible_by_old_floor": false
+    },
+    {
+      "arm": "fd_plus_beta",
+      "base": 0.1,
+      "mean_q_fraction": "433/7776",
+      "mean_old_fraction": "2309/5760",
+      "mean_q_percent": 5.568415637860082,
+      "mean_old_percent": 40.08680555555556,
+      "eligible_by_old_floor": true
+    },
+    {
+      "arm": "fd",
+      "base": 0.3,
+      "mean_q_fraction": "841/10368",
+      "mean_old_fraction": "3157/8640",
+      "mean_q_percent": 8.111496913580247,
+      "mean_old_percent": 36.539351851851855,
+      "eligible_by_old_floor": false
+    },
+    {
+      "arm": "fd_plus_beta",
+      "base": 0.3,
+      "mean_q_fraction": "1723/31104",
+      "mean_old_fraction": "13849/34560",
+      "mean_q_percent": 5.539480452674897,
+      "mean_old_percent": 40.07233796296296,
+      "eligible_by_old_floor": true
+    },
+    {
+      "arm": "fd",
+      "base": 1.0,
+      "mean_q_fraction": "565/7776",
+      "mean_old_fraction": "487/1280",
+      "mean_q_percent": 7.265946502057613,
+      "mean_old_percent": 38.046875,
+      "eligible_by_old_floor": false
+    },
+    {
+      "arm": "fd_plus_beta",
+      "base": 1.0,
+      "mean_q_fraction": "863/15552",
+      "mean_old_fraction": "13883/34560",
+      "mean_q_percent": 5.5491255144032925,
+      "mean_old_percent": 40.170717592592595,
+      "eligible_by_old_floor": true
+    },
+    {
+      "arm": "fd",
+      "base": 3.0,
+      "mean_q_fraction": "331/5184",
+      "mean_old_fraction": "13577/34560",
+      "mean_q_percent": 6.385030864197531,
+      "mean_old_percent": 39.285300925925924,
+      "eligible_by_old_floor": true
+    },
+    {
+      "arm": "fd_plus_beta",
+      "base": 3.0,
+      "mean_q_fraction": "911/15552",
+      "mean_old_fraction": "13849/34560",
+      "mean_q_percent": 5.857767489711934,
+      "mean_old_percent": 40.07233796296296,
+      "eligible_by_old_floor": true
+    },
+    {
+      "arm": "fd",
+      "base": 10.0,
+      "mean_q_fraction": "551/7776",
+      "mean_old_fraction": "6757/17280",
+      "mean_q_percent": 7.085905349794238,
+      "mean_old_percent": 39.10300925925926,
+      "eligible_by_old_floor": true
+    },
+    {
+      "arm": "fd_plus_beta",
+      "base": 10.0,
+      "mean_q_fraction": "187/2592",
+      "mean_old_fraction": "13589/34560",
+      "mean_q_percent": 7.214506172839506,
+      "mean_old_percent": 39.320023148148145,
+      "eligible_by_old_floor": true
+    },
+    {
+      "arm": "fd",
+      "base": 30.0,
+      "mean_q_fraction": "779/10368",
+      "mean_old_fraction": "3367/8640",
+      "mean_q_percent": 7.513503086419753,
+      "mean_old_percent": 38.969907407407405,
+      "eligible_by_old_floor": true
+    },
+    {
+      "arm": "fd_plus_beta",
+      "base": 30.0,
+      "mean_q_fraction": "1175/15552",
+      "mean_old_fraction": "4453/11520",
+      "mean_q_percent": 7.555298353909465,
+      "mean_old_percent": 38.654513888888886,
+      "eligible_by_old_floor": true
+    }
+  ],
+  "policies": {
+    "two": {
+      "arm": "fd_plus_beta",
+      "base": 10.0
+    },
+    "eight": {
+      "arm": "fd_plus_beta",
+      "base": 30.0
+    },
+    "fd10": {
+      "arm": "fd",
+      "base": 10.0
+    }
+  }
+}

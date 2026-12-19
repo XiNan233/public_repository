@@ -1,0 +1,340 @@
+quantity,block,value_json,value_type
+actual counts / E phi rows,snapshot_audit/actual_counts,7741,int
+actual counts / Frobenius calls,snapshot_audit/actual_counts,624,int
+actual counts / R slot checks,snapshot_audit/actual_counts,1050,int
+actual counts / active classes per side,snapshot_audit/actual_counts,1050,int
+actual counts / analysis SVD attempts,snapshot_audit/actual_counts,48,int
+actual counts / analysis SVD calls,snapshot_audit/actual_counts,48,int
+actual counts / analysis pairs,snapshot_audit/actual_counts,24,int
+actual counts / checkpoint bytes,snapshot_audit/actual_counts,68470209,int
+actual counts / checkpoint file reads,snapshot_audit/actual_counts,48,int
+actual counts / checkpoint writes,snapshot_audit/actual_counts,0,int
+actual counts / class Gram matmuls,snapshot_audit/actual_counts,2100,int
+actual counts / dense matmuls,snapshot_audit/actual_counts,2196,int
+actual counts / learner owner censuses,snapshot_audit/actual_counts,48,int
+actual counts / model load attempts,snapshot_audit/actual_counts,48,int
+actual counts / model loads,snapshot_audit/actual_counts,48,int
+actual counts / new RFD update SVDs,snapshot_audit/actual_counts,0,int
+actual counts / new data numeric reads,snapshot_audit/actual_counts,0,int
+actual counts / new eigen calls,snapshot_audit/actual_counts,0,int
+actual counts / new head solves,snapshot_audit/actual_counts,0,int
+actual counts / new model fits,snapshot_audit/actual_counts,0,int
+actual counts / new predictions,snapshot_audit/actual_counts,0,int
+actual counts / new projection draws,snapshot_audit/actual_counts,0,int
+actual counts / old trajectory raw reads,snapshot_audit/actual_counts,0,int
+actual counts / old verifier or fit reruns,snapshot_audit/actual_counts,0,int
+actual counts / paired projection checks,snapshot_audit/actual_counts,24,int
+actual counts / residual closure matmuls,snapshot_audit/actual_counts,96,int
+actual counts / traditional 2mnk FLOP proxy,snapshot_audit/actual_counts,528908288,int
+actual counts / wrapper checks,snapshot_audit/actual_counts,48,int
+independent positive work / E source order prefix read bytes,snapshot_audit/independent_positive_work,7934525,int
+independent positive work / E source order sum add read write bytes,snapshot_audit/independent_positive_work,15853568,int
+independent positive work / Frobenius square sum read write bytes,snapshot_audit/independent_positive_work,170827776,int
+independent positive work / R alpha sum source bytes,snapshot_audit/independent_positive_work,16800,int
+independent positive work / R betaI add read write bytes,snapshot_audit/independent_positive_work,9437184,int
+independent positive work / SVD input copy workspace reserve visits,snapshot_audit/independent_positive_work,805306368,int
+independent positive work / SVD input read bytes,snapshot_audit/independent_positive_work,6291456,int
+independent positive work / class Gram divide accumulate bytes,snapshot_audit/independent_positive_work,1651507200,int
+independent positive work / class filter materialization read write bytes,snapshot_audit/independent_positive_work,16335173,int
+independent positive work / explicit numeric and serde bound visits,snapshot_audit/independent_positive_work,11825076831,int
+independent positive work / known filter sort allocation read write bytes,snapshot_audit/independent_positive_work,85216,int
+independent positive work / learner numeric bytes visited,snapshot_audit/independent_positive_work,68288061,int
+independent positive work / learner owner traversal visits,snapshot_audit/independent_positive_work,1976,int
+independent positive work / matmul input read bytes,snapshot_audit/independent_positive_work,41338880,int
+independent positive work / matmul output write bytes,snapshot_audit/independent_positive_work,279552000,int
+independent positive work / metadata RAM reserve visits,snapshot_audit/independent_positive_work,145760452608,int
+independent positive work / norm temporary workspace reserve visits,snapshot_audit/independent_positive_work,113885184,int
+independent positive work / pair difference and closure array bytes,snapshot_audit/independent_positive_work,34922496,int
+independent positive work / pickle BytesIO copy reserve bytes,snapshot_audit/independent_positive_work,68470209,int
+independent positive work / retained matrix initialization copy write bytes,snapshot_audit/independent_positive_work,21184512,int
+independent positive work / scratch reserve visits,snapshot_audit/independent_positive_work,36440113152,int
+independent positive work / stored P W finite scan bytes,snapshot_audit/independent_positive_work,27394048,int
+independent positive work / sym skew array read write bytes,snapshot_audit/independent_positive_work,50331648,int
+source work / E source order prefix read bytes,snapshot_audit/source_work,7934525,int
+source work / E source order sum add read write bytes,snapshot_audit/source_work,15853568,int
+source work / Frobenius square sum read write bytes,snapshot_audit/source_work,170827776,int
+source work / JSON encoded bytes,snapshot_audit/source_work,174145,int
+source work / R alpha sum source bytes,snapshot_audit/source_work,16800,int
+source work / R betaI add read write bytes,snapshot_audit/source_work,9437184,int
+source work / SVD input copy workspace reserve visits,snapshot_audit/source_work,805306368,int
+source work / SVD input read bytes,snapshot_audit/source_work,6291456,int
+source work / class Gram divide accumulate bytes,snapshot_audit/source_work,1651507200,int
+source work / class filter materialization read write bytes,snapshot_audit/source_work,16335173,int
+source work / explicit numeric and serde bound visits,snapshot_audit/source_work,11825076831,int
+source work / known filter sort allocation read write bytes,snapshot_audit/source_work,85216,int
+source work / learner numeric bytes visited,snapshot_audit/source_work,68288061,int
+source work / learner owner traversal visits,snapshot_audit/source_work,1976,int
+source work / matmul input read bytes,snapshot_audit/source_work,41338880,int
+source work / matmul output write bytes,snapshot_audit/source_work,279552000,int
+source work / metadata RAM reserve visits,snapshot_audit/source_work,145760452608,int
+source work / norm temporary workspace reserve visits,snapshot_audit/source_work,113885184,int
+source work / pair difference and closure array bytes,snapshot_audit/source_work,34922496,int
+source work / pickle BytesIO copy reserve bytes,snapshot_audit/source_work,68470209,int
+source work / retained matrix initialization copy write bytes,snapshot_audit/source_work,21184512,int
+source work / scratch reserve visits,snapshot_audit/source_work,36440113152,int
+source work / stored P W finite scan bytes,snapshot_audit/source_work,27394048,int
+source work / sym skew array read write bytes,snapshot_audit/source_work,50331648,int
+source resource bounds / E retained matrices upper,snapshot_audit/source_resource_bounds,425984,int
+source resource bounds / R retained and difference matrices upper,snapshot_audit/source_resource_bounds,3604480,int
+source resource bounds / input binary and BytesIO copy upper,snapshot_audit/source_resource_bounds,3772530,int
+source resource bounds / learner owner original cap,snapshot_audit/source_resource_bounds,2359296,int
+source resource bounds / metadata subcap,snapshot_audit/source_resource_bounds,67108864,int
+source resource bounds / numeric subcap,snapshot_audit/source_resource_bounds,33554432,int
+source resource bounds / one selected E class upper,snapshot_audit/source_resource_bounds,7926784,int
+source resource bounds / physical peak or LAPACK workspace measured,snapshot_audit/source_resource_bounds,null,NoneType
+source resource bounds / scratch subcap,snapshot_audit/source_resource_bounds,16777216,int
+source resource bounds / total known cap,snapshot_audit/source_resource_bounds,134217728,int
+controller IO prefix / completed write bytes,snapshot_audit/controller_IO_prefix,21903,int
+controller IO prefix / helper fsync calls,snapshot_audit/controller_IO_prefix,2,int
+controller IO prefix / publication commit confirmations,snapshot_audit/controller_IO_prefix,0,int
+controller IO prefix / publication deadline failures,snapshot_audit/controller_IO_prefix,0,int
+controller IO prefix / publication error 32,snapshot_audit/controller_IO_prefix,0,int
+controller IO prefix / publication error 33,snapshot_audit/controller_IO_prefix,0,int
+controller IO prefix / publication error 5,snapshot_audit/controller_IO_prefix,0,int
+controller IO prefix / publication metadata exists checks,snapshot_audit/controller_IO_prefix,0,int
+controller IO prefix / publication missing pending checks,snapshot_audit/controller_IO_prefix,0,int
+controller IO prefix / publication rename attempts,snapshot_audit/controller_IO_prefix,2,int
+controller IO prefix / publication rename errors,snapshot_audit/controller_IO_prefix,0,int
+controller IO prefix / publication rename retries,snapshot_audit/controller_IO_prefix,0,int
+controller IO prefix / read bytes,snapshot_audit/controller_IO_prefix,1507639,int
+controller IO prefix / reserved write bytes,snapshot_audit/controller_IO_prefix,21903,int
+worker IO prefix / TEXT read calls,snapshot_audit/worker_IO_prefix,56,int
+worker IO prefix / completed write bytes,snapshot_audit/worker_IO_prefix,590702,int
+worker IO prefix / controller reserve bytes,snapshot_audit/worker_IO_prefix,33554432,int
+worker IO prefix / fsync calls,snapshot_audit/worker_IO_prefix,67,int
+worker IO prefix / logical read bytes,snapshot_audit/worker_IO_prefix,70754859,int
+worker IO prefix / logical write bytes,snapshot_audit/worker_IO_prefix,590702,int
+worker IO prefix / model input file read attempts,snapshot_audit/worker_IO_prefix,48,int
+worker IO prefix / model input file reads,snapshot_audit/worker_IO_prefix,48,int
+worker IO prefix / model input read bytes,snapshot_audit/worker_IO_prefix,68470209,int
+worker IO prefix / model input unique files,snapshot_audit/worker_IO_prefix,48,int
+worker IO prefix / opaque loader library IO,snapshot_audit/worker_IO_prefix,null,NoneType
+worker IO prefix / physical IO,snapshot_audit/worker_IO_prefix,null,NoneType
+worker IO prefix / progress publications,snapshot_audit/worker_IO_prefix,25,int
+worker IO prefix / publication commit confirmations,snapshot_audit/worker_IO_prefix,0,int
+worker IO prefix / publication deadline failures,snapshot_audit/worker_IO_prefix,0,int
+worker IO prefix / publication error 32,snapshot_audit/worker_IO_prefix,0,int
+worker IO prefix / publication error 33,snapshot_audit/worker_IO_prefix,0,int
+worker IO prefix / publication error 5,snapshot_audit/worker_IO_prefix,0,int
+worker IO prefix / publication metadata exists checks,snapshot_audit/worker_IO_prefix,0,int
+worker IO prefix / publication missing pending checks,snapshot_audit/worker_IO_prefix,0,int
+worker IO prefix / publication rename attempts,snapshot_audit/worker_IO_prefix,43,int
+worker IO prefix / publication rename errors,snapshot_audit/worker_IO_prefix,0,int
+worker IO prefix / publication rename retries,snapshot_audit/worker_IO_prefix,0,int
+worker IO prefix / reference read subreserve bytes,snapshot_audit/worker_IO_prefix,0,int
+worker IO prefix / retained worker bytes,snapshot_audit/worker_IO_prefix,467538,int
+worker summary IO prefix / TEXT read calls,snapshot_audit/worker_summary_IO_prefix,57,int
+worker summary IO prefix / completed write bytes,snapshot_audit/worker_summary_IO_prefix,593591,int
+worker summary IO prefix / controller reserve bytes,snapshot_audit/worker_summary_IO_prefix,33554432,int
+worker summary IO prefix / fsync calls,snapshot_audit/worker_summary_IO_prefix,68,int
+worker summary IO prefix / logical read bytes,snapshot_audit/worker_summary_IO_prefix,70757748,int
+worker summary IO prefix / logical write bytes,snapshot_audit/worker_summary_IO_prefix,593591,int
+worker summary IO prefix / model input file read attempts,snapshot_audit/worker_summary_IO_prefix,48,int
+worker summary IO prefix / model input file reads,snapshot_audit/worker_summary_IO_prefix,48,int
+worker summary IO prefix / model input read bytes,snapshot_audit/worker_summary_IO_prefix,68470209,int
+worker summary IO prefix / model input unique files,snapshot_audit/worker_summary_IO_prefix,48,int
+worker summary IO prefix / opaque loader library IO,snapshot_audit/worker_summary_IO_prefix,null,NoneType
+worker summary IO prefix / physical IO,snapshot_audit/worker_summary_IO_prefix,null,NoneType
+worker summary IO prefix / progress publications,snapshot_audit/worker_summary_IO_prefix,25,int
+worker summary IO prefix / publication commit confirmations,snapshot_audit/worker_summary_IO_prefix,0,int
+worker summary IO prefix / publication deadline failures,snapshot_audit/worker_summary_IO_prefix,0,int
+worker summary IO prefix / publication error 32,snapshot_audit/worker_summary_IO_prefix,0,int
+worker summary IO prefix / publication error 33,snapshot_audit/worker_summary_IO_prefix,0,int
+worker summary IO prefix / publication error 5,snapshot_audit/worker_summary_IO_prefix,0,int
+worker summary IO prefix / publication metadata exists checks,snapshot_audit/worker_summary_IO_prefix,0,int
+worker summary IO prefix / publication missing pending checks,snapshot_audit/worker_summary_IO_prefix,0,int
+worker summary IO prefix / publication rename attempts,snapshot_audit/worker_summary_IO_prefix,44,int
+worker summary IO prefix / publication rename errors,snapshot_audit/worker_summary_IO_prefix,0,int
+worker summary IO prefix / publication rename retries,snapshot_audit/worker_summary_IO_prefix,0,int
+worker summary IO prefix / reference read subreserve bytes,snapshot_audit/worker_summary_IO_prefix,0,int
+worker summary IO prefix / retained worker bytes,snapshot_audit/worker_summary_IO_prefix,470427,int
+worker final summary write retained tail bytes,snapshot_audit/worker_final_summary_write_retained_tail_bytes,143091,int
+positive cost axis / controller IO prefix / completed write bytes,snapshot_decision/positive_cost_axis,21903,int
+positive cost axis / controller IO prefix / helper fsync calls,snapshot_decision/positive_cost_axis,2,int
+positive cost axis / controller IO prefix / publication commit confirmations,snapshot_decision/positive_cost_axis,0,int
+positive cost axis / controller IO prefix / publication deadline failures,snapshot_decision/positive_cost_axis,0,int
+positive cost axis / controller IO prefix / publication error 32,snapshot_decision/positive_cost_axis,0,int
+positive cost axis / controller IO prefix / publication error 33,snapshot_decision/positive_cost_axis,0,int
+positive cost axis / controller IO prefix / publication error 5,snapshot_decision/positive_cost_axis,0,int
+positive cost axis / controller IO prefix / publication metadata exists checks,snapshot_decision/positive_cost_axis,0,int
+positive cost axis / controller IO prefix / publication missing pending checks,snapshot_decision/positive_cost_axis,0,int
+positive cost axis / controller IO prefix / publication rename attempts,snapshot_decision/positive_cost_axis,2,int
+positive cost axis / controller IO prefix / publication rename errors,snapshot_decision/positive_cost_axis,0,int
+positive cost axis / controller IO prefix / publication rename retries,snapshot_decision/positive_cost_axis,0,int
+positive cost axis / controller IO prefix / read bytes,snapshot_decision/positive_cost_axis,1507639,int
+positive cost axis / controller IO prefix / reserved write bytes,snapshot_decision/positive_cost_axis,21903,int
+positive cost axis / explicit serde numeric peak,snapshot_decision/positive_cost_axis,6323668,int
+positive cost axis / physical IO or energy,snapshot_decision/positive_cost_axis,null,NoneType
+positive cost axis / source extent work / E source order prefix read bytes,snapshot_decision/positive_cost_axis,7934525,int
+positive cost axis / source extent work / E source order sum add read write bytes,snapshot_decision/positive_cost_axis,15853568,int
+positive cost axis / source extent work / Frobenius square sum read write bytes,snapshot_decision/positive_cost_axis,170827776,int
+positive cost axis / source extent work / JSON encoded bytes,snapshot_decision/positive_cost_axis,174145,int
+positive cost axis / source extent work / R alpha sum source bytes,snapshot_decision/positive_cost_axis,16800,int
+positive cost axis / source extent work / R betaI add read write bytes,snapshot_decision/positive_cost_axis,9437184,int
+positive cost axis / source extent work / SVD input copy workspace reserve visits,snapshot_decision/positive_cost_axis,805306368,int
+positive cost axis / source extent work / SVD input read bytes,snapshot_decision/positive_cost_axis,6291456,int
+positive cost axis / source extent work / class Gram divide accumulate bytes,snapshot_decision/positive_cost_axis,1651507200,int
+positive cost axis / source extent work / class filter materialization read write bytes,snapshot_decision/positive_cost_axis,16335173,int
+positive cost axis / source extent work / explicit numeric and serde bound visits,snapshot_decision/positive_cost_axis,11825076831,int
+positive cost axis / source extent work / known filter sort allocation read write bytes,snapshot_decision/positive_cost_axis,85216,int
+positive cost axis / source extent work / learner numeric bytes visited,snapshot_decision/positive_cost_axis,68288061,int
+positive cost axis / source extent work / learner owner traversal visits,snapshot_decision/positive_cost_axis,1976,int
+positive cost axis / source extent work / matmul input read bytes,snapshot_decision/positive_cost_axis,41338880,int
+positive cost axis / source extent work / matmul output write bytes,snapshot_decision/positive_cost_axis,279552000,int
+positive cost axis / source extent work / metadata RAM reserve visits,snapshot_decision/positive_cost_axis,145760452608,int
+positive cost axis / source extent work / norm temporary workspace reserve visits,snapshot_decision/positive_cost_axis,113885184,int
+positive cost axis / source extent work / pair difference and closure array bytes,snapshot_decision/positive_cost_axis,34922496,int
+positive cost axis / source extent work / pickle BytesIO copy reserve bytes,snapshot_decision/positive_cost_axis,68470209,int
+positive cost axis / source extent work / retained matrix initialization copy write bytes,snapshot_decision/positive_cost_axis,21184512,int
+positive cost axis / source extent work / scratch reserve visits,snapshot_decision/positive_cost_axis,36440113152,int
+positive cost axis / source extent work / stored P W finite scan bytes,snapshot_decision/positive_cost_axis,27394048,int
+positive cost axis / source extent work / sym skew array read write bytes,snapshot_decision/positive_cost_axis,50331648,int
+positive cost axis / worker IO prefix / TEXT read calls,snapshot_decision/positive_cost_axis,56,int
+positive cost axis / worker IO prefix / completed write bytes,snapshot_decision/positive_cost_axis,590702,int
+positive cost axis / worker IO prefix / controller reserve bytes,snapshot_decision/positive_cost_axis,33554432,int
+positive cost axis / worker IO prefix / fsync calls,snapshot_decision/positive_cost_axis,67,int
+positive cost axis / worker IO prefix / logical read bytes,snapshot_decision/positive_cost_axis,70754859,int
+positive cost axis / worker IO prefix / logical write bytes,snapshot_decision/positive_cost_axis,590702,int
+positive cost axis / worker IO prefix / model input file read attempts,snapshot_decision/positive_cost_axis,48,int
+positive cost axis / worker IO prefix / model input file reads,snapshot_decision/positive_cost_axis,48,int
+positive cost axis / worker IO prefix / model input read bytes,snapshot_decision/positive_cost_axis,68470209,int
+positive cost axis / worker IO prefix / model input unique files,snapshot_decision/positive_cost_axis,48,int
+positive cost axis / worker IO prefix / opaque loader library IO,snapshot_decision/positive_cost_axis,null,NoneType
+positive cost axis / worker IO prefix / physical IO,snapshot_decision/positive_cost_axis,null,NoneType
+positive cost axis / worker IO prefix / progress publications,snapshot_decision/positive_cost_axis,25,int
+positive cost axis / worker IO prefix / publication commit confirmations,snapshot_decision/positive_cost_axis,0,int
+positive cost axis / worker IO prefix / publication deadline failures,snapshot_decision/positive_cost_axis,0,int
+positive cost axis / worker IO prefix / publication error 32,snapshot_decision/positive_cost_axis,0,int
+positive cost axis / worker IO prefix / publication error 33,snapshot_decision/positive_cost_axis,0,int
+positive cost axis / worker IO prefix / publication error 5,snapshot_decision/positive_cost_axis,0,int
+positive cost axis / worker IO prefix / publication metadata exists checks,snapshot_decision/positive_cost_axis,0,int
+positive cost axis / worker IO prefix / publication missing pending checks,snapshot_decision/positive_cost_axis,0,int
+positive cost axis / worker IO prefix / publication rename attempts,snapshot_decision/positive_cost_axis,43,int
+positive cost axis / worker IO prefix / publication rename errors,snapshot_decision/positive_cost_axis,0,int
+positive cost axis / worker IO prefix / publication rename retries,snapshot_decision/positive_cost_axis,0,int
+positive cost axis / worker IO prefix / reference read subreserve bytes,snapshot_decision/positive_cost_axis,0,int
+positive cost axis / worker IO prefix / retained worker bytes,snapshot_decision/positive_cost_axis,467538,int
+positive cost axis / worker final summary write retained tail bytes,snapshot_decision/positive_cost_axis,143091,int
+positive cost axis / worker summary IO prefix / TEXT read calls,snapshot_decision/positive_cost_axis,57,int
+positive cost axis / worker summary IO prefix / completed write bytes,snapshot_decision/positive_cost_axis,593591,int
+positive cost axis / worker summary IO prefix / controller reserve bytes,snapshot_decision/positive_cost_axis,33554432,int
+positive cost axis / worker summary IO prefix / fsync calls,snapshot_decision/positive_cost_axis,68,int
+positive cost axis / worker summary IO prefix / logical read bytes,snapshot_decision/positive_cost_axis,70757748,int
+positive cost axis / worker summary IO prefix / logical write bytes,snapshot_decision/positive_cost_axis,593591,int
+positive cost axis / worker summary IO prefix / model input file read attempts,snapshot_decision/positive_cost_axis,48,int
+positive cost axis / worker summary IO prefix / model input file reads,snapshot_decision/positive_cost_axis,48,int
+positive cost axis / worker summary IO prefix / model input read bytes,snapshot_decision/positive_cost_axis,68470209,int
+positive cost axis / worker summary IO prefix / model input unique files,snapshot_decision/positive_cost_axis,48,int
+positive cost axis / worker summary IO prefix / opaque loader library IO,snapshot_decision/positive_cost_axis,null,NoneType
+positive cost axis / worker summary IO prefix / physical IO,snapshot_decision/positive_cost_axis,null,NoneType
+positive cost axis / worker summary IO prefix / progress publications,snapshot_decision/positive_cost_axis,25,int
+positive cost axis / worker summary IO prefix / publication commit confirmations,snapshot_decision/positive_cost_axis,0,int
+positive cost axis / worker summary IO prefix / publication deadline failures,snapshot_decision/positive_cost_axis,0,int
+positive cost axis / worker summary IO prefix / publication error 32,snapshot_decision/positive_cost_axis,0,int
+positive cost axis / worker summary IO prefix / publication error 33,snapshot_decision/positive_cost_axis,0,int
+positive cost axis / worker summary IO prefix / publication error 5,snapshot_decision/positive_cost_axis,0,int
+positive cost axis / worker summary IO prefix / publication metadata exists checks,snapshot_decision/positive_cost_axis,0,int
+positive cost axis / worker summary IO prefix / publication missing pending checks,snapshot_decision/positive_cost_axis,0,int
+positive cost axis / worker summary IO prefix / publication rename attempts,snapshot_decision/positive_cost_axis,44,int
+positive cost axis / worker summary IO prefix / publication rename errors,snapshot_decision/positive_cost_axis,0,int
+positive cost axis / worker summary IO prefix / publication rename retries,snapshot_decision/positive_cost_axis,0,int
+positive cost axis / worker summary IO prefix / reference read subreserve bytes,snapshot_decision/positive_cost_axis,0,int
+positive cost axis / worker summary IO prefix / retained worker bytes,snapshot_decision/positive_cost_axis,470427,int
+runtime axis / snapshot diagnostics CPU consumed,snapshot_decision/runtime_axis,1,int
+runtime axis / snapshot diagnostics GPU consumed,snapshot_decision/runtime_axis,0,int
+runtime axis / actual counts / E phi rows,snapshot_decision/runtime_axis,7741,int
+runtime axis / actual counts / Frobenius calls,snapshot_decision/runtime_axis,624,int
+runtime axis / actual counts / R slot checks,snapshot_decision/runtime_axis,1050,int
+runtime axis / actual counts / active classes per side,snapshot_decision/runtime_axis,1050,int
+runtime axis / actual counts / analysis SVD attempts,snapshot_decision/runtime_axis,48,int
+runtime axis / actual counts / analysis SVD calls,snapshot_decision/runtime_axis,48,int
+runtime axis / actual counts / analysis pairs,snapshot_decision/runtime_axis,24,int
+runtime axis / actual counts / checkpoint bytes,snapshot_decision/runtime_axis,68470209,int
+runtime axis / actual counts / checkpoint file reads,snapshot_decision/runtime_axis,48,int
+runtime axis / actual counts / checkpoint writes,snapshot_decision/runtime_axis,0,int
+runtime axis / actual counts / class Gram matmuls,snapshot_decision/runtime_axis,2100,int
+runtime axis / actual counts / dense matmuls,snapshot_decision/runtime_axis,2196,int
+runtime axis / actual counts / learner owner censuses,snapshot_decision/runtime_axis,48,int
+runtime axis / actual counts / model load attempts,snapshot_decision/runtime_axis,48,int
+runtime axis / actual counts / model loads,snapshot_decision/runtime_axis,48,int
+runtime axis / actual counts / new RFD update SVDs,snapshot_decision/runtime_axis,0,int
+runtime axis / actual counts / new data numeric reads,snapshot_decision/runtime_axis,0,int
+runtime axis / actual counts / new eigen calls,snapshot_decision/runtime_axis,0,int
+runtime axis / actual counts / new head solves,snapshot_decision/runtime_axis,0,int
+runtime axis / actual counts / new model fits,snapshot_decision/runtime_axis,0,int
+runtime axis / actual counts / new predictions,snapshot_decision/runtime_axis,0,int
+runtime axis / actual counts / new projection draws,snapshot_decision/runtime_axis,0,int
+runtime axis / actual counts / old trajectory raw reads,snapshot_decision/runtime_axis,0,int
+runtime axis / actual counts / old verifier or fit reruns,snapshot_decision/runtime_axis,0,int
+runtime axis / actual counts / paired projection checks,snapshot_decision/runtime_axis,24,int
+runtime axis / actual counts / residual closure matmuls,snapshot_decision/runtime_axis,96,int
+runtime axis / actual counts / traditional 2mnk FLOP proxy,snapshot_decision/runtime_axis,528908288,int
+runtime axis / actual counts / wrapper checks,snapshot_decision/runtime_axis,48,int
+runtime axis / all owned handles closed,snapshot_decision/runtime_axis,true,bool
+runtime axis / exec exit code,snapshot_decision/runtime_axis,0,int
+runtime axis / native elapsed seconds,snapshot_decision/runtime_axis,24.875,float
+runtime axis / native status,snapshot_decision/runtime_axis,"""COMPLETE_STOP""",str
+runtime axis / original two PIDs absent,snapshot_decision/runtime_axis,true,bool
+worker costs / Frobenius calls,snapshot_peer/worker_costs,624,int
+worker costs / Native elapsed before receipt seconds,snapshot_peer/worker_costs,24.875,float
+worker costs / analysis SVDs,snapshot_peer/worker_costs,48,int
+worker costs / dense matmuls,snapshot_peer/worker_costs,2196,int
+worker costs / model input read bytes,snapshot_peer/worker_costs,68470209,int
+worker costs / model loads,snapshot_peer/worker_costs,48,int
+worker costs / newfits predictions data solves eigen,snapshot_peer/worker_costs,0,int
+worker costs / worker final summary prefix plus tail retained,snapshot_peer/worker_costs,613518,int
+worker costs / worker final summary prefix plus tail write,snapshot_peer/worker_costs,736682,int
+worker costs / worker read prefix not complete final IO,snapshot_peer/worker_costs,70757748,int
+actual read scope / original metadata inventory passes,snapshot_peer/actual_read_scope,1,int
+actual read scope / original metadata cached passes,snapshot_peer/actual_read_scope,1,int
+actual read scope / explanation,snapshot_peer/actual_read_scope,"""The initial schema inventory subprocess did not retain its cache; the three metadata files were read once more into persistent memory. Both positive passes are charged. All subsequent record, math, work and Native checks used that cache. Actual source core was read once and thereafter cached.""",str
+actual read scope / metadata bytes per pass,snapshot_peer/actual_read_scope,372958,int
+actual read scope / source core bytes,snapshot_peer/actual_read_scope,20083,int
+actual read scope / explicit filesystem payload read bytes,snapshot_peer/actual_read_scope,765999,int
+actual read scope / positive cached payload sent to stdlib Python bytes,snapshot_peer/actual_read_scope,413022,int
+actual read scope / independent peer source code utf8 bytes,snapshot_peer/actual_read_scope,23060,int
+actual read scope / new checkpoint open or stat,snapshot_peer/actual_read_scope,0,int
+actual read scope / new analysis or trajectory raw reads,snapshot_peer/actual_read_scope,0,int
+actual read scope / new model loads,snapshot_peer/actual_read_scope,0,int
+actual read scope / new scientific library imports,snapshot_peer/actual_read_scope,0,int
+actual read scope / new numerical SVDs solves predictions fits,snapshot_peer/actual_read_scope,0,int
+actual read scope / physical IO,snapshot_peer/actual_read_scope,null,NoneType
+actual read scope / total tool or shell wall time,snapshot_peer/actual_read_scope,null,NoneType
+counter semantics / per record calls,snapshot_peer/counter_semantics,"""Cumulative Observer prefixes, not independent per-row costs. All29 keys independently reconstructed at each of24 prefixes. Final row equals actual_counts.""",str
+counter semantics / sum of cumulative rows is invalid,snapshot_peer/counter_semantics,true,bool
+remaining metadata boundaries / JSON encoded bytes,snapshot_peer/remaining_metadata_boundaries,"""174145 producer JSON payload bytes is positive and checked within actual worker write prefix; not independently re-encoded as the original publication stream.""",str
+remaining metadata boundaries / worker final read IO,snapshot_peer/remaining_metadata_boundaries,"""70757748 is a prefix; later read tail remains bounded by worker128MiB, and is not asserted zero.""",str
+remaining metadata boundaries / late native output and retain,snapshot_peer/remaining_metadata_boundaries,"""Controller1MiB and whole16MiB allocations include the final Native receipt, stdio and failure reserves; physical/opaque IO remains unknown.""",str
+Theory initial251 evidence already delivered,snapshot_acceptance/Theory_initial251_evidence_already_delivered,true,bool
+actual snapshot diagnostics CPU consumed,snapshot_acceptance/snapshot_diagnostics_CPU_count,1,int
+actual snapshot diagnostics GPU consumed,snapshot_acceptance/snapshot_diagnostics_GPU_count,0,int
+all24 H scalar rows and 10 accounting blocks exact,snapshot_acceptance/all24_H_scalar_rows_and_10_accounting_blocks_exact,true,bool
+all24 op decrease and Frobenius increase preserved,snapshot_acceptance/all24_op_decrease_and_Frobenius_increase_preserved,true,bool
+append bytes,snapshot_acceptance/append_bytes,54012,int
+checkpoint or raw reads,snapshot_acceptance/checkpoint_or_raw_reads,0,int
+coefficient and crossB and assembly residuals preserved,snapshot_acceptance/coefficient_and_crossB_and_assembly_residuals_preserved,true,bool
+independent peer actual predicates,snapshot_acceptance/independent_peer_actual_predicates,49073,int
+local report typo correction / verification additional write bytes,snapshot_acceptance/local_H_typo_correction,1,int
+local report typo correction / actual norm keys per pair,snapshot_acceptance/local_H_typo_correction,20,int
+local report typo correction / only new append all21 changed to all20,snapshot_acceptance/local_H_typo_correction,true,bool
+local report typo correction / original prefix preserved,snapshot_acceptance/local_H_typo_correction,true,bool
+metadata only scope,snapshot_acceptance/metadata_only_scope,true,bool
+new accuracy or generalization,snapshot_acceptance/new_accuracy_or_generalization,false,bool
+no auto1000 or rerun or ACK gate,snapshot_acceptance/no_auto1000_or_rerun_or_ACK_gate,true,bool
+old goals failures spends and manuscripts frozen,snapshot_acceptance/old_goals_failures_spends_and_manuscripts_frozen,true,bool
+original2 PID87 and workerexit0 close lifecycle,snapshot_acceptance/original2_PID87_and_workerexit0_close_lifecycle,true,bool
+status,snapshot_acceptance/status,"""ACCEPT_SINGLE_ACTUAL_FIRST_TERMINAL_PASS_PEER_AND_LOCAL_H_CLOSED""",str
+strict operator rounding or originalsolve certificate,snapshot_acceptance/strict_operator_rounding_or_originalsolve_certificate,false,bool
+exec exit code,snapshot_external/exec_exit_code,0,int
+original two PIDs absent,snapshot_external/original_two_PIDs_absent,true,bool
+postexit checks executed outside sandbox process visibility,snapshot_external/postexit_checks_executed_outside_sandbox_process_visibility,true,bool
+postexit process checks / QUERY LIMITED INFORMATION opened,snapshot_external/postexit_process_checks,false,bool
+postexit process checks / error,snapshot_external/postexit_process_checks,87,int
+postexit process checks / QUERY LIMITED INFORMATION opened,snapshot_external/postexit_process_checks,false,bool
+postexit process checks / error,snapshot_external/postexit_process_checks,87,int
+read only no launch no termination,snapshot_external/read_only_no_launch_no_termination,true,bool
+worker costs / worker final summary prefix plus tail write,derived accepted accounting closure: worker_final_completed_write_bytes,736682,int
+worker costs / worker final summary prefix plus tail retained,derived accepted accounting closure: worker_final_retained_bytes,613518,int
+worker costs / worker read prefix not complete final IO,derived accepted accounting closure: worker_read_prefix_bytes_not_final,70757748,int
+remaining metadata boundaries / worker final read IO,derived accepted accounting closure: worker_final_read_bytes_UNMEASURED,null,NoneType
+remaining metadata boundaries / worker final read IO,derived accepted accounting closure: later_read_tail_bytes_UNMEASURED_NOT_ZERO,null,NoneType

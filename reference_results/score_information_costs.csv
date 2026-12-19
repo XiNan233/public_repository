@@ -1,0 +1,2 @@
+wall_seconds,process_cpu_seconds,measured_file_payload_read_bytes,measured_file_payload_write_bytes,tracemalloc_current_bytes,tracemalloc_peak_bytes,scope,observation_window,policy_selections,fitting_class_gate_tables,fitting_class_gate_rules,ridge_or_encoder_model_fits,solves,SVDs,GPU_work,meaning
+18.93278830000054,18.625,34005290,892103,13088159,14733602,direction_fusion_and_class_gate,through_result_write_before_resource_receipt,3,24,1050,0,0,0,0,actual lightweight policy fitting; exact written-decimal analysis is not an FP interval certificate

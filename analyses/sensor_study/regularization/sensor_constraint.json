@@ -1,0 +1,148 @@
+{
+  "criterion": "Within each arm maximize development Q at a one-percentage-point old-accuracy loss limit versus Exact at lambda=10 on development. Exact Q ties choose smaller base ridge.",
+  "development_old_reference_percent": 97.8125,
+  "development_old_floor_percent": 96.8125,
+  "evidence_scope": "Retrospective selection sensitivity. Existing archived confirmation evaluations only; no new independent confirmation.",
+  "choices": [
+    {
+      "arm": "Exact",
+      "development_conditions": 6,
+      "selected_base": "10.0",
+      "development": {
+        "q_numerator": 601,
+        "q_denominator": 2112,
+        "old_numerator": 313,
+        "old_denominator": 320,
+        "q_percent": 28.456439393939394,
+        "old_percent": 97.8125
+      },
+      "archived_confirmation": {
+        "q_numerator": 4549,
+        "q_denominator": 19008,
+        "old_numerator": 39053,
+        "old_denominator": 43200,
+        "q_percent": 23.93202861952862,
+        "old_percent": 90.40046296296296
+      },
+      "archived_confirmation_old_difference_pp": 0.0,
+      "archived_confirmation_participants": [
+        {
+          "participant": 1,
+          "q_numerator": 1519,
+          "q_denominator": 7920,
+          "old_numerator": 20381,
+          "old_denominator": 21600,
+          "q_percent": 19.17929292929293,
+          "old_percent": 94.35648148148148
+        },
+        {
+          "participant": 2,
+          "q_numerator": 13631,
+          "q_denominator": 47520,
+          "old_numerator": 389,
+          "old_denominator": 450,
+          "q_percent": 28.68476430976431,
+          "old_percent": 86.44444444444444
+        }
+      ]
+    },
+    {
+      "arm": "Exact + correction",
+      "development_conditions": 6,
+      "selected_base": "0.1",
+      "development": {
+        "q_numerator": 1811,
+        "q_denominator": 6336,
+        "old_numerator": 709,
+        "old_denominator": 720,
+        "q_percent": 28.58270202020202,
+        "old_percent": 98.47222222222223
+      },
+      "archived_confirmation": null
+    },
+    {
+      "arm": "Sketch",
+      "development_conditions": 6,
+      "selected_base": "10.0",
+      "development": {
+        "q_numerator": 1799,
+        "q_denominator": 6336,
+        "old_numerator": 313,
+        "old_denominator": 320,
+        "q_percent": 28.39330808080808,
+        "old_percent": 97.8125
+      },
+      "archived_confirmation": {
+        "q_numerator": 839,
+        "q_denominator": 3520,
+        "old_numerator": 611,
+        "old_denominator": 675,
+        "q_percent": 23.835227272727273,
+        "old_percent": 90.51851851851852
+      },
+      "archived_confirmation_old_difference_pp": 0.11805555555555555,
+      "archived_confirmation_participants": [
+        {
+          "participant": 1,
+          "q_numerator": 4541,
+          "q_denominator": 23760,
+          "old_numerator": 1699,
+          "old_denominator": 1800,
+          "q_percent": 19.11195286195286,
+          "old_percent": 94.38888888888889
+        },
+        {
+          "participant": 2,
+          "q_numerator": 13571,
+          "q_denominator": 47520,
+          "old_numerator": 4679,
+          "old_denominator": 5400,
+          "q_percent": 28.558501683501685,
+          "old_percent": 86.64814814814815
+        }
+      ]
+    },
+    {
+      "arm": "RFD",
+      "development_conditions": 6,
+      "selected_base": "1.0",
+      "development": {
+        "q_numerator": 299,
+        "q_denominator": 1056,
+        "old_numerator": 63,
+        "old_denominator": 64,
+        "q_percent": 28.314393939393938,
+        "old_percent": 98.4375
+      },
+      "archived_confirmation": {
+        "q_numerator": 2243,
+        "q_denominator": 9504,
+        "old_numerator": 39847,
+        "old_denominator": 43200,
+        "q_percent": 23.600589225589225,
+        "old_percent": 92.23842592592592
+      },
+      "archived_confirmation_old_difference_pp": 1.837962962962963,
+      "archived_confirmation_participants": [
+        {
+          "participant": 1,
+          "q_numerator": 9043,
+          "q_denominator": 47520,
+          "old_numerator": 827,
+          "old_denominator": 864,
+          "q_percent": 19.029882154882156,
+          "old_percent": 95.7175925925926
+        },
+        {
+          "participant": 2,
+          "q_numerator": 1217,
+          "q_denominator": 4320,
+          "old_numerator": 4793,
+          "old_denominator": 5400,
+          "q_percent": 28.171296296296298,
+          "old_percent": 88.75925925925925
+        }
+      ]
+    }
+  ]
+}

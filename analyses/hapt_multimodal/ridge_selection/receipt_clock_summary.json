@@ -1,0 +1,13 @@
+{
+  "paired_support_correction_and_cutoff_rows": 768,
+  "paired_participant_old_and_unknown_count_rows": 11520,
+  "paired_participant_arriving_count_rows_on_common_panel": 1440,
+  "delay_four_episodes": [
+    0,
+    15
+  ],
+  "delay_eight_episodes": [
+    4,
+    19
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "status": "completed",
+  "phase": "development",
+  "modality": "gyroscope",
+  "width": 1024,
+  "rank": 4,
+  "planned_trajectories": 48,
+  "begun_trajectories": 48,
+  "completed_trajectories": 48,
+  "completed_episodes": 960,
+  "published_participant_rows": 240,
+  "published_account_visits": 2976,
+  "published_over_cap_visits": 0,
+  "gate_episode_comparisons": 840,
+  "active_condition": null,
+  "input_files_loaded": [
+    "train/features.npy",
+    "train/labels.npy",
+    "train/subject_ids.npy",
+    "development/features.npy",
+    "development/labels.npy",
+    "development/subject_ids.npy"
+  ],
+  "threads": 1,
+  "soft_wall_limit_seconds": 480,
+  "solve_attempt_limit": 1080,
+  "combined_svd_attempt_limit": 125000,
+  "wall_seconds": 79.15346399997361,
+  "process_cpu_seconds": 78.203125,
+  "work_counts": {
+    "feature_projection_blocks": 53760,
+    "feature_projection_block_rows": 9980672,
+    "feature_projection_calls": 1680,
+    "feature_rows": 311896,
+    "feature_normalization_elements": 319381504,
+    "head_solve_attempts": 720,
+    "head_solves": 720,
+    "positive_TRAIN_callbacks": 720,
+    "RFD_shadow_SVD_attempts": 14702,
+    "RFD_shadow_SVDs": 14702,
+    "RFD_SVDs": 18970,
+    "RFD_incremental_SVD_attempts": 4268,
+    "RFD_incremental_SVDs": 4268
+  },
+  "numerical_pools": [
+    {
+      "library": "openblas",
+      "threads": 1
+    }
+  ]
+}

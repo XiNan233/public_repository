@@ -1,0 +1,10 @@
+domain,comparison,primary_comparisons,primary_negative,primary_NULL,allclass_correct_accept_negative,allclass_correct_accept_NULL
+Image,Correction-matched exact ridge lambda=10 minus Exact ridge lambda=10,240,25,0,181,0
+Image,Exact ridge lambda=10 minus Exact ridge lambda=1/1000,240,11,0,55,0
+Image,Correction-matched exact ridge lambda=10 minus Correction-matched exact ridge lambda=1/1000,240,22,0,115,0
+Audio,Correction-matched exact ridge lambda=10 minus Exact ridge lambda=10,120,0,0,7,0
+Audio,Exact ridge lambda=10 minus Exact ridge lambda=1/1000,120,1,0,5,0
+Audio,Correction-matched exact ridge lambda=10 minus Correction-matched exact ridge lambda=1/1000,120,2,0,15,0
+Text,Correction-matched exact ridge lambda=10 minus Exact ridge lambda=10,48,10,0,29,0
+Text,Exact ridge lambda=10 minus Exact ridge lambda=1/1000,48,0,0,7,0
+Text,Correction-matched exact ridge lambda=10 minus Correction-matched exact ridge lambda=1/1000,48,6,0,20,0

@@ -1,0 +1,17 @@
+case_id,point_id,delay,component,bytes
+R003,P000366,4,projection,393216
+R003,P000366,4,weights_and_sketch,493440
+R003,P000366,4,pending_feedback,198784
+R003,P000366,4,calibration_ring,99328
+R003,P000366,4,rejection_moments,250112
+R003,P000366,4,standardizer_and_protocol,4376
+R003,P000366,4,restored_resident_overhead,12392
+R003,P000366,4,accounting_allowance,4096
+R007,P000854,8,projection,393216
+R007,P000854,8,weights_and_sketch,493440
+R007,P000854,8,pending_feedback,397568
+R007,P000854,8,calibration_ring,99328
+R007,P000854,8,rejection_moments,250112
+R007,P000854,8,standardizer_and_protocol,4376
+R007,P000854,8,restored_resident_overhead,12392
+R007,P000854,8,accounting_allowance,4096

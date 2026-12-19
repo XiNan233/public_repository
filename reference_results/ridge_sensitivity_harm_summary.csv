@@ -1,0 +1,22 @@
+domain,comparison,candidate_method,candidate_lambda,reference_method,reference_lambda,primary_harms,primary_total,heldout_correct_harms,heldout_wrong_harms,heldout_total,scope_correct_harms,scope_total
+Image,selected_R6_minus_selected_E6,Robust Frequent Directions ridge,10,Exact ridge,100,55,240,96,96,400,161,800
+Image,expanded_selected_E6_minus_old_selected_E10,Exact ridge,100,Exact ridge,10,50,240,197,197,400,422,800
+Image,expanded_selected_R6_minus_old_selected_R10,Robust Frequent Directions ridge,10,Robust Frequent Directions ridge,10,0,240,0,0,400,0,800
+Image,R100_minus_E100,Robust Frequent Directions ridge,100,Exact ridge,100,14,240,142,142,400,298,800
+Image,E100_minus_E10,Exact ridge,100,Exact ridge,10,50,240,197,197,400,422,800
+Image,R100_minus_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,47,240,188,188,400,421,800
+Image,old_selected_R10_minus_old_selected_E10,Robust Frequent Directions ridge,10,Exact ridge,10,29,240,184,184,400,398,800
+Audio,selected_R6_minus_selected_E6,Robust Frequent Directions ridge,100,Exact ridge,100,0,120,4,4,200,4,400
+Audio,expanded_selected_E6_minus_old_selected_E10,Exact ridge,100,Exact ridge,10,12,120,31,31,200,48,400
+Audio,expanded_selected_R6_minus_old_selected_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,12,120,33,33,200,50,400
+Audio,R100_minus_E100,Robust Frequent Directions ridge,100,Exact ridge,100,0,120,4,4,200,4,400
+Audio,E100_minus_E10,Exact ridge,100,Exact ridge,10,12,120,31,31,200,48,400
+Audio,R100_minus_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,12,120,33,33,200,50,400
+Audio,old_selected_R10_minus_old_selected_E10,Robust Frequent Directions ridge,10,Exact ridge,10,0,120,5,5,200,5,400
+Text,selected_R6_minus_selected_E6,Robust Frequent Directions ridge,10,Exact ridge,10,12,48,28,28,80,60,160
+Text,expanded_selected_E6_minus_old_selected_E10,Exact ridge,10,Exact ridge,10,0,48,0,0,80,0,160
+Text,expanded_selected_R6_minus_old_selected_R10,Robust Frequent Directions ridge,10,Robust Frequent Directions ridge,10,0,48,0,0,80,0,160
+Text,R100_minus_E100,Robust Frequent Directions ridge,100,Exact ridge,100,4,48,17,17,80,46,160
+Text,E100_minus_E10,Exact ridge,100,Exact ridge,10,21,48,38,38,80,80,160
+Text,R100_minus_R10,Robust Frequent Directions ridge,100,Robust Frequent Directions ridge,10,22,48,40,40,80,80,160
+Text,old_selected_R10_minus_old_selected_E10,Robust Frequent Directions ridge,10,Exact ridge,10,12,48,28,28,80,60,160

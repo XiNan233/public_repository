@@ -1,0 +1,19 @@
+# Evaluating a delayed readout
+
+Run the worked comparison from the repository root:
+
+```sh
+python analyses/evaluation_controls.py
+```
+
+The report combines three reductions on the distributed scalar evidence. It runs without training a model. To recompute the receipt-clock alignment from the two unaggregated HAPT scalar histories, pass both `conditions.jsonl` files with `--receipt-histories`. Each file must have its corresponding `receipt.json` in the same directory. The [HAPT commands](../analyses/hapt_multimodal/README.md) describe how to regenerate those histories. The other inputs and outputs are given below.
+
+| Control | Inputs and pair checks | Outputs and worked example |
+| --- | --- | --- |
+| Common penalty search | Match feature map, class roles, delivered feedback and rejection rule. Select each arm on the retained portion of the same folds and score it on the omitted person or schedule. Select using the retained fold’s old-class floor. After scoring, compare each arm with its FD-at-10 reference floor on the held unit. | [HAPT grid](../analyses/hapt_multimodal/ridge_selection/README.md). Moving from two to eight candidate values reverses the mean gyroscope ranking across held people and across held schedules. Two of five people and one of three schedules reverse individually. The accelerometer advantage narrows across held people and grows across held schedules. |
+| Feedback and opportunities | Record request and receipt times, delivered example IDs by role, query identities, admission and acceptance. Check equality of ordered prefixes and of query identities before interpreting a difference as a change in the learner. Count unadmitted, admitted but rejected, accepted wrong and accepted correct on the service clock. | The HAPT example checks aligned receipt summaries and matching arriving counts on the common query panel. The [DSADS age profiles](../analyses/sensor_study/results/confirmation_summary/age_opportunity_rates.csv) show how the eligible share and conditional accuracy together determine the service score. For strata with planned counts N and primary weights w, give each position weight w/N for both the eligible share and accuracy among eligible queries. With positive eligible mass their product is the primary score. Zero eligible mass gives zero service and undefined conditional accuracy. The two delays can have different eligible sets. |
+| Matched state windows | Use one charge definition and snapshot schedule for both layouts. Include the initializer and record each final observation at its actual boundary. Compute each field's peak within the window for each arm before pairing. | [Image state trajectories](../analyses/resource_windows/README.md). Compare the original five fields and the charge through episode 19 and through episode 39. The RFD peak rises relative to replay in the quality window and falls over the full window in all 20 paired comparisons. |
+
+The [WISDM external comparison](../analyses/wisdm_policy/README.md) applies the common search and retention rule to two jointly selected policies. Its count-based workflow reconstructs both choices and their held-person intervals.
+
+For a new stream, retain the independent statistical units (such as participants or data sources) and an untouched panel for any confirmation of selected policies. Give the alternatives the same data, candidate count and selection objective, and measure computational cost separately. Compare by episode time for service outcomes and by common received history with common queries for controlled learning outcomes. For heterogeneous feedback schedules, preserve the offered identities and record both receipt sets and order. Define the common eligible population explicitly if a gate responds to the model. Pair state on the same elapsed portion of the study and use a separate measurement for transient working memory or physical memory peaks.

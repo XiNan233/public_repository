@@ -1,0 +1,49 @@
+{
+  "arrival_episodes": [
+    2,
+    5,
+    8
+  ],
+  "calibration_capacity": 64,
+  "warm_train_per_class": 2,
+  "warm_calibration_per_class": 2,
+  "moment_shrinkage": 0.1,
+  "moment_variance_floor": 0.0001,
+  "normalization_clip": 6.0,
+  "known_rejection_quantile": 0.9,
+  "dataset": "esc50_ast",
+  "dimensions": 768,
+  "classes": 50,
+  "expected_train_rows": 1200,
+  "expected_validation_rows": 400,
+  "seeds": [
+    2603242547,
+    330183299,
+    4234826009,
+    1302721475
+  ],
+  "delays": [
+    4,
+    8
+  ],
+  "episodes": 20,
+  "stream_rows_per_class": {
+    "esc50_ast": 1
+  },
+  "queries_per_episode": {
+    "esc50_ast": 12
+  },
+  "evaluation_rows_per_class": 8,
+  "projection_width": 128,
+  "ridge_grid": [
+    100
+  ],
+  "arms": [
+    "robust_frequent_directions"
+  ],
+  "primary_ages": 12,
+  "selection_seed_indices": [],
+  "evaluation_seed_indices": [],
+  "max_seconds": 3600,
+  "max_cells": 256
+}

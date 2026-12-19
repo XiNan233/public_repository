@@ -1,0 +1,46 @@
+{
+  "arrival_episodes": [
+    2,
+    5,
+    8
+  ],
+  "calibration_capacity": 64,
+  "warm_train_per_class": 2,
+  "warm_calibration_per_class": 2,
+  "moment_shrinkage": 0.1,
+  "moment_variance_floor": 0.0001,
+  "normalization_clip": 6.0,
+  "known_rejection_quantile": 0.9,
+  "dataset": "synthetic",
+  "dimensions": 6,
+  "classes": 10,
+  "seeds": [
+    71
+  ],
+  "delays": [
+    2
+  ],
+  "episodes": 20,
+  "stream_rows_per_class": {
+    "synthetic": 1
+  },
+  "queries_per_episode": {
+    "synthetic": 4
+  },
+  "evaluation_rows_per_class": 8,
+  "projection_width": 32,
+  "ridge_grid": [
+    0.001
+  ],
+  "arms": [
+    "exact_replay",
+    "correction_matched_exact",
+    "robust_frequent_directions",
+    "trace_matched_ward"
+  ],
+  "primary_ages": 12,
+  "max_seconds": 90,
+  "max_cells": 8,
+  "selection_seed_indices": [],
+  "evaluation_seed_indices": []
+}

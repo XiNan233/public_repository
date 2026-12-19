@@ -1,0 +1,17 @@
+population,subject,candidate,reference,primary_opportunities,primary_wins,primary_losses,old_opportunities,old_wins,old_losses,primary_net_events,old_net_events,primary_unique_segments,old_unique_segments,protocol_conditions,persons,repeated_events_are_not_independent_persons
+eligible,7,fd_plus_beta@1,exact@10,47520,60,131,21600,323,29,-71,294,960,480,6,1,True
+eligible,7,fd_plus_beta@1,mean,47520,3162,162,21600,10950,0,3000,10950,960,480,6,1,True
+eligible,7,fd_plus_beta@1,dynamic_classes,47520,451,190,21600,1905,0,261,1905,960,480,6,1,True
+eligible,7,fd_plus_beta@1,dynamic_trace,47520,1089,217,21600,5113,0,872,5113,960,480,6,1,True
+eligible,8,fd_plus_beta@1,exact@10,47520,24,268,21600,562,62,-244,500,960,480,6,1,True
+eligible,8,fd_plus_beta@1,mean,47520,5546,117,21600,9116,22,5429,9094,960,480,6,1,True
+eligible,8,fd_plus_beta@1,dynamic_classes,47520,336,315,21600,2203,57,21,2146,960,480,6,1,True
+eligible,8,fd_plus_beta@1,dynamic_trace,47520,1187,254,21600,4362,36,933,4326,960,480,6,1,True
+full,7,fd_plus_beta@1,exact@10,47520,60,131,21600,323,29,-71,294,960,480,6,1,True
+full,7,fd_plus_beta@1,mean,47520,3162,162,21600,10950,0,3000,10950,960,480,6,1,True
+full,7,fd_plus_beta@1,dynamic_classes,47520,451,190,21600,1905,0,261,1905,960,480,6,1,True
+full,7,fd_plus_beta@1,dynamic_trace,47520,1089,217,21600,5113,0,872,5113,960,480,6,1,True
+full,8,fd_plus_beta@1,exact@10,47520,24,268,21600,562,62,-244,500,960,480,6,1,True
+full,8,fd_plus_beta@1,mean,47520,5546,117,21600,9116,22,5429,9094,960,480,6,1,True
+full,8,fd_plus_beta@1,dynamic_classes,47520,336,315,21600,2203,57,21,2146,960,480,6,1,True
+full,8,fd_plus_beta@1,dynamic_trace,47520,1187,254,21600,4362,36,933,4326,960,480,6,1,True

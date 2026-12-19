@@ -1,0 +1,44 @@
+{
+  "description": "Specification of the additional fixed-policy protocol draws",
+  "kind": "Protocol description; not a directly runnable runner configuration",
+  "seeds": {
+    "cifar100_dinov2": [
+      2603242547,
+      330183299,
+      4234826009,
+      1302721475
+    ],
+    "esc50_ast": [
+      2603242547,
+      330183299,
+      4234826009,
+      1302721475
+    ],
+    "twenty_newsgroups_minilm": [
+      2603242547,
+      330183299,
+      4234826009,
+      1302721475
+    ]
+  },
+  "delays": [
+    4,
+    8
+  ],
+  "base_ridge": {
+    "cifar100_dinov2": {
+      "exact": 100,
+      "rfd": 10
+    },
+    "esc50_ast": {
+      "exact": 100,
+      "rfd": 100
+    },
+    "twenty_newsgroups_minilm": {
+      "exact": 10,
+      "rfd": 10
+    }
+  },
+  "aggregation": "Average delays within seed, then give the four seeds equal weight",
+  "input": "The same dataset-specific training and validation arrays in this release"
+}

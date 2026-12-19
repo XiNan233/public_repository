@@ -1,0 +1,2 @@
+elapsed_seconds,process_cpu_seconds,tracemalloc_current_bytes,tracemalloc_peak_bytes,logical_input_payload_and_script_bytes,logical_output_bytes_before_this_record,scope,observation_window,policy_selections,ridge_or_encoder_model_fits,solves,SVDs,GPU_work,meaning
+5.764044299998204,5.65625,14373289,18086723,3577880,753654,factorial_selection,through_before_summary_write,24,0,0,0,0,actual lightweight policy fitting; no ridge/encoder refits; logical IO and traced Python allocations

@@ -1,0 +1,143 @@
+{
+  "schema": "dsads-statistical-features-v1",
+  "dataset": "Daily and Sports Activities",
+  "source_url": "https://archive.ics.uci.edu/dataset/256/daily+and+sports+activities",
+  "source_doi": "10.24432/C5C59F",
+  "official_zip_url": "https://archive.ics.uci.edu/static/public/256/daily%2Band%2Bsports%2Bactivities.zip",
+  "data_license": "CC BY 4.0",
+  "activities": 19,
+  "raw_segment_shape": [
+    125,
+    45
+  ],
+  "feature_dimension": 135,
+  "feature_definition": "float64 axis mean45, std45(ddof0), RMS45; concatenate and cast once to float32",
+  "row_order": "Activity, subject, segment ascending within each split; source member IDs preserved",
+  "partitions": {
+    "train": {
+      "subject_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "rows": 4560,
+      "files": [
+        {
+          "path": "train/features.npy",
+          "shape": [
+            4560,
+            135
+          ],
+          "dtype": "<f4",
+          "bytes": 2462528
+        },
+        {
+          "path": "train/labels.npy",
+          "shape": [
+            4560
+          ],
+          "dtype": "<i8",
+          "bytes": 36608
+        },
+        {
+          "path": "train/subject_ids.npy",
+          "shape": [
+            4560
+          ],
+          "dtype": "<i8",
+          "bytes": 36608
+        }
+      ]
+    },
+    "development": {
+      "subject_ids": [
+        5,
+        6
+      ],
+      "rows": 2280,
+      "files": [
+        {
+          "path": "development/features.npy",
+          "shape": [
+            2280,
+            135
+          ],
+          "dtype": "<f4",
+          "bytes": 1231328
+        },
+        {
+          "path": "development/labels.npy",
+          "shape": [
+            2280
+          ],
+          "dtype": "<i8",
+          "bytes": 18368
+        },
+        {
+          "path": "development/subject_ids.npy",
+          "shape": [
+            2280
+          ],
+          "dtype": "<i8",
+          "bytes": 18368
+        }
+      ]
+    },
+    "confirmation": {
+      "subject_ids": [
+        7,
+        8
+      ],
+      "rows": 2280,
+      "files": [
+        {
+          "path": "confirmation/features.npy",
+          "shape": [
+            2280,
+            135
+          ],
+          "dtype": "<f4",
+          "bytes": 1231328
+        },
+        {
+          "path": "confirmation/labels.npy",
+          "shape": [
+            2280
+          ],
+          "dtype": "<i8",
+          "bytes": 18368
+        },
+        {
+          "path": "confirmation/subject_ids.npy",
+          "shape": [
+            2280
+          ],
+          "dtype": "<i8",
+          "bytes": 18368
+        },
+        {
+          "path": "confirmation/eligible_mask.npy",
+          "shape": [
+            2280
+          ],
+          "dtype": "|b1",
+          "bytes": 2408
+        }
+      ]
+    }
+  },
+  "exact_contact_rule": {
+    "development": "Exclude persons5/6 rows whose raw tensor or feature exactly equals any persons1..4 row",
+    "confirmation": "Full persons7/8 arrays plus eligible_mask; True iff neither raw nor feature equals any of all 6840 persons1..6 source rows, including excluded development rows",
+    "equality": "Exact canonical numeric equality with signed-zero normalization; internal content keys are checked by byte equality",
+    "near_duplicates_audited": false
+  },
+  "model_interface": "Train remains persons1..4. The confirmation mask changes metric support only; full and masked views use the same predictions and thresholds.",
+  "membership_files": {
+    "development": "development_membership.csv",
+    "confirmation": "confirmation_membership.csv"
+  },
+  "confirmation_eligible_rows": 2280,
+  "confirmation_required_activity_person_groups": 38
+}

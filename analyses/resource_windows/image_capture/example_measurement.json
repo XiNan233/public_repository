@@ -1,0 +1,335 @@
+{
+  "schema": "image-initial-state-capture-v1",
+  "layout": "public slots-based Image initializer with the fixed-capacity RFD head",
+  "boundary": "warm calibration inserted, before episode 0 fitting",
+  "seed": 64511,
+  "delay_episodes": 4,
+  "pickle_protocol": 5,
+  "environment": {
+    "python": "3.12.4",
+    "implementation": "CPython",
+    "numpy": "2.2.6",
+    "scipy": "1.13.1",
+    "scikit_learn": "1.8.0",
+    "threadpoolctl": "3.6.0",
+    "os": "Windows",
+    "os_release": "11",
+    "os_version": "10.0.26300",
+    "machine": "AMD64",
+    "pointer_bits": 64,
+    "byte_order": "little"
+  },
+  "inputs": {
+    "dataset": "cifar100_dinov2",
+    "partition": "train",
+    "training_label_rows": 40000,
+    "scaler_rows": [
+      35334,
+      31184,
+      18603,
+      20886,
+      19065,
+      27783,
+      29317,
+      8386,
+      23671,
+      15025,
+      7833,
+      33880,
+      33725,
+      35933,
+      17951,
+      17224,
+      22164,
+      15521,
+      25603,
+      862,
+      5922,
+      3859,
+      27762,
+      33694,
+      13970,
+      22286,
+      35055,
+      22212,
+      26562,
+      2470,
+      16423,
+      23301,
+      9423,
+      3215,
+      4032,
+      28359,
+      13250,
+      2923,
+      14707,
+      12112
+    ],
+    "calibration_rows": [
+      34315,
+      2309,
+      20023,
+      16379,
+      13125,
+      20028,
+      5438,
+      24518,
+      18634,
+      17056,
+      8185,
+      33781,
+      20978,
+      10369,
+      13788,
+      19020,
+      13449,
+      37525,
+      2973,
+      15300,
+      398,
+      3444,
+      20984,
+      30277,
+      35588,
+      18462,
+      35726,
+      30180,
+      10180,
+      34939,
+      29587,
+      20109,
+      36888,
+      9217,
+      37378,
+      8967,
+      16502,
+      35443,
+      12469,
+      14353
+    ],
+    "selected_feature_payload_bytes": 122880,
+    "label_array_payload_bytes": 320000
+  },
+  "measurement": {
+    "components": {
+      "serialized_bytes": 1440866,
+      "contract_bytes": 1450916,
+      "resident_bytes": 1443033,
+      "restored_contract_bytes": 1450916,
+      "restored_resident_bytes": 1451648,
+      "winning_components": [
+        "restored_resident_bytes"
+      ],
+      "numeric_owner_bytes": 1439256,
+      "numeric_payload_by_group": {
+        "calibration_ring": 99328,
+        "pending_feedback": 198784,
+        "projection": 393216,
+        "rejection_moments": 250112,
+        "standardizer_and_protocol_arrays": 4376,
+        "weights_and_sketch": 493440
+      },
+      "winning_component_overhead_above_numeric_bytes": 12392,
+      "allowance_bytes": 4096,
+      "charged_bytes": 1455744,
+      "cap_bytes": 2359296,
+      "headroom_bytes": 903552
+    },
+    "array_inventory": {
+      "mean": {
+        "shape": [
+          384
+        ],
+        "dtype": "<f4",
+        "bytes": 1536
+      },
+      "scale": {
+        "shape": [
+          384
+        ],
+        "dtype": "<f4",
+        "bytes": 1536
+      },
+      "moments.labels": {
+        "shape": [
+          80
+        ],
+        "dtype": "<i8",
+        "bytes": 640
+      },
+      "moments.counts": {
+        "shape": [
+          80
+        ],
+        "dtype": "<i8",
+        "bytes": 640
+      },
+      "moments.means": {
+        "shape": [
+          80,
+          384
+        ],
+        "dtype": "<f8",
+        "bytes": 245760
+      },
+      "moments.within_scatter": {
+        "shape": [
+          384
+        ],
+        "dtype": "<f8",
+        "bytes": 3072
+      },
+      "pending_X": {
+        "shape": [
+          128,
+          384
+        ],
+        "dtype": "<f4",
+        "bytes": 196608
+      },
+      "pending_ids": {
+        "shape": [
+          128
+        ],
+        "dtype": "<i8",
+        "bytes": 1024
+      },
+      "pending_due": {
+        "shape": [
+          128
+        ],
+        "dtype": "<i8",
+        "bytes": 1024
+      },
+      "pending_calibration": {
+        "shape": [
+          128
+        ],
+        "dtype": "|u1",
+        "bytes": 128
+      },
+      "calibration_X": {
+        "shape": [
+          64,
+          384
+        ],
+        "dtype": "<f4",
+        "bytes": 98304
+      },
+      "calibration_y": {
+        "shape": [
+          64
+        ],
+        "dtype": "<i8",
+        "bytes": 512
+      },
+      "calibration_ids": {
+        "shape": [
+          64
+        ],
+        "dtype": "<i8",
+        "bytes": 512
+      },
+      "classes": {
+        "shape": [
+          80
+        ],
+        "dtype": "<i8",
+        "bytes": 640
+      },
+      "incorporation": {
+        "shape": [
+          80
+        ],
+        "dtype": "<i8",
+        "bytes": 640
+      },
+      "head_weight": {
+        "shape": [
+          0,
+          384
+        ],
+        "dtype": "<f4",
+        "bytes": 0
+      },
+      "head_bias": {
+        "shape": [
+          0
+        ],
+        "dtype": "<f4",
+        "bytes": 0
+      },
+      "counters": {
+        "shape": [
+          3
+        ],
+        "dtype": "<i8",
+        "bytes": 24
+      },
+      "head.projection": {
+        "shape": [
+          128,
+          384
+        ],
+        "dtype": "<f8",
+        "bytes": 393216
+      },
+      "head.labels": {
+        "shape": [
+          80
+        ],
+        "dtype": "<i8",
+        "bytes": 640
+      },
+      "head.counts": {
+        "shape": [
+          80
+        ],
+        "dtype": "<i8",
+        "bytes": 640
+      },
+      "head.sums": {
+        "shape": [
+          80,
+          128
+        ],
+        "dtype": "<f8",
+        "bytes": 81920
+      },
+      "head.weight": {
+        "shape": [
+          128,
+          80
+        ],
+        "dtype": "<f8",
+        "bytes": 81920
+      },
+      "head.stats.B": {
+        "shape": [
+          80,
+          4,
+          128
+        ],
+        "dtype": "<f8",
+        "bytes": 327680
+      },
+      "head.stats.alpha": {
+        "shape": [
+          80
+        ],
+        "dtype": "<f8",
+        "bytes": 640
+      }
+    },
+    "restored_field_values_equal": true,
+    "retained_array_fields": 25
+  },
+  "work": {
+    "captures": 1,
+    "head_updates": 0,
+    "predictions": 0,
+    "episodes": 0,
+    "measurement_wall_seconds": 0.04459800000768155,
+    "measurement_process_cpu_seconds": 0.015625
+  }
+}

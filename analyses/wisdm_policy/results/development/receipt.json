@@ -1,0 +1,53 @@
+{
+  "role": "development",
+  "status": "completed",
+  "error_type": null,
+  "unfinished_condition": null,
+  "phase_limits": {
+    "max_seconds": 600,
+    "max_solves": 2304,
+    "max_svds": 200000
+  },
+  "blas_threads": 1,
+  "trajectories_started": 96,
+  "trajectories_completed": 96,
+  "verified_cross_phase_fitting_schedules": 0,
+  "gate_episodes_compared_to_fd10": 1800,
+  "gate_mismatches": 0,
+  "observed_episode_peak_state_charge_bytes": 65685,
+  "observed_episode_cap_violations": 0,
+  "completed_scheduled_state_measurements": 5952,
+  "completed_peak_state_charge_bytes": 65685,
+  "state_cap_bytes": 2359296,
+  "numerical_workspace_estimate_peak_bytes": 14295808,
+  "work_counts": {
+    "feature_projection_blocks": 13440,
+    "feature_projection_block_rows": 5882048,
+    "feature_projection_calls": 3360,
+    "feature_rows": 1470512,
+    "feature_normalization_elements": 188225536,
+    "head_solve_attempts": 1440,
+    "head_solves": 1440,
+    "positive_TRAIN_callbacks": 1440,
+    "RFD_incremental_SVD_attempts": 17072,
+    "RFD_incremental_SVDs": 17072,
+    "RFD_SVDs": 17072
+  },
+  "operation_elapsed_seconds": {
+    "width_normalization_CPU": 0.0722802005475387,
+    "FP64_ridge_solve_CPU": 0.2037145000649616,
+    "RFD_incremental_5row_SVD_CPU": 0.7177972991485149
+  },
+  "instrumented_work_bytes": {
+    "phi_input_copy_read_bytes": 52938432,
+    "phi_input_copy_write_bytes": 105876864,
+    "phi_block_assignment_read_write_bytes": 3011608576,
+    "feature_normalization_read_write_bytes": 3011608576,
+    "RFD_incremental_5row_materialization_read_write_bytes": 174817280
+  },
+  "array_files_loaded": 6,
+  "loaded_array_file_bytes": 350520,
+  "output_bytes_before_receipt": 158450,
+  "wall_seconds": 29.206553899974097,
+  "process_cpu_seconds": 28.921875
+}

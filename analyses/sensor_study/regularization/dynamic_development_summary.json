@@ -1,0 +1,52 @@
+{
+  "scope": "Development-panel exploratory analysis on existing fitting prefixes",
+  "scheduled_prefixes": 120,
+  "ridge_scale": 10.0,
+  "class_count_development_reference": 7.766666666666667,
+  "trace_development_reference": 353.3218248631732,
+  "exact_parity_cases": 18,
+  "policies": {
+    "exact@10": {
+      "q_percent": 28.456439393939394,
+      "old_percent": 97.8125,
+      "q_difference_pp_vs_static_10": 0.0,
+      "old_difference_pp_vs_static_10": 0.0
+    },
+    "warm:dynamic_classes": {
+      "q_percent": 28.21969696969697,
+      "old_percent": 83.29861111111111,
+      "lambda_min": 10.0,
+      "lambda_mean": 25.88888888888889,
+      "lambda_max": 46.66666666666667,
+      "q_difference_pp_vs_static_10": -0.23674242424242564,
+      "old_difference_pp_vs_static_10": -14.513888888888886
+    },
+    "warm:dynamic_trace": {
+      "q_percent": 26.546717171717173,
+      "old_percent": 72.5,
+      "lambda_min": 10.0,
+      "lambda_mean": 72.07694103525095,
+      "lambda_max": 216.95861326279748,
+      "q_difference_pp_vs_static_10": -1.9097222222222214,
+      "old_difference_pp_vs_static_10": -25.3125
+    },
+    "development_mean:dynamic_classes": {
+      "q_percent": 28.251262626262626,
+      "old_percent": 95.24305555555556,
+      "lambda_min": 3.8626609442060085,
+      "lambda_mean": 10.0,
+      "lambda_max": 18.025751072961373,
+      "q_difference_pp_vs_static_10": -0.20517676767676818,
+      "old_difference_pp_vs_static_10": -2.569444444444443
+    },
+    "development_mean:dynamic_trace": {
+      "q_percent": 28.203914141414142,
+      "old_percent": 92.1875,
+      "lambda_min": 1.1533156889261496,
+      "lambda_mean": 10.0,
+      "lambda_max": 31.37453476315169,
+      "q_difference_pp_vs_static_10": -0.2525252525252526,
+      "old_difference_pp_vs_static_10": -5.625
+    }
+  }
+}

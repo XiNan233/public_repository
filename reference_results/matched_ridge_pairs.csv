@@ -1,0 +1,541 @@
+domain,comparison,endpoint,seed,delay,difference_n,difference_d,difference_pp,direction
+Image,Tuned RFD minus selected exact ridge,heldout/arriving_class_f1,64513,4,-92755202248801257593,10738330501034760624000,-0.8637767503976828,negative
+Image,Tuned RFD minus selected exact ridge,heldout/arriving_class_f1,64513,8,-15096000926701163723,2684582625258690156000,-0.5623220825712709,negative
+Image,Tuned RFD minus selected exact ridge,heldout/arriving_class_f1,64514,4,-138794528247563,7839050014224000,-1.7705529113313418,negative
+Image,Tuned RFD minus selected exact ridge,heldout/arriving_class_f1,64514,8,-184129952064013,13718337524892000,-1.342217682936494,negative
+Image,Tuned RFD minus selected exact ridge,heldout/new_accuracy,64513,4,-522216707,103235146560,-0.5058516642842067,negative
+Image,Tuned RFD minus selected exact ridge,heldout/new_accuracy,64513,8,-125106169,45544917600,-0.2746874417443232,negative
+Image,Tuned RFD minus selected exact ridge,heldout/new_accuracy,64514,4,-102790554317719,8828783283344640,-1.1642663662571915,negative
+Image,Tuned RFD minus selected exact ridge,heldout/new_accuracy,64514,8,-14931925437883,1558020579413760,-0.9583907706470393,negative
+Image,Tuned RFD minus selected exact ridge,heldout/old_accuracy,64513,4,-11,320,-3.4375,negative
+Image,Tuned RFD minus selected exact ridge,heldout/old_accuracy,64513,8,-11,400,-2.75,negative
+Image,Tuned RFD minus selected exact ridge,heldout/old_accuracy,64514,4,-133,6400,-2.078125,negative
+Image,Tuned RFD minus selected exact ridge,heldout/old_accuracy,64514,8,-21,1280,-1.640625,negative
+Image,Tuned RFD minus selected exact ridge,heldout/old_class_f1,64513,4,-2095644231660206939,87624075895836480000,-2.3916306223319417,negative
+Image,Tuned RFD minus selected exact ridge,heldout/old_class_f1,64513,8,-11786440497082739,644294675704680000,-1.829355563770822,negative
+Image,Tuned RFD minus selected exact ridge,heldout/old_class_f1,64514,4,-267150240146029,84579223837680000,-0.31585799446295426,negative
+Image,Tuned RFD minus selected exact ridge,heldout/old_class_f1,64514,8,-424236351984287,257717870281872000,-0.16461270284450585,negative
+Image,Tuned RFD minus selected exact ridge,heldout/open_world_f1,64513,4,-33180062549408746543232098726577,2773999443305105616297236379840000,-1.1961092000031577,negative
+Image,Tuned RFD minus selected exact ridge,heldout/open_world_f1,64513,8,-30190126442491685677634703583699,3566570712820850078096446774080000,-0.8464749159175902,negative
+Image,Tuned RFD minus selected exact ridge,heldout/open_world_f1,64514,4,-178143226388887650892584931637897,13297308065917856897689943089920000,-1.3396939102695835,negative
+Image,Tuned RFD minus selected exact ridge,heldout/open_world_f1,64514,8,-156405231196180333892861976217813,15609883381729658097288194062080000,-1.0019628422031799,negative
+Image,Tuned RFD minus selected exact ridge,heldout/permanent_unknown_false_accept_rate,64513,4,0,1,0.0,zero
+Image,Tuned RFD minus selected exact ridge,heldout/permanent_unknown_false_accept_rate,64513,8,0,1,0.0,zero
+Image,Tuned RFD minus selected exact ridge,heldout/permanent_unknown_false_accept_rate,64514,4,0,1,0.0,zero
+Image,Tuned RFD minus selected exact ridge,heldout/permanent_unknown_false_accept_rate,64514,8,0,1,0.0,zero
+Image,Tuned RFD minus selected exact ridge,heldout/unknown_auroc,64513,4,0,1,0.0,zero
+Image,Tuned RFD minus selected exact ridge,heldout/unknown_auroc,64513,8,0,1,0.0,zero
+Image,Tuned RFD minus selected exact ridge,heldout/unknown_auroc,64514,4,0,1,0.0,zero
+Image,Tuned RFD minus selected exact ridge,heldout/unknown_auroc,64514,8,0,1,0.0,zero
+Image,Tuned RFD minus selected exact ridge,primary,64513,4,1,320,0.3125,positive
+Image,Tuned RFD minus selected exact ridge,primary,64513,8,1,576,0.1736111111111111,positive
+Image,Tuned RFD minus selected exact ridge,primary,64514,4,-1,720,-0.1388888888888889,negative
+Image,Tuned RFD minus selected exact ridge,primary,64514,8,1,1920,0.052083333333333336,positive
+Image,Tuned RFD minus selected exact ridge,stream/arriving_class_f1,64513,4,-760828950673667,54873350099568000,-1.3865181354758525,negative
+Image,Tuned RFD minus selected exact ridge,stream/arriving_class_f1,64513,8,-3107220533963807,435067275789432000,-0.714193116070552,negative
+Image,Tuned RFD minus selected exact ridge,stream/arriving_class_f1,64514,4,-59540432899,5086517436000,-1.1705539919631567,negative
+Image,Tuned RFD minus selected exact ridge,stream/arriving_class_f1,64514,8,-26453733247969,2655162101592000,-0.9963133035119661,negative
+Image,Tuned RFD minus selected exact ridge,stream/new_accuracy,64513,4,-21742530893,2206651257720,-0.9853179480415609,negative
+Image,Tuned RFD minus selected exact ridge,stream/new_accuracy,64513,8,-232480237,65446898400,-0.35521964017167235,negative
+Image,Tuned RFD minus selected exact ridge,stream/new_accuracy,64514,4,-1124801615069,157269481091520,-0.7152065405585226,negative
+Image,Tuned RFD minus selected exact ridge,stream/new_accuracy,64514,8,-1183457826996743,169434738011246400,-0.6984741387083149,negative
+Image,Tuned RFD minus selected exact ridge,stream/old_accuracy,64513,4,-103,4800,-2.1458333333333335,negative
+Image,Tuned RFD minus selected exact ridge,stream/old_accuracy,64513,8,-13,600,-2.1666666666666665,negative
+Image,Tuned RFD minus selected exact ridge,stream/old_accuracy,64514,4,-47,1600,-2.9375,negative
+Image,Tuned RFD minus selected exact ridge,stream/old_accuracy,64514,8,-2,75,-2.6666666666666665,negative
+Image,Tuned RFD minus selected exact ridge,stream/old_class_f1,64513,4,-246856151611081,28880710578720000,-0.8547440373332453,negative
+Image,Tuned RFD minus selected exact ridge,stream/old_class_f1,64513,8,-2978662571,334639305000,-0.8901113905313663,negative
+Image,Tuned RFD minus selected exact ridge,stream/old_class_f1,64514,4,-2915816593,305955936000,-0.9530184742027689,negative
+Image,Tuned RFD minus selected exact ridge,stream/old_class_f1,64514,8,-64965457373,6425074656000,-1.0111237744503494,negative
+Image,Tuned RFD minus selected exact ridge,stream/open_world_f1,64513,4,-33730811369159877565621344139,2870490448147270915669903200000,-1.1750887863407136,negative
+Image,Tuned RFD minus selected exact ridge,stream/open_world_f1,64513,8,-38995515506493956463554927,5122167667299205395697440000,-0.7613088449924823,negative
+Image,Tuned RFD minus selected exact ridge,stream/open_world_f1,64514,4,-2136033722128428178234565754331,191239670249954039487382697088000,-1.1169407055223373,negative
+Image,Tuned RFD minus selected exact ridge,stream/open_world_f1,64514,8,-91397853173291688822898288499,9194214915863174975354937360000,-0.9940800167244191,negative
+Image,Tuned RFD minus selected exact ridge,stream/permanent_unknown_false_accept_rate,64513,4,0,1,0.0,zero
+Image,Tuned RFD minus selected exact ridge,stream/permanent_unknown_false_accept_rate,64513,8,0,1,0.0,zero
+Image,Tuned RFD minus selected exact ridge,stream/permanent_unknown_false_accept_rate,64514,4,0,1,0.0,zero
+Image,Tuned RFD minus selected exact ridge,stream/permanent_unknown_false_accept_rate,64514,8,0,1,0.0,zero
+Image,Tuned RFD minus selected exact ridge,stream/unknown_auroc,64513,4,0,1,0.0,zero
+Image,Tuned RFD minus selected exact ridge,stream/unknown_auroc,64513,8,0,1,0.0,zero
+Image,Tuned RFD minus selected exact ridge,stream/unknown_auroc,64514,4,0,1,0.0,zero
+Image,Tuned RFD minus selected exact ridge,stream/unknown_auroc,64514,8,0,1,0.0,zero
+Image,Tuned RFD minus canonical RFD,heldout/arriving_class_f1,64513,4,-3345553715788932653,2684582625258690156000,-0.12462100008810682,negative
+Image,Tuned RFD minus canonical RFD,heldout/arriving_class_f1,64513,8,-233925592106230351,214766610020695212480,-0.10892083833873849,negative
+Image,Tuned RFD minus canonical RFD,heldout/arriving_class_f1,64514,4,-389500401572693,54873350099568000,-0.7098170621366152,negative
+Image,Tuned RFD minus canonical RFD,heldout/arriving_class_f1,64514,8,-57443040781117,9145558349928000,-0.6280976905206583,negative
+Image,Tuned RFD minus canonical RFD,heldout/new_accuracy,64513,4,73422323711,5884403353920,1.2477445765523265,positive
+Image,Tuned RFD minus canonical RFD,heldout/new_accuracy,64513,8,14972915887,1038424121280,1.4418882978704144,positive
+Image,Tuned RFD minus canonical RFD,heldout/new_accuracy,64514,4,894834490093,691985716802688,0.12931401159948394,positive
+Image,Tuned RFD minus canonical RFD,heldout/new_accuracy,64514,8,1318845345977,610575632472960,0.2160003242571929,positive
+Image,Tuned RFD minus canonical RFD,heldout/old_accuracy,64513,4,-49,6400,-0.765625,negative
+Image,Tuned RFD minus canonical RFD,heldout/old_accuracy,64513,8,1,3200,0.03125,positive
+Image,Tuned RFD minus canonical RFD,heldout/old_accuracy,64514,4,-9,6400,-0.140625,negative
+Image,Tuned RFD minus canonical RFD,heldout/old_accuracy,64514,8,1,200,0.5,positive
+Image,Tuned RFD minus canonical RFD,heldout/old_class_f1,64513,4,2266177533673393,1435912829085735000,0.15782138635228288,positive
+Image,Tuned RFD minus canonical RFD,heldout/old_class_f1,64513,8,2561147979411395656433,615592513768592543040000,0.4160459918091462,positive
+Image,Tuned RFD minus canonical RFD,heldout/old_class_f1,64514,4,372879357859122343,50916692750283360000,0.7323322425670453,positive
+Image,Tuned RFD minus canonical RFD,heldout/old_class_f1,64514,8,107267919710307654953,11079753113195807040000,0.9681435914176941,positive
+Image,Tuned RFD minus canonical RFD,heldout/open_world_f1,64513,4,17638609446414632983353194843099,5507204777149842032354807518800000,0.3202824329249509,positive
+Image,Tuned RFD minus canonical RFD,heldout/open_world_f1,64513,8,28516386299747891833791806488,5363864069256518889271302084375,0.5316388695081254,positive
+Image,Tuned RFD minus canonical RFD,heldout/open_world_f1,64514,4,30403882346431001540906481621052063,22563486048160154254318650355426560000,0.1347481602866511,positive
+Image,Tuned RFD minus canonical RFD,heldout/open_world_f1,64514,8,310714107360265176542608108047919,84196530612680380484071478466742272,0.36903433561842064,positive
+Image,Tuned RFD minus canonical RFD,heldout/permanent_unknown_false_accept_rate,64513,4,0,1,0.0,zero
+Image,Tuned RFD minus canonical RFD,heldout/permanent_unknown_false_accept_rate,64513,8,0,1,0.0,zero
+Image,Tuned RFD minus canonical RFD,heldout/permanent_unknown_false_accept_rate,64514,4,0,1,0.0,zero
+Image,Tuned RFD minus canonical RFD,heldout/permanent_unknown_false_accept_rate,64514,8,0,1,0.0,zero
+Image,Tuned RFD minus canonical RFD,heldout/unknown_auroc,64513,4,0,1,0.0,zero
+Image,Tuned RFD minus canonical RFD,heldout/unknown_auroc,64513,8,0,1,0.0,zero
+Image,Tuned RFD minus canonical RFD,heldout/unknown_auroc,64514,4,0,1,0.0,zero
+Image,Tuned RFD minus canonical RFD,heldout/unknown_auroc,64514,8,0,1,0.0,zero
+Image,Tuned RFD minus canonical RFD,primary,64513,4,49,5760,0.8506944444444444,positive
+Image,Tuned RFD minus canonical RFD,primary,64513,8,1,160,0.625,positive
+Image,Tuned RFD minus canonical RFD,primary,64514,4,11,5760,0.1909722222222222,positive
+Image,Tuned RFD minus canonical RFD,primary,64514,8,1,384,0.2604166666666667,positive
+Image,Tuned RFD minus canonical RFD,stream/arriving_class_f1,64513,4,-426850612555079,82310025149352000,-0.518588849633512,negative
+Image,Tuned RFD minus canonical RFD,stream/arriving_class_f1,64513,8,-1348406473451579,507578488421004000,-0.2656547714711585,negative
+Image,Tuned RFD minus canonical RFD,stream/arriving_class_f1,64514,4,-103747943137,30519104616000,-0.3399442560402277,negative
+Image,Tuned RFD minus canonical RFD,stream/arriving_class_f1,64514,8,-285390425543,91557313848000,-0.3117068572116417,negative
+Image,Tuned RFD minus canonical RFD,stream/new_accuracy,64513,4,79159033,9884216160,0.8008630296891444,positive
+Image,Tuned RFD minus canonical RFD,stream/new_accuracy,64513,8,82399808287,7788180909600,1.0580109687158261,positive
+Image,Tuned RFD minus canonical RFD,stream/new_accuracy,64514,4,49766416921,10332312962752,0.4816580479163571,positive
+Image,Tuned RFD minus canonical RFD,stream/new_accuracy,64514,8,68381326857157,12102481286517600,0.5650190670679667,positive
+Image,Tuned RFD minus canonical RFD,stream/old_accuracy,64513,4,-7,960,-0.7291666666666666,negative
+Image,Tuned RFD minus canonical RFD,stream/old_accuracy,64513,8,-7,2400,-0.2916666666666667,negative
+Image,Tuned RFD minus canonical RFD,stream/old_accuracy,64514,4,-11,1600,-0.6875,negative
+Image,Tuned RFD minus canonical RFD,stream/old_accuracy,64514,8,-19,4800,-0.3958333333333333,negative
+Image,Tuned RFD minus canonical RFD,stream/old_class_f1,64513,4,1269237514141669,534293145706320000,0.2375545193385878,positive
+Image,Tuned RFD minus canonical RFD,stream/old_class_f1,64513,8,2799552840717857,709640317077120000,0.39450307054828965,positive
+Image,Tuned RFD minus canonical RFD,stream/old_class_f1,64514,4,154241262223,43299416160000,0.3562201893278369,positive
+Image,Tuned RFD minus canonical RFD,stream/old_class_f1,64514,8,125485045030573,28880710578720000,0.43449431304170677,positive
+Image,Tuned RFD minus canonical RFD,stream/open_world_f1,64513,4,-308893417747540121758521733,610391647019821976320611600000,-0.050605774055998684,negative
+Image,Tuned RFD minus canonical RFD,stream/open_world_f1,64513,8,5663426138746190597944716088309,2283475151501154013415407995600000,0.24801785712548965,positive
+Image,Tuned RFD minus canonical RFD,stream/open_world_f1,64514,4,304054977790284318604849169,83632508855665031845794182400,0.36356075161517587,positive
+Image,Tuned RFD minus canonical RFD,stream/open_world_f1,64514,8,1449188037829577837808464269,290991585894634874448239040000,0.4980171620337896,positive
+Image,Tuned RFD minus canonical RFD,stream/permanent_unknown_false_accept_rate,64513,4,0,1,0.0,zero
+Image,Tuned RFD minus canonical RFD,stream/permanent_unknown_false_accept_rate,64513,8,0,1,0.0,zero
+Image,Tuned RFD minus canonical RFD,stream/permanent_unknown_false_accept_rate,64514,4,0,1,0.0,zero
+Image,Tuned RFD minus canonical RFD,stream/permanent_unknown_false_accept_rate,64514,8,0,1,0.0,zero
+Image,Tuned RFD minus canonical RFD,stream/unknown_auroc,64513,4,0,1,0.0,zero
+Image,Tuned RFD minus canonical RFD,stream/unknown_auroc,64513,8,0,1,0.0,zero
+Image,Tuned RFD minus canonical RFD,stream/unknown_auroc,64514,4,0,1,0.0,zero
+Image,Tuned RFD minus canonical RFD,stream/unknown_auroc,64514,8,0,1,0.0,zero
+Image,Canonical RFD minus selected exact ridge,heldout/arriving_class_f1,64513,4,-26457662461881842327,3579443500344920208000,-0.7391557503095759,negative
+Image,Canonical RFD minus selected exact ridge,heldout/arriving_class_f1,64513,8,-737692789416562687,162701977288405464000,-0.4534012442325324,negative
+Image,Canonical RFD minus selected exact ridge,heldout/arriving_class_f1,64514,4,-24252554006677,2286389587482000,-1.0607358491947267,negative
+Image,Canonical RFD minus selected exact ridge,heldout/arriving_class_f1,64514,8,-1119604467341,156781000284480,-0.7141199924158358,negative
+Image,Canonical RFD minus selected exact ridge,heldout/new_accuracy,64513,4,-1474123943,84062905056,-1.753596240836533,negative
+Image,Canonical RFD minus selected exact ridge,heldout/new_accuracy,64513,8,-12732383243,741731515200,-1.7165757396147376,negative
+Image,Canonical RFD minus selected exact ridge,heldout/new_accuracy,64514,4,-1104004945516087,85344905072331520,-1.2935803778566755,negative
+Image,Canonical RFD minus selected exact ridge,heldout/new_accuracy,64514,8,-35374692886727,3012173120199936,-1.1743910949042322,negative
+Image,Canonical RFD minus selected exact ridge,heldout/old_accuracy,64513,4,-171,6400,-2.671875,negative
+Image,Canonical RFD minus selected exact ridge,heldout/old_accuracy,64513,8,-89,3200,-2.78125,negative
+Image,Canonical RFD minus selected exact ridge,heldout/old_accuracy,64514,4,-31,1600,-1.9375,negative
+Image,Canonical RFD minus selected exact ridge,heldout/old_accuracy,64514,8,-137,6400,-2.140625,negative
+Image,Canonical RFD minus selected exact ridge,heldout/old_class_f1,64513,4,-96059151809747881609,3767835263520968640000,-2.5494520086842245,negative
+Image,Canonical RFD minus selected exact ridge,heldout/old_class_f1,64513,8,-893147696874061416793,39776747043509056627200,-2.2454015555799685,negative
+Image,Canonical RFD minus selected exact ridge,heldout/old_class_f1,64514,4,-177901267475677267,16972230916761120000,-1.0481902370299996,negative
+Image,Canonical RFD minus selected exact ridge,heldout/old_class_f1,64514,8,-10759338594006055800209,949837016885786003520000,-1.1327562942622,negative
+Image,Canonical RFD minus selected exact ridge,heldout/open_world_f1,64513,4,-5678733886526375826204350577418627,374489924846189258200126911278400000,-1.5163916329281086,negative
+Image,Canonical RFD minus selected exact ridge,heldout/open_world_f1,64513,8,-242562172128779599065666366329729669,17601026467770895135405964830084800000,-1.3781137854257155,negative
+Image,Canonical RFD minus selected exact ridge,heldout/open_world_f1,64514,4,-74567446576139236397781297725414599,5057333079760034574243835424492160000,-1.4744420705562344,negative
+Image,Canonical RFD minus selected exact ridge,heldout/open_world_f1,64514,8,-619531619048558352065567054802637442863,45188394919451411150774057036820670080000,-1.3709971778216006,negative
+Image,Canonical RFD minus selected exact ridge,heldout/permanent_unknown_false_accept_rate,64513,4,0,1,0.0,zero
+Image,Canonical RFD minus selected exact ridge,heldout/permanent_unknown_false_accept_rate,64513,8,0,1,0.0,zero
+Image,Canonical RFD minus selected exact ridge,heldout/permanent_unknown_false_accept_rate,64514,4,0,1,0.0,zero
+Image,Canonical RFD minus selected exact ridge,heldout/permanent_unknown_false_accept_rate,64514,8,0,1,0.0,zero
+Image,Canonical RFD minus selected exact ridge,heldout/unknown_auroc,64513,4,0,1,0.0,zero
+Image,Canonical RFD minus selected exact ridge,heldout/unknown_auroc,64513,8,0,1,0.0,zero
+Image,Canonical RFD minus selected exact ridge,heldout/unknown_auroc,64514,4,0,1,0.0,zero
+Image,Canonical RFD minus selected exact ridge,heldout/unknown_auroc,64514,8,0,1,0.0,zero
+Image,Canonical RFD minus selected exact ridge,primary,64513,4,-31,5760,-0.5381944444444444,negative
+Image,Canonical RFD minus selected exact ridge,primary,64513,8,-13,2880,-0.4513888888888889,negative
+Image,Canonical RFD minus selected exact ridge,primary,64514,4,-19,5760,-0.3298611111111111,negative
+Image,Canonical RFD minus selected exact ridge,primary,64514,8,-1,480,-0.20833333333333334,negative
+Image,Canonical RFD minus selected exact ridge,stream/arriving_class_f1,64513,4,-1428785626910843,164620050298704000,-0.8679292858423403,negative
+Image,Canonical RFD minus selected exact ridge,stream/arriving_class_f1,64513,8,-546404195881487,121818837221040960,-0.44853834459939357,negative
+Image,Canonical RFD minus selected exact ridge,stream/arriving_class_f1,64514,4,-19499588789,2347623432000,-0.8306097359229289,negative
+Image,Canonical RFD minus selected exact ridge,stream/arriving_class_f1,64514,8,-432795497791,63218145276000,-0.6846064463003244,negative
+Image,Canonical RFD minus selected exact ridge,stream/new_accuracy,64513,4,-12127626157,678969617760,-1.7861809777307052,negative
+Image,Canonical RFD minus selected exact ridge,stream/new_accuracy,64513,8,-407647987,28845114480,-1.4132306088874984,negative
+Image,Canonical RFD minus selected exact ridge,stream/new_accuracy,64514,4,-8149970320837,680943391534560,-1.1968645884748796,negative
+Image,Canonical RFD minus selected exact ridge,stream/new_accuracy,64514,8,-2140796402996941,169434738011246400,-1.2634932057762815,negative
+Image,Canonical RFD minus selected exact ridge,stream/old_accuracy,64513,4,-17,1200,-1.4166666666666667,negative
+Image,Canonical RFD minus selected exact ridge,stream/old_accuracy,64513,8,-3,160,-1.875,negative
+Image,Canonical RFD minus selected exact ridge,stream/old_accuracy,64514,4,-9,400,-2.25,negative
+Image,Canonical RFD minus selected exact ridge,stream/old_accuracy,64514,8,-109,4800,-2.2708333333333335,negative
+Image,Canonical RFD minus selected exact ridge,stream/old_class_f1,64513,4,-12351484272903,1130779144352000,-1.092298556671833,negative
+Image,Canonical RFD minus selected exact ridge,stream/old_class_f1,64513,8,-63812994943769447,4967482219539840000,-1.284614461079656,negative
+Image,Canonical RFD minus selected exact ridge,stream/old_class_f1,64514,4,-101863531573,7780363841250,-1.3092386635306057,negative
+Image,Canonical RFD minus selected exact ridge,stream/old_class_f1,64514,8,-111513027757,7713865005000,-1.4456180874920561,negative
+Image,Canonical RFD minus selected exact ridge,stream/open_world_f1,64513,4,-1194292565970843488742006951601,106208146581449023879786418400000,-1.124483012284715,negative
+Image,Canonical RFD minus selected exact ridge,stream/open_world_f1,64513,8,-5121716542295547249841924762717,507438922555812002981201776800000,-1.009326702117972,negative
+Image,Canonical RFD minus selected exact ridge,stream/open_world_f1,64514,4,-8493918314026634960332962562333,573719010749862118462148091264000,-1.4805014571375132,negative
+Image,Canonical RFD minus selected exact ridge,stream/open_world_f1,64514,8,-10727374904007765723774462851,718946128759225712358581568000,-1.4920971787582087,negative
+Image,Canonical RFD minus selected exact ridge,stream/permanent_unknown_false_accept_rate,64513,4,0,1,0.0,zero
+Image,Canonical RFD minus selected exact ridge,stream/permanent_unknown_false_accept_rate,64513,8,0,1,0.0,zero
+Image,Canonical RFD minus selected exact ridge,stream/permanent_unknown_false_accept_rate,64514,4,0,1,0.0,zero
+Image,Canonical RFD minus selected exact ridge,stream/permanent_unknown_false_accept_rate,64514,8,0,1,0.0,zero
+Image,Canonical RFD minus selected exact ridge,stream/unknown_auroc,64513,4,0,1,0.0,zero
+Image,Canonical RFD minus selected exact ridge,stream/unknown_auroc,64513,8,0,1,0.0,zero
+Image,Canonical RFD minus selected exact ridge,stream/unknown_auroc,64514,4,0,1,0.0,zero
+Image,Canonical RFD minus selected exact ridge,stream/unknown_auroc,64514,8,0,1,0.0,zero
+Audio,Tuned RFD minus selected exact ridge,heldout/arriving_class_f1,64613,4,-271,5405400,-0.005013505013505014,negative
+Audio,Tuned RFD minus selected exact ridge,heldout/arriving_class_f1,64613,8,1,40950,0.002442002442002442,positive
+Audio,Tuned RFD minus selected exact ridge,heldout/arriving_class_f1,64614,4,874099,827026200,0.10569181484214164,positive
+Audio,Tuned RFD minus selected exact ridge,heldout/arriving_class_f1,64614,8,7,91800,0.007625272331154684,positive
+Audio,Tuned RFD minus selected exact ridge,heldout/new_accuracy,64613,4,-597,337792,-0.17673597953770367,negative
+Audio,Tuned RFD minus selected exact ridge,heldout/new_accuracy,64613,8,-1,640,-0.15625,negative
+Audio,Tuned RFD minus selected exact ridge,heldout/new_accuracy,64614,4,121263,46883200,0.2586491536413897,positive
+Audio,Tuned RFD minus selected exact ridge,heldout/new_accuracy,64614,8,17,10920,0.15567765567765568,positive
+Audio,Tuned RFD minus selected exact ridge,heldout/old_accuracy,64613,4,-1,1600,-0.0625,negative
+Audio,Tuned RFD minus selected exact ridge,heldout/old_accuracy,64613,8,0,1,0.0,zero
+Audio,Tuned RFD minus selected exact ridge,heldout/old_accuracy,64614,4,-1,320,-0.3125,negative
+Audio,Tuned RFD minus selected exact ridge,heldout/old_accuracy,64614,8,-3,1600,-0.1875,negative
+Audio,Tuned RFD minus selected exact ridge,heldout/old_class_f1,64613,4,1,6000,0.016666666666666666,positive
+Audio,Tuned RFD minus selected exact ridge,heldout/old_class_f1,64613,8,0,1,0.0,zero
+Audio,Tuned RFD minus selected exact ridge,heldout/old_class_f1,64614,4,-8,72675,-0.011007911936704506,negative
+Audio,Tuned RFD minus selected exact ridge,heldout/old_class_f1,64614,8,-61,145350,-0.04196766425868593,negative
+Audio,Tuned RFD minus selected exact ridge,heldout/open_world_f1,64613,4,9397,844443600,0.0011128037443826917,positive
+Audio,Tuned RFD minus selected exact ridge,heldout/open_world_f1,64613,8,1,50050,0.001998001998001998,positive
+Audio,Tuned RFD minus selected exact ridge,heldout/open_world_f1,64614,4,11321735131337,16341199658784000,0.06928337801228167,positive
+Audio,Tuned RFD minus selected exact ridge,heldout/open_world_f1,64614,8,-989677,7267034880,-0.013618718175190595,negative
+Audio,Tuned RFD minus selected exact ridge,heldout/permanent_unknown_false_accept_rate,64613,4,0,1,0.0,zero
+Audio,Tuned RFD minus selected exact ridge,heldout/permanent_unknown_false_accept_rate,64613,8,0,1,0.0,zero
+Audio,Tuned RFD minus selected exact ridge,heldout/permanent_unknown_false_accept_rate,64614,4,0,1,0.0,zero
+Audio,Tuned RFD minus selected exact ridge,heldout/permanent_unknown_false_accept_rate,64614,8,0,1,0.0,zero
+Audio,Tuned RFD minus selected exact ridge,heldout/unknown_auroc,64613,4,0,1,0.0,zero
+Audio,Tuned RFD minus selected exact ridge,heldout/unknown_auroc,64613,8,0,1,0.0,zero
+Audio,Tuned RFD minus selected exact ridge,heldout/unknown_auroc,64614,4,0,1,0.0,zero
+Audio,Tuned RFD minus selected exact ridge,heldout/unknown_auroc,64614,8,0,1,0.0,zero
+Audio,Tuned RFD minus selected exact ridge,primary,64613,4,0,1,0.0,zero
+Audio,Tuned RFD minus selected exact ridge,primary,64613,8,0,1,0.0,zero
+Audio,Tuned RFD minus selected exact ridge,primary,64614,4,0,1,0.0,zero
+Audio,Tuned RFD minus selected exact ridge,primary,64614,8,0,1,0.0,zero
+Audio,Tuned RFD minus selected exact ridge,stream/arriving_class_f1,64613,4,-1,3240,-0.030864197530864196,negative
+Audio,Tuned RFD minus selected exact ridge,stream/arriving_class_f1,64613,8,0,1,0.0,zero
+Audio,Tuned RFD minus selected exact ridge,stream/arriving_class_f1,64614,4,0,1,0.0,zero
+Audio,Tuned RFD minus selected exact ridge,stream/arriving_class_f1,64614,8,1,1620,0.06172839506172839,positive
+Audio,Tuned RFD minus selected exact ridge,stream/new_accuracy,64613,4,-1,392,-0.25510204081632654,negative
+Audio,Tuned RFD minus selected exact ridge,stream/new_accuracy,64613,8,0,1,0.0,zero
+Audio,Tuned RFD minus selected exact ridge,stream/new_accuracy,64614,4,0,1,0.0,zero
+Audio,Tuned RFD minus selected exact ridge,stream/new_accuracy,64614,8,0,1,0.0,zero
+Audio,Tuned RFD minus selected exact ridge,stream/old_accuracy,64613,4,0,1,0.0,zero
+Audio,Tuned RFD minus selected exact ridge,stream/old_accuracy,64613,8,0,1,0.0,zero
+Audio,Tuned RFD minus selected exact ridge,stream/old_accuracy,64614,4,0,1,0.0,zero
+Audio,Tuned RFD minus selected exact ridge,stream/old_accuracy,64614,8,0,1,0.0,zero
+Audio,Tuned RFD minus selected exact ridge,stream/old_class_f1,64613,4,1,1200,0.08333333333333333,positive
+Audio,Tuned RFD minus selected exact ridge,stream/old_class_f1,64613,8,0,1,0.0,zero
+Audio,Tuned RFD minus selected exact ridge,stream/old_class_f1,64614,4,0,1,0.0,zero
+Audio,Tuned RFD minus selected exact ridge,stream/old_class_f1,64614,8,-1,1200,-0.08333333333333333,negative
+Audio,Tuned RFD minus selected exact ridge,stream/open_world_f1,64613,4,0,1,0.0,zero
+Audio,Tuned RFD minus selected exact ridge,stream/open_world_f1,64613,8,0,1,0.0,zero
+Audio,Tuned RFD minus selected exact ridge,stream/open_world_f1,64614,4,0,1,0.0,zero
+Audio,Tuned RFD minus selected exact ridge,stream/open_world_f1,64614,8,1,3840,0.026041666666666668,positive
+Audio,Tuned RFD minus selected exact ridge,stream/permanent_unknown_false_accept_rate,64613,4,0,1,0.0,zero
+Audio,Tuned RFD minus selected exact ridge,stream/permanent_unknown_false_accept_rate,64613,8,0,1,0.0,zero
+Audio,Tuned RFD minus selected exact ridge,stream/permanent_unknown_false_accept_rate,64614,4,0,1,0.0,zero
+Audio,Tuned RFD minus selected exact ridge,stream/permanent_unknown_false_accept_rate,64614,8,0,1,0.0,zero
+Audio,Tuned RFD minus selected exact ridge,stream/unknown_auroc,64613,4,0,1,0.0,zero
+Audio,Tuned RFD minus selected exact ridge,stream/unknown_auroc,64613,8,0,1,0.0,zero
+Audio,Tuned RFD minus selected exact ridge,stream/unknown_auroc,64614,4,0,1,0.0,zero
+Audio,Tuned RFD minus selected exact ridge,stream/unknown_auroc,64614,8,0,1,0.0,zero
+Audio,Tuned RFD minus canonical RFD,heldout/arriving_class_f1,64613,4,181155649,125707982400,0.1441083100224827,positive
+Audio,Tuned RFD minus canonical RFD,heldout/arriving_class_f1,64613,8,2903584,1964187225,0.14782623382554583,positive
+Audio,Tuned RFD minus canonical RFD,heldout/arriving_class_f1,64614,4,288220973,62853991200,0.4585563581521614,positive
+Audio,Tuned RFD minus canonical RFD,heldout/arriving_class_f1,64614,8,23102479,15713497800,0.1470231471951458,positive
+Audio,Tuned RFD minus canonical RFD,heldout/new_accuracy,64613,4,293242753,7821830016,3.749029989147747,positive
+Audio,Tuned RFD minus canonical RFD,heldout/new_accuracy,64613,8,29120327,620780160,4.6909242395891,positive
+Audio,Tuned RFD minus canonical RFD,heldout/new_accuracy,64614,4,1494369,23441600,6.374859224626305,positive
+Audio,Tuned RFD minus canonical RFD,heldout/new_accuracy,64614,8,21237,291200,7.292925824175824,positive
+Audio,Tuned RFD minus canonical RFD,heldout/old_accuracy,64613,4,21,1600,1.3125,positive
+Audio,Tuned RFD minus canonical RFD,heldout/old_accuracy,64613,8,23,800,2.875,positive
+Audio,Tuned RFD minus canonical RFD,heldout/old_accuracy,64614,4,-1,100,-1.0,negative
+Audio,Tuned RFD minus canonical RFD,heldout/old_accuracy,64614,8,-3,320,-0.9375,negative
+Audio,Tuned RFD minus canonical RFD,heldout/old_class_f1,64613,4,3730714453,178474296000,2.0903371166680493,positive
+Audio,Tuned RFD minus canonical RFD,heldout/old_class_f1,64613,8,4673196337,140900760000,3.316658005961075,positive
+Audio,Tuned RFD minus canonical RFD,heldout/old_class_f1,64614,4,42645181,23279256000,0.18318962169581365,positive
+Audio,Tuned RFD minus canonical RFD,heldout/old_class_f1,64614,8,174047,369512000,0.04710185325510403,positive
+Audio,Tuned RFD minus canonical RFD,heldout/open_world_f1,64613,4,82502335189330477,4667784612210720000,1.7674837646430381,positive
+Audio,Tuned RFD minus canonical RFD,heldout/open_world_f1,64613,8,11946732085397,390576906720000,3.058740002250433,positive
+Audio,Tuned RFD minus canonical RFD,heldout/open_world_f1,64614,4,665380573046821441,130794962068907136000,0.5087203379410568,positive
+Audio,Tuned RFD minus canonical RFD,heldout/open_world_f1,64614,8,16996211092517,8317644646671360,0.2043392308099952,positive
+Audio,Tuned RFD minus canonical RFD,heldout/permanent_unknown_false_accept_rate,64613,4,0,1,0.0,zero
+Audio,Tuned RFD minus canonical RFD,heldout/permanent_unknown_false_accept_rate,64613,8,0,1,0.0,zero
+Audio,Tuned RFD minus canonical RFD,heldout/permanent_unknown_false_accept_rate,64614,4,0,1,0.0,zero
+Audio,Tuned RFD minus canonical RFD,heldout/permanent_unknown_false_accept_rate,64614,8,0,1,0.0,zero
+Audio,Tuned RFD minus canonical RFD,heldout/unknown_auroc,64613,4,0,1,0.0,zero
+Audio,Tuned RFD minus canonical RFD,heldout/unknown_auroc,64613,8,0,1,0.0,zero
+Audio,Tuned RFD minus canonical RFD,heldout/unknown_auroc,64614,4,0,1,0.0,zero
+Audio,Tuned RFD minus canonical RFD,heldout/unknown_auroc,64614,8,0,1,0.0,zero
+Audio,Tuned RFD minus canonical RFD,primary,64613,4,1,240,0.4166666666666667,positive
+Audio,Tuned RFD minus canonical RFD,primary,64613,8,7,2880,0.24305555555555555,positive
+Audio,Tuned RFD minus canonical RFD,primary,64614,4,1,1440,0.06944444444444445,positive
+Audio,Tuned RFD minus canonical RFD,primary,64614,8,1,1440,0.06944444444444445,positive
+Audio,Tuned RFD minus canonical RFD,stream/arriving_class_f1,64613,4,-1,324,-0.30864197530864196,negative
+Audio,Tuned RFD minus canonical RFD,stream/arriving_class_f1,64613,8,1,540,0.18518518518518517,positive
+Audio,Tuned RFD minus canonical RFD,stream/arriving_class_f1,64614,4,7,1800,0.3888888888888889,positive
+Audio,Tuned RFD minus canonical RFD,stream/arriving_class_f1,64614,8,7,1800,0.3888888888888889,positive
+Audio,Tuned RFD minus canonical RFD,stream/new_accuracy,64613,4,55,10584,0.5196523053665911,positive
+Audio,Tuned RFD minus canonical RFD,stream/new_accuracy,64613,8,104265,1478048,7.054236398276646,positive
+Audio,Tuned RFD minus canonical RFD,stream/new_accuracy,64614,4,656809,17581200,3.735859895797784,positive
+Audio,Tuned RFD minus canonical RFD,stream/new_accuracy,64614,8,3683,54600,6.745421245421245,positive
+Audio,Tuned RFD minus canonical RFD,stream/old_accuracy,64613,4,3,200,1.5,positive
+Audio,Tuned RFD minus canonical RFD,stream/old_accuracy,64613,8,1,50,2.0,positive
+Audio,Tuned RFD minus canonical RFD,stream/old_accuracy,64614,4,1,100,1.0,positive
+Audio,Tuned RFD minus canonical RFD,stream/old_accuracy,64614,8,-1,100,-1.0,negative
+Audio,Tuned RFD minus canonical RFD,stream/old_class_f1,64613,4,7,300,2.3333333333333335,positive
+Audio,Tuned RFD minus canonical RFD,stream/old_class_f1,64613,8,31,1200,2.5833333333333335,positive
+Audio,Tuned RFD minus canonical RFD,stream/old_class_f1,64614,4,3,400,0.75,positive
+Audio,Tuned RFD minus canonical RFD,stream/old_class_f1,64614,8,-1,240,-0.4166666666666667,negative
+Audio,Tuned RFD minus canonical RFD,stream/open_world_f1,64613,4,988070773,58285656000,1.6952211587015509,positive
+Audio,Tuned RFD minus canonical RFD,stream/open_world_f1,64613,8,252953,10533600,2.4013917369180526,positive
+Audio,Tuned RFD minus canonical RFD,stream/open_world_f1,64614,4,10933909,1836117600,0.5954906700965124,positive
+Audio,Tuned RFD minus canonical RFD,stream/open_world_f1,64614,8,121793,51667200,0.23572595379660596,positive
+Audio,Tuned RFD minus canonical RFD,stream/permanent_unknown_false_accept_rate,64613,4,0,1,0.0,zero
+Audio,Tuned RFD minus canonical RFD,stream/permanent_unknown_false_accept_rate,64613,8,0,1,0.0,zero
+Audio,Tuned RFD minus canonical RFD,stream/permanent_unknown_false_accept_rate,64614,4,0,1,0.0,zero
+Audio,Tuned RFD minus canonical RFD,stream/permanent_unknown_false_accept_rate,64614,8,0,1,0.0,zero
+Audio,Tuned RFD minus canonical RFD,stream/unknown_auroc,64613,4,0,1,0.0,zero
+Audio,Tuned RFD minus canonical RFD,stream/unknown_auroc,64613,8,0,1,0.0,zero
+Audio,Tuned RFD minus canonical RFD,stream/unknown_auroc,64614,4,0,1,0.0,zero
+Audio,Tuned RFD minus canonical RFD,stream/unknown_auroc,64614,8,0,1,0.0,zero
+Audio,Canonical RFD minus selected exact ridge,heldout/arriving_class_f1,64613,4,-7498321,5028319296,-0.14912181503598773,negative
+Audio,Canonical RFD minus selected exact ridge,heldout/arriving_class_f1,64613,8,-815891,561196350,-0.1453842313835434,negative
+Audio,Canonical RFD minus selected exact ridge,heldout/arriving_class_f1,64614,4,-31684207,8979141600,-0.35286454331001976,negative
+Audio,Canonical RFD minus selected exact ridge,heldout/arriving_class_f1,64614,8,-10952141,7856748900,-0.13939787486399113,negative
+Audio,Canonical RFD minus selected exact ridge,heldout/new_accuracy,64613,4,-4452467743,113416535232,-3.9257659686854502,negative
+Audio,Canonical RFD minus selected exact ridge,heldout/new_accuracy,64613,8,-3761287,77597520,-4.8471742395891,negative
+Audio,Canonical RFD minus selected exact ridge,heldout/new_accuracy,64614,4,-8823,144256,-6.116210070984915,negative
+Audio,Canonical RFD minus selected exact ridge,heldout/new_accuracy,64614,8,-62351,873600,-7.137248168498169,negative
+Audio,Canonical RFD minus selected exact ridge,heldout/old_accuracy,64613,4,-11,800,-1.375,negative
+Audio,Canonical RFD minus selected exact ridge,heldout/old_accuracy,64613,8,-23,800,-2.875,negative
+Audio,Canonical RFD minus selected exact ridge,heldout/old_accuracy,64614,4,11,1600,0.6875,positive
+Audio,Canonical RFD minus selected exact ridge,heldout/old_accuracy,64614,8,3,400,0.75,positive
+Audio,Canonical RFD minus selected exact ridge,heldout/old_class_f1,64613,4,-3700968737,178474296000,-2.0736704500013827,negative
+Audio,Canonical RFD minus selected exact ridge,heldout/old_class_f1,64613,8,-4673196337,140900760000,-3.316658005961075,negative
+Audio,Canonical RFD minus selected exact ridge,heldout/old_class_f1,64614,4,-15069247,7759752000,-0.19419753363251815,negative
+Audio,Canonical RFD minus selected exact ridge,heldout/old_class_f1,64614,8,-2962103,3325608000,-0.08906951751378996,negative
+Audio,Canonical RFD minus selected exact ridge,heldout/open_world_f1,64613,4,-82450391907386077,4667784612210720000,-1.7663709608986555,negative
+Audio,Canonical RFD minus selected exact ridge,heldout/open_world_f1,64613,8,-11938928350997,390576906720000,-3.0567420002524313,negative
+Audio,Canonical RFD minus selected exact ridge,heldout/open_world_f1,64614,4,-574761405055600093,130794962068907136000,-0.43943695992877513,negative
+Audio,Canonical RFD minus selected exact ridge,heldout/open_world_f1,64614,8,-18128967675761,8317644646671360,-0.2179579489851858,negative
+Audio,Canonical RFD minus selected exact ridge,heldout/permanent_unknown_false_accept_rate,64613,4,0,1,0.0,zero
+Audio,Canonical RFD minus selected exact ridge,heldout/permanent_unknown_false_accept_rate,64613,8,0,1,0.0,zero
+Audio,Canonical RFD minus selected exact ridge,heldout/permanent_unknown_false_accept_rate,64614,4,0,1,0.0,zero
+Audio,Canonical RFD minus selected exact ridge,heldout/permanent_unknown_false_accept_rate,64614,8,0,1,0.0,zero
+Audio,Canonical RFD minus selected exact ridge,heldout/unknown_auroc,64613,4,0,1,0.0,zero
+Audio,Canonical RFD minus selected exact ridge,heldout/unknown_auroc,64613,8,0,1,0.0,zero
+Audio,Canonical RFD minus selected exact ridge,heldout/unknown_auroc,64614,4,0,1,0.0,zero
+Audio,Canonical RFD minus selected exact ridge,heldout/unknown_auroc,64614,8,0,1,0.0,zero
+Audio,Canonical RFD minus selected exact ridge,primary,64613,4,-1,240,-0.4166666666666667,negative
+Audio,Canonical RFD minus selected exact ridge,primary,64613,8,-7,2880,-0.24305555555555555,negative
+Audio,Canonical RFD minus selected exact ridge,primary,64614,4,-1,1440,-0.06944444444444445,negative
+Audio,Canonical RFD minus selected exact ridge,primary,64614,8,-1,1440,-0.06944444444444445,negative
+Audio,Canonical RFD minus selected exact ridge,stream/arriving_class_f1,64613,4,1,360,0.2777777777777778,positive
+Audio,Canonical RFD minus selected exact ridge,stream/arriving_class_f1,64613,8,-1,540,-0.18518518518518517,negative
+Audio,Canonical RFD minus selected exact ridge,stream/arriving_class_f1,64614,4,-7,1800,-0.3888888888888889,negative
+Audio,Canonical RFD minus selected exact ridge,stream/arriving_class_f1,64614,8,-53,16200,-0.3271604938271605,negative
+Audio,Canonical RFD minus selected exact ridge,stream/new_accuracy,64613,4,-41,5292,-0.7747543461829176,negative
+Audio,Canonical RFD minus selected exact ridge,stream/new_accuracy,64613,8,-104265,1478048,-7.054236398276646,negative
+Audio,Canonical RFD minus selected exact ridge,stream/new_accuracy,64614,4,-656809,17581200,-3.735859895797784,negative
+Audio,Canonical RFD minus selected exact ridge,stream/new_accuracy,64614,8,-3683,54600,-6.745421245421245,negative
+Audio,Canonical RFD minus selected exact ridge,stream/old_accuracy,64613,4,-3,200,-1.5,negative
+Audio,Canonical RFD minus selected exact ridge,stream/old_accuracy,64613,8,-1,50,-2.0,negative
+Audio,Canonical RFD minus selected exact ridge,stream/old_accuracy,64614,4,-1,100,-1.0,negative
+Audio,Canonical RFD minus selected exact ridge,stream/old_accuracy,64614,8,1,100,1.0,positive
+Audio,Canonical RFD minus selected exact ridge,stream/old_class_f1,64613,4,-9,400,-2.25,negative
+Audio,Canonical RFD minus selected exact ridge,stream/old_class_f1,64613,8,-31,1200,-2.5833333333333335,negative
+Audio,Canonical RFD minus selected exact ridge,stream/old_class_f1,64614,4,-3,400,-0.75,negative
+Audio,Canonical RFD minus selected exact ridge,stream/old_class_f1,64614,8,1,300,0.3333333333333333,positive
+Audio,Canonical RFD minus selected exact ridge,stream/open_world_f1,64613,4,-988070773,58285656000,-1.6952211587015509,negative
+Audio,Canonical RFD minus selected exact ridge,stream/open_world_f1,64613,8,-252953,10533600,-2.4013917369180526,negative
+Audio,Canonical RFD minus selected exact ridge,stream/open_world_f1,64614,4,-10933909,1836117600,-0.5954906700965124,negative
+Audio,Canonical RFD minus selected exact ridge,stream/open_world_f1,64614,8,-54169,25833600,-0.2096842871299393,negative
+Audio,Canonical RFD minus selected exact ridge,stream/permanent_unknown_false_accept_rate,64613,4,0,1,0.0,zero
+Audio,Canonical RFD minus selected exact ridge,stream/permanent_unknown_false_accept_rate,64613,8,0,1,0.0,zero
+Audio,Canonical RFD minus selected exact ridge,stream/permanent_unknown_false_accept_rate,64614,4,0,1,0.0,zero
+Audio,Canonical RFD minus selected exact ridge,stream/permanent_unknown_false_accept_rate,64614,8,0,1,0.0,zero
+Audio,Canonical RFD minus selected exact ridge,stream/unknown_auroc,64613,4,0,1,0.0,zero
+Audio,Canonical RFD minus selected exact ridge,stream/unknown_auroc,64613,8,0,1,0.0,zero
+Audio,Canonical RFD minus selected exact ridge,stream/unknown_auroc,64614,4,0,1,0.0,zero
+Audio,Canonical RFD minus selected exact ridge,stream/unknown_auroc,64614,8,0,1,0.0,zero
+Text,Tuned RFD minus selected exact ridge,heldout/arriving_class_f1,64613,4,248055179809,125770836391200,0.1972279003038864,positive
+Text,Tuned RFD minus selected exact ridge,heldout/arriving_class_f1,64613,8,-17788703459,6288541819560,-0.2828748534941706,negative
+Text,Tuned RFD minus selected exact ridge,heldout/arriving_class_f1,64614,4,-4377221783717,372975583780800,-1.1735947268573805,negative
+Text,Tuned RFD minus selected exact ridge,heldout/arriving_class_f1,64614,8,-609384437,179315184510,-0.3398398404826759,negative
+Text,Tuned RFD minus selected exact ridge,heldout/new_accuracy,64613,4,27,2240,1.2053571428571428,positive
+Text,Tuned RFD minus selected exact ridge,heldout/new_accuracy,64613,8,31,4800,0.6458333333333334,positive
+Text,Tuned RFD minus selected exact ridge,heldout/new_accuracy,64614,4,-19,2688,-0.7068452380952381,negative
+Text,Tuned RFD minus selected exact ridge,heldout/new_accuracy,64614,8,-1,384,-0.2604166666666667,negative
+Text,Tuned RFD minus selected exact ridge,heldout/old_accuracy,64613,4,-1,128,-0.78125,negative
+Text,Tuned RFD minus selected exact ridge,heldout/old_accuracy,64613,8,-1,320,-0.3125,negative
+Text,Tuned RFD minus selected exact ridge,heldout/old_accuracy,64614,4,-1,40,-2.5,negative
+Text,Tuned RFD minus selected exact ridge,heldout/old_accuracy,64614,8,-13,640,-2.03125,negative
+Text,Tuned RFD minus selected exact ridge,heldout/old_class_f1,64613,4,251673282293,92929943433600,0.27082044063959293,positive
+Text,Tuned RFD minus selected exact ridge,heldout/old_class_f1,64613,8,480675391489,99588657168000,0.4826607820187091,positive
+Text,Tuned RFD minus selected exact ridge,heldout/old_class_f1,64614,4,-30115061423,2158423517250,-1.3952341226048601,negative
+Text,Tuned RFD minus selected exact ridge,heldout/old_class_f1,64614,8,-19695554252729,1765290134708100,-1.1157120218080052,negative
+Text,Tuned RFD minus selected exact ridge,heldout/open_world_f1,64613,4,812984492376557461,368520079619551860000,0.22060792269877294,positive
+Text,Tuned RFD minus selected exact ridge,heldout/open_world_f1,64613,8,-3486657070781,68385396834612000,-0.005098540378749829,negative
+Text,Tuned RFD minus selected exact ridge,heldout/open_world_f1,64614,4,-4212062408171,372756315360000,-1.1299774771362576,negative
+Text,Tuned RFD minus selected exact ridge,heldout/open_world_f1,64614,8,-701870021539757293,132523860992806483200,-0.5296178486513122,negative
+Text,Tuned RFD minus selected exact ridge,heldout/permanent_unknown_false_accept_rate,64613,4,0,1,0.0,zero
+Text,Tuned RFD minus selected exact ridge,heldout/permanent_unknown_false_accept_rate,64613,8,0,1,0.0,zero
+Text,Tuned RFD minus selected exact ridge,heldout/permanent_unknown_false_accept_rate,64614,4,0,1,0.0,zero
+Text,Tuned RFD minus selected exact ridge,heldout/permanent_unknown_false_accept_rate,64614,8,0,1,0.0,zero
+Text,Tuned RFD minus selected exact ridge,heldout/unknown_auroc,64613,4,0,1,0.0,zero
+Text,Tuned RFD minus selected exact ridge,heldout/unknown_auroc,64613,8,0,1,0.0,zero
+Text,Tuned RFD minus selected exact ridge,heldout/unknown_auroc,64614,4,0,1,0.0,zero
+Text,Tuned RFD minus selected exact ridge,heldout/unknown_auroc,64614,8,0,1,0.0,zero
+Text,Tuned RFD minus selected exact ridge,primary,64613,4,1,144,0.6944444444444444,positive
+Text,Tuned RFD minus selected exact ridge,primary,64613,8,1,576,0.1736111111111111,positive
+Text,Tuned RFD minus selected exact ridge,primary,64614,4,1,576,0.1736111111111111,positive
+Text,Tuned RFD minus selected exact ridge,primary,64614,8,1,384,0.2604166666666667,positive
+Text,Tuned RFD minus selected exact ridge,stream/arriving_class_f1,64613,4,54616953827,44814895725600,0.12187232156338743,positive
+Text,Tuned RFD minus selected exact ridge,stream/arriving_class_f1,64613,8,156075643,459639956160,0.03395606515671808,positive
+Text,Tuned RFD minus selected exact ridge,stream/arriving_class_f1,64614,4,-490967145989,33538889704320,-1.4638741780583173,negative
+Text,Tuned RFD minus selected exact ridge,stream/arriving_class_f1,64614,8,-4186054091,1734770157120,-0.2413030956187031,negative
+Text,Tuned RFD minus selected exact ridge,stream/new_accuracy,64613,4,31,2016,1.5376984126984128,positive
+Text,Tuned RFD minus selected exact ridge,stream/new_accuracy,64613,8,1,60,1.6666666666666667,positive
+Text,Tuned RFD minus selected exact ridge,stream/new_accuracy,64614,4,-31,2464,-1.2581168831168832,negative
+Text,Tuned RFD minus selected exact ridge,stream/new_accuracy,64614,8,167,15840,1.0542929292929293,positive
+Text,Tuned RFD minus selected exact ridge,stream/old_accuracy,64613,4,-1,32,-3.125,negative
+Text,Tuned RFD minus selected exact ridge,stream/old_accuracy,64613,8,-1,40,-2.5,negative
+Text,Tuned RFD minus selected exact ridge,stream/old_accuracy,64614,4,-1,40,-2.5,negative
+Text,Tuned RFD minus selected exact ridge,stream/old_accuracy,64614,8,-3,160,-1.875,negative
+Text,Tuned RFD minus selected exact ridge,stream/old_class_f1,64613,4,-15864593299,1455680976750,-1.0898399822754983,negative
+Text,Tuned RFD minus selected exact ridge,stream/old_class_f1,64613,8,-179238134381,16742440915200,-1.0705615464843878,negative
+Text,Tuned RFD minus selected exact ridge,stream/old_class_f1,64614,4,-117737041,10816624000,-1.0884823305312268,negative
+Text,Tuned RFD minus selected exact ridge,stream/old_class_f1,64614,8,-103219396294843,11298672256872000,-0.9135533268704525,negative
+Text,Tuned RFD minus selected exact ridge,stream/open_world_f1,64613,4,-164974576155967,108794949509610000,-0.1516380832930067,negative
+Text,Tuned RFD minus selected exact ridge,stream/open_world_f1,64613,8,-80663962360313,33592826515248000,-0.24012258189616498,negative
+Text,Tuned RFD minus selected exact ridge,stream/open_world_f1,64614,4,-1031752232869,84439446624000,-1.221884171580712,negative
+Text,Tuned RFD minus selected exact ridge,stream/open_world_f1,64614,8,-5498775145297620359,1618060256562125376000,-0.3398374765709163,negative
+Text,Tuned RFD minus selected exact ridge,stream/permanent_unknown_false_accept_rate,64613,4,0,1,0.0,zero
+Text,Tuned RFD minus selected exact ridge,stream/permanent_unknown_false_accept_rate,64613,8,0,1,0.0,zero
+Text,Tuned RFD minus selected exact ridge,stream/permanent_unknown_false_accept_rate,64614,4,0,1,0.0,zero
+Text,Tuned RFD minus selected exact ridge,stream/permanent_unknown_false_accept_rate,64614,8,0,1,0.0,zero
+Text,Tuned RFD minus selected exact ridge,stream/unknown_auroc,64613,4,0,1,0.0,zero
+Text,Tuned RFD minus selected exact ridge,stream/unknown_auroc,64613,8,0,1,0.0,zero
+Text,Tuned RFD minus selected exact ridge,stream/unknown_auroc,64614,4,0,1,0.0,zero
+Text,Tuned RFD minus selected exact ridge,stream/unknown_auroc,64614,8,0,1,0.0,zero
+Text,Tuned RFD minus canonical RFD,heldout/arriving_class_f1,64613,4,126528879571,16769444852160,0.754520383271378,positive
+Text,Tuned RFD minus canonical RFD,heldout/arriving_class_f1,64613,8,163235995469,83847224260800,0.19468264681161973,positive
+Text,Tuned RFD minus canonical RFD,heldout/arriving_class_f1,64614,4,-317592093307,62162597296800,-0.5109054433337665,negative
+Text,Tuned RFD minus canonical RFD,heldout/arriving_class_f1,64614,8,-1867553509,654343129440,-0.28540889710239487,negative
+Text,Tuned RFD minus canonical RFD,heldout/new_accuracy,64613,4,37,1120,3.3035714285714284,positive
+Text,Tuned RFD minus canonical RFD,heldout/new_accuracy,64613,8,59,1600,3.6875,positive
+Text,Tuned RFD minus canonical RFD,heldout/new_accuracy,64614,4,25,2688,0.9300595238095238,positive
+Text,Tuned RFD minus canonical RFD,heldout/new_accuracy,64614,8,29,1920,1.5104166666666667,positive
+Text,Tuned RFD minus canonical RFD,heldout/old_accuracy,64613,4,-1,128,-0.78125,negative
+Text,Tuned RFD minus canonical RFD,heldout/old_accuracy,64613,8,3,320,0.9375,positive
+Text,Tuned RFD minus canonical RFD,heldout/old_accuracy,64614,4,-11,640,-1.71875,negative
+Text,Tuned RFD minus canonical RFD,heldout/old_accuracy,64614,8,-1,640,-0.15625,negative
+Text,Tuned RFD minus canonical RFD,heldout/old_class_f1,64613,4,4525931552915471,316891107108576000,1.4282292722606307,positive
+Text,Tuned RFD minus canonical RFD,heldout/old_class_f1,64613,8,1135084872149,37220003184000,3.04966355466876,positive
+Text,Tuned RFD minus canonical RFD,heldout/old_class_f1,64614,4,-4134214283482519,765820175512392000,-0.5398413904042701,negative
+Text,Tuned RFD minus canonical RFD,heldout/old_class_f1,64614,8,12765228286818283169149,1576085490730821182112000,0.8099324790369795,positive
+Text,Tuned RFD minus canonical RFD,heldout/open_world_f1,64613,4,1007185192789246127483,60928653163765907520000,1.6530567155031357,positive
+Text,Tuned RFD minus canonical RFD,heldout/open_world_f1,64613,8,930880230993203177,37288037431925280000,2.4964581005172506,positive
+Text,Tuned RFD minus canonical RFD,heldout/open_world_f1,64614,4,-24139361940344634133,91392979745648861280000,-0.026412709168172063,negative
+Text,Tuned RFD minus canonical RFD,heldout/open_world_f1,64614,8,2184095888054642272390627,208988936070906888748051200,1.0450772797434646,positive
+Text,Tuned RFD minus canonical RFD,heldout/permanent_unknown_false_accept_rate,64613,4,0,1,0.0,zero
+Text,Tuned RFD minus canonical RFD,heldout/permanent_unknown_false_accept_rate,64613,8,0,1,0.0,zero
+Text,Tuned RFD minus canonical RFD,heldout/permanent_unknown_false_accept_rate,64614,4,0,1,0.0,zero
+Text,Tuned RFD minus canonical RFD,heldout/permanent_unknown_false_accept_rate,64614,8,0,1,0.0,zero
+Text,Tuned RFD minus canonical RFD,heldout/unknown_auroc,64613,4,0,1,0.0,zero
+Text,Tuned RFD minus canonical RFD,heldout/unknown_auroc,64613,8,0,1,0.0,zero
+Text,Tuned RFD minus canonical RFD,heldout/unknown_auroc,64614,4,0,1,0.0,zero
+Text,Tuned RFD minus canonical RFD,heldout/unknown_auroc,64614,8,0,1,0.0,zero
+Text,Tuned RFD minus canonical RFD,primary,64613,4,17,1152,1.4756944444444444,positive
+Text,Tuned RFD minus canonical RFD,primary,64613,8,5,576,0.8680555555555556,positive
+Text,Tuned RFD minus canonical RFD,primary,64614,4,1,144,0.6944444444444444,positive
+Text,Tuned RFD minus canonical RFD,primary,64614,8,1,128,0.78125,positive
+Text,Tuned RFD minus canonical RFD,stream/arriving_class_f1,64613,4,-507654359,139176694800,-0.36475529163090886,negative
+Text,Tuned RFD minus canonical RFD,stream/arriving_class_f1,64613,8,-2640887,1281890610,-0.2060150046656477,negative
+Text,Tuned RFD minus canonical RFD,stream/arriving_class_f1,64614,4,-42147185,16521620544,-0.2551032139235651,negative
+Text,Tuned RFD minus canonical RFD,stream/arriving_class_f1,64614,8,-10017523,1178512335,-0.850014268200256,negative
+Text,Tuned RFD minus canonical RFD,stream/new_accuracy,64613,4,23,1120,2.0535714285714284,positive
+Text,Tuned RFD minus canonical RFD,stream/new_accuracy,64613,8,23,1200,1.9166666666666667,positive
+Text,Tuned RFD minus canonical RFD,stream/new_accuracy,64614,4,493,22176,2.223124098124098,positive
+Text,Tuned RFD minus canonical RFD,stream/new_accuracy,64614,8,1,720,0.1388888888888889,positive
+Text,Tuned RFD minus canonical RFD,stream/old_accuracy,64613,4,-1,60,-1.6666666666666667,negative
+Text,Tuned RFD minus canonical RFD,stream/old_accuracy,64613,8,-1,80,-1.25,negative
+Text,Tuned RFD minus canonical RFD,stream/old_accuracy,64614,4,-1,80,-1.25,negative
+Text,Tuned RFD minus canonical RFD,stream/old_accuracy,64614,8,-1,30,-3.3333333333333335,negative
+Text,Tuned RFD minus canonical RFD,stream/old_class_f1,64613,4,13457616983,1606268664000,0.8378185595358162,positive
+Text,Tuned RFD minus canonical RFD,stream/old_class_f1,64613,8,1525820940223,77715366648192,1.9633452250572343,positive
+Text,Tuned RFD minus canonical RFD,stream/old_class_f1,64614,4,114111693621689,31046763872124000,0.36754778724022386,positive
+Text,Tuned RFD minus canonical RFD,stream/old_class_f1,64614,8,-153548819159,56315483078400,-0.2726582651261926,negative
+Text,Tuned RFD minus canonical RFD,stream/open_world_f1,64613,4,222956075107,20841944350500,1.069747003242772,positive
+Text,Tuned RFD minus canonical RFD,stream/open_world_f1,64613,8,196739859237232793,10734435018281520000,1.832791934574764,positive
+Text,Tuned RFD minus canonical RFD,stream/open_world_f1,64614,4,526394040134666827,411680088944364240000,0.1278648286062252,positive
+Text,Tuned RFD minus canonical RFD,stream/open_world_f1,64614,8,-12918168114049406009,1416945422413160640000,-0.9116912980352363,negative
+Text,Tuned RFD minus canonical RFD,stream/permanent_unknown_false_accept_rate,64613,4,0,1,0.0,zero
+Text,Tuned RFD minus canonical RFD,stream/permanent_unknown_false_accept_rate,64613,8,0,1,0.0,zero
+Text,Tuned RFD minus canonical RFD,stream/permanent_unknown_false_accept_rate,64614,4,0,1,0.0,zero
+Text,Tuned RFD minus canonical RFD,stream/permanent_unknown_false_accept_rate,64614,8,0,1,0.0,zero
+Text,Tuned RFD minus canonical RFD,stream/unknown_auroc,64613,4,0,1,0.0,zero
+Text,Tuned RFD minus canonical RFD,stream/unknown_auroc,64613,8,0,1,0.0,zero
+Text,Tuned RFD minus canonical RFD,stream/unknown_auroc,64614,4,0,1,0.0,zero
+Text,Tuned RFD minus canonical RFD,stream/unknown_auroc,64614,8,0,1,0.0,zero
+Text,Canonical RFD minus selected exact ridge,heldout/arriving_class_f1,64613,4,-1401822833947,251541672782400,-0.5572924829674916,negative
+Text,Canonical RFD minus selected exact ridge,heldout/arriving_class_f1,64613,8,-1201256124767,251541672782400,-0.47755750030579036,negative
+Text,Canonical RFD minus selected exact ridge,heldout/arriving_class_f1,64614,4,-2299227185,346954031424,-0.662689283523614,negative
+Text,Canonical RFD minus selected exact ridge,heldout/arriving_class_f1,64614,8,-472125881,867385078560,-0.05443094338028106,negative
+Text,Canonical RFD minus selected exact ridge,heldout/new_accuracy,64613,4,-47,2240,-2.0982142857142856,negative
+Text,Canonical RFD minus selected exact ridge,heldout/new_accuracy,64613,8,-73,2400,-3.0416666666666665,negative
+Text,Canonical RFD minus selected exact ridge,heldout/new_accuracy,64614,4,-11,672,-1.6369047619047619,negative
+Text,Canonical RFD minus selected exact ridge,heldout/new_accuracy,64614,8,-17,960,-1.7708333333333333,negative
+Text,Canonical RFD minus selected exact ridge,heldout/old_accuracy,64613,4,0,1,0.0,zero
+Text,Canonical RFD minus selected exact ridge,heldout/old_accuracy,64613,8,-1,80,-1.25,negative
+Text,Canonical RFD minus selected exact ridge,heldout/old_accuracy,64614,4,-1,128,-0.78125,negative
+Text,Canonical RFD minus selected exact ridge,heldout/old_accuracy,64614,8,-3,160,-1.875,negative
+Text,Canonical RFD minus selected exact ridge,heldout/old_class_f1,64613,4,-12185135084041,1052794375776000,-1.1574088316210378,negative
+Text,Canonical RFD minus selected exact ridge,heldout/old_class_f1,64613,8,-47294206428829,1842390157608000,-2.5670027726500506,negative
+Text,Canonical RFD minus selected exact ridge,heldout/old_class_f1,64614,4,-457030473701777,53429314570632000,-0.85539273220059,negative
+Text,Canonical RFD minus selected exact ridge,heldout/old_class_f1,64614,8,-2759073052806704330839,143280499157347380192000,-1.9256445008449845,negative
+Text,Canonical RFD minus selected exact ridge,heldout/open_world_f1,64613,4,-4683927138012461327,326987405172267840000,-1.4324487928043628,negative
+Text,Canonical RFD minus selected exact ridge,heldout/open_world_f1,64613,8,-1363295858163396271,54497900862044640000,-2.501556640896,negative
+Text,Canonical RFD minus selected exact ridge,heldout/open_world_f1,64614,4,-469107313892646139,42508362672394819200,-1.1035647679680856,negative
+Text,Canonical RFD minus selected exact ridge,heldout/open_world_f1,64614,8,-15671136167584026979219,995185409861461374990720,-1.574695128394777,negative
+Text,Canonical RFD minus selected exact ridge,heldout/permanent_unknown_false_accept_rate,64613,4,0,1,0.0,zero
+Text,Canonical RFD minus selected exact ridge,heldout/permanent_unknown_false_accept_rate,64613,8,0,1,0.0,zero
+Text,Canonical RFD minus selected exact ridge,heldout/permanent_unknown_false_accept_rate,64614,4,0,1,0.0,zero
+Text,Canonical RFD minus selected exact ridge,heldout/permanent_unknown_false_accept_rate,64614,8,0,1,0.0,zero
+Text,Canonical RFD minus selected exact ridge,heldout/unknown_auroc,64613,4,0,1,0.0,zero
+Text,Canonical RFD minus selected exact ridge,heldout/unknown_auroc,64613,8,0,1,0.0,zero
+Text,Canonical RFD minus selected exact ridge,heldout/unknown_auroc,64614,4,0,1,0.0,zero
+Text,Canonical RFD minus selected exact ridge,heldout/unknown_auroc,64614,8,0,1,0.0,zero
+Text,Canonical RFD minus selected exact ridge,primary,64613,4,-1,128,-0.78125,negative
+Text,Canonical RFD minus selected exact ridge,primary,64613,8,-1,144,-0.6944444444444444,negative
+Text,Canonical RFD minus selected exact ridge,primary,64614,4,-1,192,-0.5208333333333334,negative
+Text,Canonical RFD minus selected exact ridge,primary,64614,8,-1,192,-0.5208333333333334,negative
+Text,Canonical RFD minus selected exact ridge,stream/arriving_class_f1,64613,4,281395687,57825671904,0.4866276131942963,positive
+Text,Canonical RFD minus selected exact ridge,stream/arriving_class_f1,64613,8,277529767,115651343808,0.2399710698223658,positive
+Text,Canonical RFD minus selected exact ridge,stream/arriving_class_f1,64614,4,-405408360439,33538889704320,-1.2087709641347522,negative
+Text,Canonical RFD minus selected exact ridge,stream/arriving_class_f1,64614,8,703982651,115651343808,0.6087111725815529,positive
+Text,Canonical RFD minus selected exact ridge,stream/new_accuracy,64613,4,-13,2520,-0.5158730158730159,negative
+Text,Canonical RFD minus selected exact ridge,stream/new_accuracy,64613,8,-1,400,-0.25,negative
+Text,Canonical RFD minus selected exact ridge,stream/new_accuracy,64614,4,-193,5544,-3.481240981240981,negative
+Text,Canonical RFD minus selected exact ridge,stream/new_accuracy,64614,8,29,3168,0.9154040404040404,positive
+Text,Canonical RFD minus selected exact ridge,stream/old_accuracy,64613,4,-7,480,-1.4583333333333333,negative
+Text,Canonical RFD minus selected exact ridge,stream/old_accuracy,64613,8,-1,80,-1.25,negative
+Text,Canonical RFD minus selected exact ridge,stream/old_accuracy,64614,4,-1,80,-1.25,negative
+Text,Canonical RFD minus selected exact ridge,stream/old_accuracy,64614,8,7,480,1.4583333333333333,positive
+Text,Canonical RFD minus selected exact ridge,stream/old_class_f1,64613,4,-1710357863,88727221440,-1.9276585418113146,negative
+Text,Canonical RFD minus selected exact ridge,stream/old_class_f1,64613,8,-185256639171049,6106207379500800,-3.033906771541622,negative
+Text,Canonical RFD minus selected exact ridge,stream/old_class_f1,64614,4,-19033694003011,1307232163036800,-1.4560301177714505,negative
+Text,Canonical RFD minus selected exact ridge,stream/old_class_f1,64614,8,-728040521722963,113597461609632000,-0.6408950617442599,negative
+Text,Canonical RFD minus selected exact ridge,stream/open_world_f1,64613,4,-42864686716597,3509514500310000,-1.221385086535779,negative
+Text,Canonical RFD minus selected exact ridge,stream/open_world_f1,64613,8,-1223836139653030459,59039392600548360000,-2.072914516470929,negative
+Text,Canonical RFD minus selected exact ridge,stream/open_world_f1,64614,4,-1234810640998944601,91484464209858720000,-1.3497490001869374,negative
+Text,Canonical RFD minus selected exact ridge,stream/open_world_f1,64614,8,9690578436929822351,1694590133561685360000,0.5718538214643201,positive
+Text,Canonical RFD minus selected exact ridge,stream/permanent_unknown_false_accept_rate,64613,4,0,1,0.0,zero
+Text,Canonical RFD minus selected exact ridge,stream/permanent_unknown_false_accept_rate,64613,8,0,1,0.0,zero
+Text,Canonical RFD minus selected exact ridge,stream/permanent_unknown_false_accept_rate,64614,4,0,1,0.0,zero
+Text,Canonical RFD minus selected exact ridge,stream/permanent_unknown_false_accept_rate,64614,8,0,1,0.0,zero
+Text,Canonical RFD minus selected exact ridge,stream/unknown_auroc,64613,4,0,1,0.0,zero
+Text,Canonical RFD minus selected exact ridge,stream/unknown_auroc,64613,8,0,1,0.0,zero
+Text,Canonical RFD minus selected exact ridge,stream/unknown_auroc,64614,4,0,1,0.0,zero
+Text,Canonical RFD minus selected exact ridge,stream/unknown_auroc,64614,8,0,1,0.0,zero

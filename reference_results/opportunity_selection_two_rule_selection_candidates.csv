@@ -1,0 +1,37 @@
+domain,method,base_lambda,selection_Q_n,selection_Q_d,selection_Q_value,selection_global_worst_regret_n,selection_global_worst_regret_d,selection_global_worst_regret_value,mean_Q_selected,minimax_selected
+Image,Exact ridge,1/1000,547,11520,0.047482638888888887,11,16,0.6875,False,False
+Image,Exact ridge,1/100,77,1536,0.050130208333333336,11,16,0.6875,False,False
+Image,Exact ridge,1/10,247,3840,0.06432291666666666,43,64,0.671875,False,False
+Image,Exact ridge,1,257,2880,0.089236111111111113,5,8,0.625,False,False
+Image,Exact ridge,10,281,2560,0.10976562500000001,11,32,0.34375,False,False
+Image,Exact ridge,100,43,384,0.11197916666666667,11,32,0.34375,True,True
+Image,Robust Frequent Directions ridge,1/1000,1229,11520,0.10668402777777777,23,64,0.359375,False,False
+Image,Robust Frequent Directions ridge,1/100,1229,11520,0.10668402777777777,23,64,0.359375,False,False
+Image,Robust Frequent Directions ridge,1/10,41,384,0.10677083333333333,23,64,0.359375,False,False
+Image,Robust Frequent Directions ridge,1,83,768,0.10807291666666667,11,32,0.34375,False,False
+Image,Robust Frequent Directions ridge,10,1289,11520,0.11189236111111112,9,32,0.28125,True,False
+Image,Robust Frequent Directions ridge,100,161,1440,0.11180555555555556,1,4,0.25,False,True
+Audio,Exact ridge,1/1000,1673,11520,0.14522569444444444,7,16,0.4375,False,False
+Audio,Exact ridge,1/100,73,480,0.15208333333333332,3,8,0.375,False,False
+Audio,Exact ridge,1/10,1889,11520,0.16397569444444443,1,4,0.25,False,False
+Audio,Exact ridge,1,979,5760,0.16996527777777778,1,4,0.25,False,False
+Audio,Exact ridge,10,677,3840,0.17630208333333333,9,64,0.140625,False,False
+Audio,Exact ridge,100,2041,11520,0.17717013888888888,9,64,0.140625,True,True
+Audio,Robust Frequent Directions ridge,1/1000,659,3840,0.17161458333333332,7,32,0.21875,False,False
+Audio,Robust Frequent Directions ridge,1/100,659,3840,0.17161458333333332,7,32,0.21875,False,False
+Audio,Robust Frequent Directions ridge,1/10,991,5760,0.17204861111111111,7,32,0.21875,False,False
+Audio,Robust Frequent Directions ridge,1,997,5760,0.17309027777777777,7,32,0.21875,False,False
+Audio,Robust Frequent Directions ridge,10,113,640,0.17656250000000001,7,64,0.109375,False,True
+Audio,Robust Frequent Directions ridge,100,1021,5760,0.17725694444444445,9,64,0.140625,True,False
+Text,Exact ridge,1/1000,5,72,0.069444444444444448,3,4,0.75,False,False
+Text,Exact ridge,1/100,41,512,0.080078125,23,32,0.71875,False,False
+Text,Exact ridge,1/10,497,4608,0.10785590277777778,1,2,0.5,False,False
+Text,Exact ridge,1,295,2304,0.12803819444444445,11,32,0.34375,False,False
+Text,Exact ridge,10,245,1536,0.15950520833333334,3,16,0.1875,True,True
+Text,Exact ridge,100,733,4608,0.15907118055555555,7,32,0.21875,False,False
+Text,Robust Frequent Directions ridge,1/1000,23,144,0.15972222222222221,11,64,0.171875,False,False
+Text,Robust Frequent Directions ridge,1/100,23,144,0.15972222222222221,11,64,0.171875,False,False
+Text,Robust Frequent Directions ridge,1/10,23,144,0.15972222222222221,11,64,0.171875,False,False
+Text,Robust Frequent Directions ridge,1,23,144,0.15972222222222221,11,64,0.171875,False,False
+Text,Robust Frequent Directions ridge,10,373,2304,0.1618923611111111,9,64,0.140625,True,True
+Text,Robust Frequent Directions ridge,100,181,1152,0.15711805555555555,15,64,0.234375,False,False

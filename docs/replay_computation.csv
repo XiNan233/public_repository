@@ -1,0 +1,4 @@
+domain,trajectories,endpoint_checks,driver_wall_seconds,head_solves,rfd_shadow_svds,rfd_incremental_svds,rfd_total_svds,threads,GPU,scope
+Image,3,45,31.753308,111,5048,381,5429,1,0,Current public-runner replay validation; not historical process/state accounting
+Audio,3,45,6.908668,51,121,20,141,1,0,Current public-runner replay validation; not historical process/state accounting
+Text,3,45,3.741485,51,1300,172,1472,1,0,Current public-runner replay validation; not historical process/state accounting

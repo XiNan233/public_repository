@@ -1,0 +1,14 @@
+quantity,reported_value
+Frobenius_squared_R,"{""d"":""125000"",""n"":""1""}"
+Frobenius_squared_U,"{""d"":""800000"",""n"":""1""}"
+Frobenius_squared_strictly_increases,true
+compression_error_active_eigenvalue,"{""d"":""2000"",""n"":""1""}"
+compression_error_active_multiplicity,5
+compression_error_inactive_eigenvalue,"{""d"":""1"",""n"":""0""}"
+corrected_error_active_eigenvalue,"{""d"":""4000"",""n"":""1""}"
+corrected_error_inactive_eigenvalue,"{""d"":""4000"",""n"":""-1""}"
+inactive_dimensions_included_in_Frobenius,true
+inactive_multiplicity,123
+operator_error_R,"{""d"":""4000"",""n"":""1""}"
+operator_error_U,"{""d"":""2000"",""n"":""1""}"
+operator_error_strictly_decreases,true

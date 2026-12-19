@@ -1,0 +1,60 @@
+{
+  "arrival_episodes": [
+    2,
+    5,
+    8
+  ],
+  "calibration_capacity": 64,
+  "warm_train_per_class": 2,
+  "warm_calibration_per_class": 2,
+  "moment_shrinkage": 0.1,
+  "moment_variance_floor": 0.0001,
+  "normalization_clip": 6.0,
+  "known_rejection_quantile": 0.9,
+  "dataset": "twenty_newsgroups_minilm",
+  "dimensions": 384,
+  "classes": 20,
+  "expected_train_rows": 9051,
+  "expected_validation_rows": 2263,
+  "seeds": [
+    64611,
+    64612,
+    64613,
+    64614
+  ],
+  "delays": [
+    4,
+    8
+  ],
+  "episodes": 20,
+  "stream_rows_per_class": {
+    "twenty_newsgroups_minilm": 6
+  },
+  "queries_per_episode": {
+    "twenty_newsgroups_minilm": 24
+  },
+  "evaluation_rows_per_class": 8,
+  "projection_width": 128,
+  "ridge_grid": [
+    0.001,
+    0.01,
+    0.1,
+    1.0,
+    10.0
+  ],
+  "arms": [
+    "exact_replay",
+    "robust_frequent_directions"
+  ],
+  "primary_ages": 12,
+  "selection_seed_indices": [
+    0,
+    1
+  ],
+  "evaluation_seed_indices": [
+    2,
+    3
+  ],
+  "max_seconds": 3600,
+  "max_cells": 256
+}

@@ -1,0 +1,16 @@
+stage,readout_trajectories,episodes,solves,incremental_training_svds,eigendecompositions,recorded_wall_seconds,timing_scope,shadow_replay_svds
+historical_five_candidate_addition,96,2560,2080,16016,,,,
+historical_ridge_100_addition,48,1280,1040,4004,,,,
+historical_fixed_policy_repetition,48,1280,1040,3934,,562.422,worker window,
+historical_replay_validation,9,240,213,7042,,43.125,replay driver window,
+sensor_development,210,,3120,664,180,55.943,worker window excluding acquisition and feature extraction,
+sensor_confirmation,90,,1260,664,180,163.378,worker window excluding acquisition and feature extraction,
+hapt_development_accelerometer,54,1080,810,5309,,11.168943900,worker run excluding acquisition and feature extraction,14728
+hapt_development_gyroscope,54,1080,810,5309,,11.238105400,worker run excluding acquisition and feature extraction,14728
+hapt_confirmation_accelerometer,54,1080,810,5309,,14.034618200,worker run excluding acquisition and feature extraction; includes participant bootstrap,14728
+hapt_confirmation_gyroscope,54,1080,810,5309,,14.320626200,worker run excluding acquisition and feature extraction; includes participant bootstrap,14728
+hapt_development_ridge_grid_accelerometer,72,1440,1080,12804,,15.3703123,worker run excluding acquisition and feature extraction,0
+hapt_development_ridge_grid_gyroscope,72,1440,1080,12804,,15.3325014,worker run excluding acquisition and feature extraction,0
+wisdm_gyroscope_development,96,1920,1440,17072,,29.2066,"single-thread scoring stage, includes controls and result reduction; excludes raw feature preparation",0
+wisdm_gyroscope_held,18,360,270,3201,,6.4969,"single-thread scoring stage, includes controls and result reduction; excludes raw feature preparation",0
+hapt_gyro_development_width1024,48,960,720,4268,,79.153464,one-thread gyroscope width 1024 including independent state accounts,14702

@@ -1,0 +1,147 @@
+{
+  "schema": "historical-research-feature-data-v1",
+  "description": "Historical fixed features used in the delayed-classification study",
+  "format": "Independent non-pickled NumPy .npy files; no archive is required",
+  "row_order": "The stored historical order is preserved within each split",
+  "row_identity": "Zero-based feature row index within dataset and split; not a raw-source ID",
+  "scope": "Training and validation only",
+  "datasets": [
+    {
+      "domain": "Image",
+      "dataset": "CIFAR-100",
+      "directory": "cifar100_dinov2",
+      "classes": 100,
+      "recorded_encoder": "facebook/dinov2-small",
+      "recorded_encoder_revision": "ed25f3a31f01632728cabb09d1542f84ab7b0056",
+      "source_url": "https://www.cs.toronto.edu/~kriz/cifar.html",
+      "files": [
+        {
+          "path": "cifar100_dinov2/train/features.npy",
+          "shape": [
+            40000,
+            384
+          ],
+          "dtype": "<f4",
+          "bytes": 61440128
+        },
+        {
+          "path": "cifar100_dinov2/train/labels.npy",
+          "shape": [
+            40000
+          ],
+          "dtype": "<i8",
+          "bytes": 320128
+        },
+        {
+          "path": "cifar100_dinov2/validation/features.npy",
+          "shape": [
+            10000,
+            384
+          ],
+          "dtype": "<f4",
+          "bytes": 15360128
+        },
+        {
+          "path": "cifar100_dinov2/validation/labels.npy",
+          "shape": [
+            10000
+          ],
+          "dtype": "<i8",
+          "bytes": 80128
+        }
+      ]
+    },
+    {
+      "domain": "Audio",
+      "dataset": "ESC-50 historical mirror",
+      "directory": "esc50_ast",
+      "classes": 50,
+      "recorded_encoder": "MIT/ast-finetuned-audioset-10-10-0.4593",
+      "recorded_encoder_revision": "f826b80d28226b62986cc218e5cec390b1096902",
+      "source_url": "https://github.com/karolpiczak/ESC-50",
+      "files": [
+        {
+          "path": "esc50_ast/train/features.npy",
+          "shape": [
+            1200,
+            768
+          ],
+          "dtype": "<f4",
+          "bytes": 3686528
+        },
+        {
+          "path": "esc50_ast/train/labels.npy",
+          "shape": [
+            1200
+          ],
+          "dtype": "<i8",
+          "bytes": 9728
+        },
+        {
+          "path": "esc50_ast/validation/features.npy",
+          "shape": [
+            400,
+            768
+          ],
+          "dtype": "<f4",
+          "bytes": 1228928
+        },
+        {
+          "path": "esc50_ast/validation/labels.npy",
+          "shape": [
+            400
+          ],
+          "dtype": "<i8",
+          "bytes": 3328
+        }
+      ],
+      "source_correspondence": "Historical mirror: 1498 conditional assignments and 102 unresolved rows among the 1600 training/validation rows; correspondence does not certify waveform or encoder identity"
+    },
+    {
+      "domain": "Text",
+      "dataset": "Twenty Newsgroups",
+      "directory": "twenty_newsgroups_minilm",
+      "classes": 20,
+      "recorded_encoder": "sentence-transformers/all-MiniLM-L6-v2",
+      "recorded_encoder_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "source_url": "https://scikit-learn.org/stable/datasets/real_world.html#the-20-newsgroups-text-dataset",
+      "files": [
+        {
+          "path": "twenty_newsgroups_minilm/train/features.npy",
+          "shape": [
+            9051,
+            384
+          ],
+          "dtype": "<f4",
+          "bytes": 13902464
+        },
+        {
+          "path": "twenty_newsgroups_minilm/train/labels.npy",
+          "shape": [
+            9051
+          ],
+          "dtype": "<i8",
+          "bytes": 72536
+        },
+        {
+          "path": "twenty_newsgroups_minilm/validation/features.npy",
+          "shape": [
+            2263,
+            384
+          ],
+          "dtype": "<f4",
+          "bytes": 3476096
+        },
+        {
+          "path": "twenty_newsgroups_minilm/validation/labels.npy",
+          "shape": [
+            2263
+          ],
+          "dtype": "<i8",
+          "bytes": 18232
+        }
+      ]
+    }
+  ],
+  "total_array_file_bytes": 99598352
+}

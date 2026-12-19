@@ -1,0 +1,7 @@
+domain,split,all,finite_represented,nonfinite_or_headout,theorem_stratum,either_deep_negative,both_deep_negative,strict_improvement_regime
+Audio,evaluation,1600,1104,496,0,0,0,0
+Audio,selection,1600,1152,448,0,0,0,0
+Image,evaluation,40000,32000,8000,504,0,0,0
+Image,selection,40000,32000,8000,536,0,0,0
+Text,evaluation,9052,7334,1718,199,0,0,0
+Text,selection,9052,7266,1786,105,0,0,0

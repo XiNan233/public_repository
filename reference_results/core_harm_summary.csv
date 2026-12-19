@@ -1,0 +1,211 @@
+domain,delay,comparison,endpoint,comparisons,negative,NULL
+Image,4,Correction-matched exact ridge minus Exact ridge,heldout/F1,400,96,0
+Image,4,Correction-matched exact ridge minus Exact ridge,heldout/accept,400,0,320
+Image,4,Correction-matched exact ridge minus Exact ridge,heldout/correct_accept,400,84,0
+Image,4,Correction-matched exact ridge minus Exact ridge,primary,240,14,0
+Image,4,Correction-matched exact ridge minus Exact ridge,stream/F1,400,67,0
+Image,4,Correction-matched exact ridge minus Exact ridge,stream/accept,400,0,320
+Image,4,Correction-matched exact ridge minus Exact ridge,stream/correct_accept,400,63,0
+Image,4,Robust Frequent Directions ridge minus Exact ridge,heldout/F1,400,91,0
+Image,4,Robust Frequent Directions ridge minus Exact ridge,heldout/accept,400,0,320
+Image,4,Robust Frequent Directions ridge minus Exact ridge,heldout/correct_accept,400,82,0
+Image,4,Robust Frequent Directions ridge minus Exact ridge,primary,240,14,0
+Image,4,Robust Frequent Directions ridge minus Exact ridge,stream/F1,400,70,0
+Image,4,Robust Frequent Directions ridge minus Exact ridge,stream/accept,400,0,320
+Image,4,Robust Frequent Directions ridge minus Exact ridge,stream/correct_accept,400,72,0
+Image,4,Robust Frequent Directions ridge minus Correction-matched exact ridge,heldout/F1,400,158,0
+Image,4,Robust Frequent Directions ridge minus Correction-matched exact ridge,heldout/accept,400,0,320
+Image,4,Robust Frequent Directions ridge minus Correction-matched exact ridge,heldout/correct_accept,400,97,0
+Image,4,Robust Frequent Directions ridge minus Correction-matched exact ridge,primary,240,43,0
+Image,4,Robust Frequent Directions ridge minus Correction-matched exact ridge,stream/F1,400,160,0
+Image,4,Robust Frequent Directions ridge minus Correction-matched exact ridge,stream/accept,400,0,320
+Image,4,Robust Frequent Directions ridge minus Correction-matched exact ridge,stream/correct_accept,400,112,0
+Image,4,Trace-matched covariance control minus Exact ridge,heldout/F1,400,52,0
+Image,4,Trace-matched covariance control minus Exact ridge,heldout/accept,400,0,320
+Image,4,Trace-matched covariance control minus Exact ridge,heldout/correct_accept,400,41,0
+Image,4,Trace-matched covariance control minus Exact ridge,primary,240,13,0
+Image,4,Trace-matched covariance control minus Exact ridge,stream/F1,400,37,0
+Image,4,Trace-matched covariance control minus Exact ridge,stream/accept,400,0,320
+Image,4,Trace-matched covariance control minus Exact ridge,stream/correct_accept,400,33,0
+Image,4,Trace-matched covariance control minus Robust Frequent Directions ridge,heldout/F1,400,190,0
+Image,4,Trace-matched covariance control minus Robust Frequent Directions ridge,heldout/accept,400,0,320
+Image,4,Trace-matched covariance control minus Robust Frequent Directions ridge,heldout/correct_accept,400,177,0
+Image,4,Trace-matched covariance control minus Robust Frequent Directions ridge,primary,240,161,0
+Image,4,Trace-matched covariance control minus Robust Frequent Directions ridge,stream/F1,400,214,0
+Image,4,Trace-matched covariance control minus Robust Frequent Directions ridge,stream/accept,400,0,320
+Image,4,Trace-matched covariance control minus Robust Frequent Directions ridge,stream/correct_accept,400,199,0
+Image,8,Correction-matched exact ridge minus Exact ridge,heldout/F1,400,88,0
+Image,8,Correction-matched exact ridge minus Exact ridge,heldout/accept,400,0,320
+Image,8,Correction-matched exact ridge minus Exact ridge,heldout/correct_accept,400,72,0
+Image,8,Correction-matched exact ridge minus Exact ridge,primary,240,5,0
+Image,8,Correction-matched exact ridge minus Exact ridge,stream/F1,400,53,0
+Image,8,Correction-matched exact ridge minus Exact ridge,stream/accept,400,0,320
+Image,8,Correction-matched exact ridge minus Exact ridge,stream/correct_accept,400,57,0
+Image,8,Robust Frequent Directions ridge minus Exact ridge,heldout/F1,400,85,0
+Image,8,Robust Frequent Directions ridge minus Exact ridge,heldout/accept,400,0,320
+Image,8,Robust Frequent Directions ridge minus Exact ridge,heldout/correct_accept,400,72,0
+Image,8,Robust Frequent Directions ridge minus Exact ridge,primary,240,6,0
+Image,8,Robust Frequent Directions ridge minus Exact ridge,stream/F1,400,52,0
+Image,8,Robust Frequent Directions ridge minus Exact ridge,stream/accept,400,0,320
+Image,8,Robust Frequent Directions ridge minus Exact ridge,stream/correct_accept,400,60,0
+Image,8,Robust Frequent Directions ridge minus Correction-matched exact ridge,heldout/F1,400,143,0
+Image,8,Robust Frequent Directions ridge minus Correction-matched exact ridge,heldout/accept,400,0,320
+Image,8,Robust Frequent Directions ridge minus Correction-matched exact ridge,heldout/correct_accept,400,87,0
+Image,8,Robust Frequent Directions ridge minus Correction-matched exact ridge,primary,240,20,0
+Image,8,Robust Frequent Directions ridge minus Correction-matched exact ridge,stream/F1,400,141,0
+Image,8,Robust Frequent Directions ridge minus Correction-matched exact ridge,stream/accept,400,0,320
+Image,8,Robust Frequent Directions ridge minus Correction-matched exact ridge,stream/correct_accept,400,83,0
+Image,8,Trace-matched covariance control minus Exact ridge,heldout/F1,400,46,0
+Image,8,Trace-matched covariance control minus Exact ridge,heldout/accept,400,0,320
+Image,8,Trace-matched covariance control minus Exact ridge,heldout/correct_accept,400,39,0
+Image,8,Trace-matched covariance control minus Exact ridge,primary,240,8,0
+Image,8,Trace-matched covariance control minus Exact ridge,stream/F1,400,34,0
+Image,8,Trace-matched covariance control minus Exact ridge,stream/accept,400,0,320
+Image,8,Trace-matched covariance control minus Exact ridge,stream/correct_accept,400,25,0
+Image,8,Trace-matched covariance control minus Robust Frequent Directions ridge,heldout/F1,400,199,0
+Image,8,Trace-matched covariance control minus Robust Frequent Directions ridge,heldout/accept,400,0,320
+Image,8,Trace-matched covariance control minus Robust Frequent Directions ridge,heldout/correct_accept,400,189,0
+Image,8,Trace-matched covariance control minus Robust Frequent Directions ridge,primary,240,114,0
+Image,8,Trace-matched covariance control minus Robust Frequent Directions ridge,stream/F1,400,231,0
+Image,8,Trace-matched covariance control minus Robust Frequent Directions ridge,stream/accept,400,0,320
+Image,8,Trace-matched covariance control minus Robust Frequent Directions ridge,stream/correct_accept,400,207,0
+Audio,4,Correction-matched exact ridge minus Exact ridge,heldout/F1,200,6,0
+Audio,4,Correction-matched exact ridge minus Exact ridge,heldout/accept,200,0,160
+Audio,4,Correction-matched exact ridge minus Exact ridge,heldout/correct_accept,200,5,0
+Audio,4,Correction-matched exact ridge minus Exact ridge,primary,120,2,0
+Audio,4,Correction-matched exact ridge minus Exact ridge,stream/F1,200,10,0
+Audio,4,Correction-matched exact ridge minus Exact ridge,stream/accept,200,0,160
+Audio,4,Correction-matched exact ridge minus Exact ridge,stream/correct_accept,200,6,0
+Audio,4,Robust Frequent Directions ridge minus Exact ridge,heldout/F1,200,7,0
+Audio,4,Robust Frequent Directions ridge minus Exact ridge,heldout/accept,200,0,160
+Audio,4,Robust Frequent Directions ridge minus Exact ridge,heldout/correct_accept,200,5,0
+Audio,4,Robust Frequent Directions ridge minus Exact ridge,primary,120,1,0
+Audio,4,Robust Frequent Directions ridge minus Exact ridge,stream/F1,200,9,0
+Audio,4,Robust Frequent Directions ridge minus Exact ridge,stream/accept,200,0,160
+Audio,4,Robust Frequent Directions ridge minus Exact ridge,stream/correct_accept,200,5,0
+Audio,4,Robust Frequent Directions ridge minus Correction-matched exact ridge,heldout/F1,200,25,0
+Audio,4,Robust Frequent Directions ridge minus Correction-matched exact ridge,heldout/accept,200,0,160
+Audio,4,Robust Frequent Directions ridge minus Correction-matched exact ridge,heldout/correct_accept,200,11,0
+Audio,4,Robust Frequent Directions ridge minus Correction-matched exact ridge,primary,120,5,0
+Audio,4,Robust Frequent Directions ridge minus Correction-matched exact ridge,stream/F1,200,8,0
+Audio,4,Robust Frequent Directions ridge minus Correction-matched exact ridge,stream/accept,200,0,160
+Audio,4,Robust Frequent Directions ridge minus Correction-matched exact ridge,stream/correct_accept,200,2,0
+Audio,4,Trace-matched covariance control minus Exact ridge,heldout/F1,200,13,0
+Audio,4,Trace-matched covariance control minus Exact ridge,heldout/accept,200,0,160
+Audio,4,Trace-matched covariance control minus Exact ridge,heldout/correct_accept,200,8,0
+Audio,4,Trace-matched covariance control minus Exact ridge,primary,120,4,0
+Audio,4,Trace-matched covariance control minus Exact ridge,stream/F1,200,8,0
+Audio,4,Trace-matched covariance control minus Exact ridge,stream/accept,200,0,160
+Audio,4,Trace-matched covariance control minus Exact ridge,stream/correct_accept,200,5,0
+Audio,4,Trace-matched covariance control minus Robust Frequent Directions ridge,heldout/F1,200,111,0
+Audio,4,Trace-matched covariance control minus Robust Frequent Directions ridge,heldout/accept,200,0,160
+Audio,4,Trace-matched covariance control minus Robust Frequent Directions ridge,heldout/correct_accept,200,79,0
+Audio,4,Trace-matched covariance control minus Robust Frequent Directions ridge,primary,120,46,0
+Audio,4,Trace-matched covariance control minus Robust Frequent Directions ridge,stream/F1,200,47,0
+Audio,4,Trace-matched covariance control minus Robust Frequent Directions ridge,stream/accept,200,0,160
+Audio,4,Trace-matched covariance control minus Robust Frequent Directions ridge,stream/correct_accept,200,28,0
+Audio,8,Correction-matched exact ridge minus Exact ridge,heldout/F1,200,20,0
+Audio,8,Correction-matched exact ridge minus Exact ridge,heldout/accept,200,0,160
+Audio,8,Correction-matched exact ridge minus Exact ridge,heldout/correct_accept,200,9,0
+Audio,8,Correction-matched exact ridge minus Exact ridge,primary,120,3,0
+Audio,8,Correction-matched exact ridge minus Exact ridge,stream/F1,200,10,0
+Audio,8,Correction-matched exact ridge minus Exact ridge,stream/accept,200,0,160
+Audio,8,Correction-matched exact ridge minus Exact ridge,stream/correct_accept,200,3,0
+Audio,8,Robust Frequent Directions ridge minus Exact ridge,heldout/F1,200,19,0
+Audio,8,Robust Frequent Directions ridge minus Exact ridge,heldout/accept,200,0,160
+Audio,8,Robust Frequent Directions ridge minus Exact ridge,heldout/correct_accept,200,9,0
+Audio,8,Robust Frequent Directions ridge minus Exact ridge,primary,120,3,0
+Audio,8,Robust Frequent Directions ridge minus Exact ridge,stream/F1,200,8,0
+Audio,8,Robust Frequent Directions ridge minus Exact ridge,stream/accept,200,0,160
+Audio,8,Robust Frequent Directions ridge minus Exact ridge,stream/correct_accept,200,2,0
+Audio,8,Robust Frequent Directions ridge minus Correction-matched exact ridge,heldout/F1,200,16,0
+Audio,8,Robust Frequent Directions ridge minus Correction-matched exact ridge,heldout/accept,200,0,160
+Audio,8,Robust Frequent Directions ridge minus Correction-matched exact ridge,heldout/correct_accept,200,7,0
+Audio,8,Robust Frequent Directions ridge minus Correction-matched exact ridge,primary,120,2,0
+Audio,8,Robust Frequent Directions ridge minus Correction-matched exact ridge,stream/F1,200,0,0
+Audio,8,Robust Frequent Directions ridge minus Correction-matched exact ridge,stream/accept,200,0,160
+Audio,8,Robust Frequent Directions ridge minus Correction-matched exact ridge,stream/correct_accept,200,0,0
+Audio,8,Trace-matched covariance control minus Exact ridge,heldout/F1,200,25,0
+Audio,8,Trace-matched covariance control minus Exact ridge,heldout/accept,200,0,160
+Audio,8,Trace-matched covariance control minus Exact ridge,heldout/correct_accept,200,8,0
+Audio,8,Trace-matched covariance control minus Exact ridge,primary,120,2,0
+Audio,8,Trace-matched covariance control minus Exact ridge,stream/F1,200,12,0
+Audio,8,Trace-matched covariance control minus Exact ridge,stream/accept,200,0,160
+Audio,8,Trace-matched covariance control minus Exact ridge,stream/correct_accept,200,3,0
+Audio,8,Trace-matched covariance control minus Robust Frequent Directions ridge,heldout/F1,200,75,0
+Audio,8,Trace-matched covariance control minus Robust Frequent Directions ridge,heldout/accept,200,0,160
+Audio,8,Trace-matched covariance control minus Robust Frequent Directions ridge,heldout/correct_accept,200,48,0
+Audio,8,Trace-matched covariance control minus Robust Frequent Directions ridge,primary,120,19,0
+Audio,8,Trace-matched covariance control minus Robust Frequent Directions ridge,stream/F1,200,34,0
+Audio,8,Trace-matched covariance control minus Robust Frequent Directions ridge,stream/accept,200,0,160
+Audio,8,Trace-matched covariance control minus Robust Frequent Directions ridge,stream/correct_accept,200,20,0
+Text,4,Correction-matched exact ridge minus Exact ridge,heldout/F1,80,8,0
+Text,4,Correction-matched exact ridge minus Exact ridge,heldout/accept,80,0,64
+Text,4,Correction-matched exact ridge minus Exact ridge,heldout/correct_accept,80,11,0
+Text,4,Correction-matched exact ridge minus Exact ridge,primary,48,1,0
+Text,4,Correction-matched exact ridge minus Exact ridge,stream/F1,80,1,0
+Text,4,Correction-matched exact ridge minus Exact ridge,stream/accept,80,0,64
+Text,4,Correction-matched exact ridge minus Exact ridge,stream/correct_accept,80,6,0
+Text,4,Robust Frequent Directions ridge minus Exact ridge,heldout/F1,80,7,0
+Text,4,Robust Frequent Directions ridge minus Exact ridge,heldout/accept,80,0,64
+Text,4,Robust Frequent Directions ridge minus Exact ridge,heldout/correct_accept,80,10,0
+Text,4,Robust Frequent Directions ridge minus Exact ridge,primary,48,1,0
+Text,4,Robust Frequent Directions ridge minus Exact ridge,stream/F1,80,1,0
+Text,4,Robust Frequent Directions ridge minus Exact ridge,stream/accept,80,0,64
+Text,4,Robust Frequent Directions ridge minus Exact ridge,stream/correct_accept,80,6,0
+Text,4,Robust Frequent Directions ridge minus Correction-matched exact ridge,heldout/F1,80,25,0
+Text,4,Robust Frequent Directions ridge minus Correction-matched exact ridge,heldout/accept,80,0,64
+Text,4,Robust Frequent Directions ridge minus Correction-matched exact ridge,heldout/correct_accept,80,15,0
+Text,4,Robust Frequent Directions ridge minus Correction-matched exact ridge,primary,48,14,0
+Text,4,Robust Frequent Directions ridge minus Correction-matched exact ridge,stream/F1,80,30,0
+Text,4,Robust Frequent Directions ridge minus Correction-matched exact ridge,stream/accept,80,0,64
+Text,4,Robust Frequent Directions ridge minus Correction-matched exact ridge,stream/correct_accept,80,23,0
+Text,4,Trace-matched covariance control minus Exact ridge,heldout/F1,80,3,0
+Text,4,Trace-matched covariance control minus Exact ridge,heldout/accept,80,0,64
+Text,4,Trace-matched covariance control minus Exact ridge,heldout/correct_accept,80,5,0
+Text,4,Trace-matched covariance control minus Exact ridge,primary,48,2,0
+Text,4,Trace-matched covariance control minus Exact ridge,stream/F1,80,2,0
+Text,4,Trace-matched covariance control minus Exact ridge,stream/accept,80,0,64
+Text,4,Trace-matched covariance control minus Exact ridge,stream/correct_accept,80,1,0
+Text,4,Trace-matched covariance control minus Robust Frequent Directions ridge,heldout/F1,80,37,0
+Text,4,Trace-matched covariance control minus Robust Frequent Directions ridge,heldout/accept,80,0,64
+Text,4,Trace-matched covariance control minus Robust Frequent Directions ridge,heldout/correct_accept,80,41,0
+Text,4,Trace-matched covariance control minus Robust Frequent Directions ridge,primary,48,41,0
+Text,4,Trace-matched covariance control minus Robust Frequent Directions ridge,stream/F1,80,41,0
+Text,4,Trace-matched covariance control minus Robust Frequent Directions ridge,stream/accept,80,0,64
+Text,4,Trace-matched covariance control minus Robust Frequent Directions ridge,stream/correct_accept,80,39,0
+Text,8,Correction-matched exact ridge minus Exact ridge,heldout/F1,80,8,0
+Text,8,Correction-matched exact ridge minus Exact ridge,heldout/accept,80,0,64
+Text,8,Correction-matched exact ridge minus Exact ridge,heldout/correct_accept,80,10,0
+Text,8,Correction-matched exact ridge minus Exact ridge,primary,48,2,0
+Text,8,Correction-matched exact ridge minus Exact ridge,stream/F1,80,6,0
+Text,8,Correction-matched exact ridge minus Exact ridge,stream/accept,80,0,64
+Text,8,Correction-matched exact ridge minus Exact ridge,stream/correct_accept,80,9,0
+Text,8,Robust Frequent Directions ridge minus Exact ridge,heldout/F1,80,8,0
+Text,8,Robust Frequent Directions ridge minus Exact ridge,heldout/accept,80,0,64
+Text,8,Robust Frequent Directions ridge minus Exact ridge,heldout/correct_accept,80,8,0
+Text,8,Robust Frequent Directions ridge minus Exact ridge,primary,48,1,0
+Text,8,Robust Frequent Directions ridge minus Exact ridge,stream/F1,80,5,0
+Text,8,Robust Frequent Directions ridge minus Exact ridge,stream/accept,80,0,64
+Text,8,Robust Frequent Directions ridge minus Exact ridge,stream/correct_accept,80,9,0
+Text,8,Robust Frequent Directions ridge minus Correction-matched exact ridge,heldout/F1,80,24,0
+Text,8,Robust Frequent Directions ridge minus Correction-matched exact ridge,heldout/accept,80,0,64
+Text,8,Robust Frequent Directions ridge minus Correction-matched exact ridge,heldout/correct_accept,80,14,0
+Text,8,Robust Frequent Directions ridge minus Correction-matched exact ridge,primary,48,11,0
+Text,8,Robust Frequent Directions ridge minus Correction-matched exact ridge,stream/F1,80,21,0
+Text,8,Robust Frequent Directions ridge minus Correction-matched exact ridge,stream/accept,80,0,64
+Text,8,Robust Frequent Directions ridge minus Correction-matched exact ridge,stream/correct_accept,80,13,0
+Text,8,Trace-matched covariance control minus Exact ridge,heldout/F1,80,3,0
+Text,8,Trace-matched covariance control minus Exact ridge,heldout/accept,80,0,64
+Text,8,Trace-matched covariance control minus Exact ridge,heldout/correct_accept,80,3,0
+Text,8,Trace-matched covariance control minus Exact ridge,primary,48,4,0
+Text,8,Trace-matched covariance control minus Exact ridge,stream/F1,80,3,0
+Text,8,Trace-matched covariance control minus Exact ridge,stream/accept,80,0,64
+Text,8,Trace-matched covariance control minus Exact ridge,stream/correct_accept,80,3,0
+Text,8,Trace-matched covariance control minus Robust Frequent Directions ridge,heldout/F1,80,45,0
+Text,8,Trace-matched covariance control minus Robust Frequent Directions ridge,heldout/accept,80,0,64
+Text,8,Trace-matched covariance control minus Robust Frequent Directions ridge,heldout/correct_accept,80,42,0
+Text,8,Trace-matched covariance control minus Robust Frequent Directions ridge,primary,48,41,0
+Text,8,Trace-matched covariance control minus Robust Frequent Directions ridge,stream/F1,80,39,0
+Text,8,Trace-matched covariance control minus Robust Frequent Directions ridge,stream/accept,80,0,64
+Text,8,Trace-matched covariance control minus Robust Frequent Directions ridge,stream/correct_accept,80,42,0

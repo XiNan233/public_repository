@@ -1,0 +1,28 @@
+{
+  "schema": "dsads-statistical-features-v1",
+  "paths_relative_to_repository": {
+    "train": "data/dsads/train",
+    "development": "data/dsads/development",
+    "confirmation": "data/dsads/confirmation"
+  },
+  "feature_shape": ["N", 135],
+  "feature_dtype": "float32",
+  "label_shape": ["N"],
+  "label_dtype": "int64",
+  "label_definition": "activity number minus one, 0 through 18",
+  "subject_ids_shape": ["N"],
+  "subject_ids_dtype": "int64",
+  "subject_ids_definition": "Original source person number",
+  "partitions": {
+    "train": {"subjects": [1, 2, 3, 4], "files": ["features.npy", "labels.npy", "subject_ids.npy"]},
+    "development": {"subjects": [5, 6], "files": ["features.npy", "labels.npy", "subject_ids.npy"]},
+    "confirmation": {"subjects": [7, 8], "full_rows": 2280, "files": ["features.npy", "labels.npy", "subject_ids.npy", "eligible_mask.npy"]}
+  },
+  "eligible_mask": {"shape": [2280], "dtype": "bool", "true": "Eligible for masked primary evaluation", "row_alignment": "Full confirmation order; no masked reindexing"},
+  "row_order": "activity, subject, segment ascending within each partition",
+  "feature_order": "mean45, std45 ddof0, RMS45; float64 calculation then float32 cast",
+  "confirmation_comparison_population": "All 6840 development-source members from persons1..6, including excluded persons5/6 rows",
+  "model_interface": "Keep training persons1..4; use one prediction stream for masked primary and full sensitivity; mask does not change training or thresholds",
+  "zero_support": "Retain required activity/person groups with NULL metric support",
+  "membership_files": ["development_membership.csv", "confirmation_membership.csv"]
+}

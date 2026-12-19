@@ -1,0 +1,73 @@
+study,domain,pair_index,seed,delay,effect,unit,population,contrast
+stored_ridge_geometry,Image,0,64511,4,-0.013630729796660376,dimensionless normalized truth-margin difference,stored fitting rows,stored R minus stored E
+stored_ridge_geometry,Image,1,64511,8,-0.012123916958139386,dimensionless normalized truth-margin difference,stored fitting rows,stored R minus stored E
+stored_ridge_geometry,Image,2,64512,4,-0.014378450753972944,dimensionless normalized truth-margin difference,stored fitting rows,stored R minus stored E
+stored_ridge_geometry,Image,3,64512,8,-0.01371633878447206,dimensionless normalized truth-margin difference,stored fitting rows,stored R minus stored E
+stored_ridge_geometry,Image,4,64513,4,-0.013342323771513575,dimensionless normalized truth-margin difference,stored fitting rows,stored R minus stored E
+stored_ridge_geometry,Image,5,64513,8,-0.012639888471091359,dimensionless normalized truth-margin difference,stored fitting rows,stored R minus stored E
+stored_ridge_geometry,Image,6,64514,4,-0.012447344093680052,dimensionless normalized truth-margin difference,stored fitting rows,stored R minus stored E
+stored_ridge_geometry,Image,7,64514,8,-0.012424159901269875,dimensionless normalized truth-margin difference,stored fitting rows,stored R minus stored E
+stored_ridge_geometry,Audio,8,64611,4,-0.002151454206430256,dimensionless normalized truth-margin difference,stored fitting rows,stored R minus stored E
+stored_ridge_geometry,Audio,9,64611,8,-0.0016466753685176686,dimensionless normalized truth-margin difference,stored fitting rows,stored R minus stored E
+stored_ridge_geometry,Audio,10,64612,4,-0.001811094696849827,dimensionless normalized truth-margin difference,stored fitting rows,stored R minus stored E
+stored_ridge_geometry,Audio,11,64612,8,-0.0013684780838510175,dimensionless normalized truth-margin difference,stored fitting rows,stored R minus stored E
+stored_ridge_geometry,Audio,12,64613,4,-0.0023454054501845156,dimensionless normalized truth-margin difference,stored fitting rows,stored R minus stored E
+stored_ridge_geometry,Audio,13,64613,8,-0.0021447465204491997,dimensionless normalized truth-margin difference,stored fitting rows,stored R minus stored E
+stored_ridge_geometry,Audio,14,64614,4,-0.0014213559085475395,dimensionless normalized truth-margin difference,stored fitting rows,stored R minus stored E
+stored_ridge_geometry,Audio,15,64614,8,-0.0016212052055823915,dimensionless normalized truth-margin difference,stored fitting rows,stored R minus stored E
+stored_ridge_geometry,Text,16,64611,4,-0.03161869631402087,dimensionless normalized truth-margin difference,stored fitting rows,stored R minus stored E
+stored_ridge_geometry,Text,17,64611,8,-0.026212869134048463,dimensionless normalized truth-margin difference,stored fitting rows,stored R minus stored E
+stored_ridge_geometry,Text,18,64612,4,-0.021518808949497092,dimensionless normalized truth-margin difference,stored fitting rows,stored R minus stored E
+stored_ridge_geometry,Text,19,64612,8,-0.016450237214683687,dimensionless normalized truth-margin difference,stored fitting rows,stored R minus stored E
+stored_ridge_geometry,Text,20,64613,4,-0.020690724998808547,dimensionless normalized truth-margin difference,stored fitting rows,stored R minus stored E
+stored_ridge_geometry,Text,21,64613,8,-0.026013031717347448,dimensionless normalized truth-margin difference,stored fitting rows,stored R minus stored E
+stored_ridge_geometry,Text,22,64614,4,-0.03482514024936102,dimensionless normalized truth-margin difference,stored fitting rows,stored R minus stored E
+stored_ridge_geometry,Text,23,64614,8,-0.027141773330385952,dimensionless normalized truth-margin difference,stored fitting rows,stored R minus stored E
+fitting_anchor_geometry,Image,0,64511,4,-0.008633750283146582,dimensionless normalized truth-margin difference,stored fitting rows,stored R minus fresh unshifted sketch U
+fitting_anchor_geometry,Image,1,64511,8,-0.007948578883846893,dimensionless normalized truth-margin difference,stored fitting rows,stored R minus fresh unshifted sketch U
+fitting_anchor_geometry,Image,2,64512,4,-0.010064556553528042,dimensionless normalized truth-margin difference,stored fitting rows,stored R minus fresh unshifted sketch U
+fitting_anchor_geometry,Image,3,64512,8,-0.009755636403686485,dimensionless normalized truth-margin difference,stored fitting rows,stored R minus fresh unshifted sketch U
+fitting_anchor_geometry,Image,4,64513,4,-0.008538748796765739,dimensionless normalized truth-margin difference,stored fitting rows,stored R minus fresh unshifted sketch U
+fitting_anchor_geometry,Image,5,64513,8,-0.008292596395509886,dimensionless normalized truth-margin difference,stored fitting rows,stored R minus fresh unshifted sketch U
+fitting_anchor_geometry,Image,6,64514,4,-0.007898411531209034,dimensionless normalized truth-margin difference,stored fitting rows,stored R minus fresh unshifted sketch U
+fitting_anchor_geometry,Image,7,64514,8,-0.007944881218364962,dimensionless normalized truth-margin difference,stored fitting rows,stored R minus fresh unshifted sketch U
+fitting_anchor_geometry,Audio,8,64611,4,-0.0015655671716969387,dimensionless normalized truth-margin difference,stored fitting rows,stored R minus fresh unshifted sketch U
+fitting_anchor_geometry,Audio,9,64611,8,-0.001245637049954973,dimensionless normalized truth-margin difference,stored fitting rows,stored R minus fresh unshifted sketch U
+fitting_anchor_geometry,Audio,10,64612,4,-0.0014256444826767137,dimensionless normalized truth-margin difference,stored fitting rows,stored R minus fresh unshifted sketch U
+fitting_anchor_geometry,Audio,11,64612,8,-0.001143603124974097,dimensionless normalized truth-margin difference,stored fitting rows,stored R minus fresh unshifted sketch U
+fitting_anchor_geometry,Audio,12,64613,4,-0.0018349323735075368,dimensionless normalized truth-margin difference,stored fitting rows,stored R minus fresh unshifted sketch U
+fitting_anchor_geometry,Audio,13,64613,8,-0.0017509075972071692,dimensionless normalized truth-margin difference,stored fitting rows,stored R minus fresh unshifted sketch U
+fitting_anchor_geometry,Audio,14,64614,4,-0.0012538217668204847,dimensionless normalized truth-margin difference,stored fitting rows,stored R minus fresh unshifted sketch U
+fitting_anchor_geometry,Audio,15,64614,8,-0.0012922479995336996,dimensionless normalized truth-margin difference,stored fitting rows,stored R minus fresh unshifted sketch U
+fitting_anchor_geometry,Text,16,64611,4,-0.015244209886779471,dimensionless normalized truth-margin difference,stored fitting rows,stored R minus fresh unshifted sketch U
+fitting_anchor_geometry,Text,17,64611,8,-0.01804229545881959,dimensionless normalized truth-margin difference,stored fitting rows,stored R minus fresh unshifted sketch U
+fitting_anchor_geometry,Text,18,64612,4,-0.010108279089607281,dimensionless normalized truth-margin difference,stored fitting rows,stored R minus fresh unshifted sketch U
+fitting_anchor_geometry,Text,19,64612,8,-0.008167999326123124,dimensionless normalized truth-margin difference,stored fitting rows,stored R minus fresh unshifted sketch U
+fitting_anchor_geometry,Text,20,64613,4,-0.00834018424584977,dimensionless normalized truth-margin difference,stored fitting rows,stored R minus fresh unshifted sketch U
+fitting_anchor_geometry,Text,21,64613,8,-0.016988282472679504,dimensionless normalized truth-margin difference,stored fitting rows,stored R minus fresh unshifted sketch U
+fitting_anchor_geometry,Text,22,64614,4,-0.01931475678605621,dimensionless normalized truth-margin difference,stored fitting rows,stored R minus fresh unshifted sketch U
+fitting_anchor_geometry,Text,23,64614,8,-0.015097699237970483,dimensionless normalized truth-margin difference,stored fitting rows,stored R minus fresh unshifted sketch U
+nominal_anchor_geometry,Image,0,64511,4,-0.004570043015114883,dimensionless normalized truth-margin difference,represented-truth nominal evaluation rows; headout retained separately,stored R minus fresh unshifted sketch U
+nominal_anchor_geometry,Image,1,64511,8,-0.003678327284444523,dimensionless normalized truth-margin difference,represented-truth nominal evaluation rows; headout retained separately,stored R minus fresh unshifted sketch U
+nominal_anchor_geometry,Image,2,64512,4,-0.005716656448582017,dimensionless normalized truth-margin difference,represented-truth nominal evaluation rows; headout retained separately,stored R minus fresh unshifted sketch U
+nominal_anchor_geometry,Image,3,64512,8,-0.005317118339862309,dimensionless normalized truth-margin difference,represented-truth nominal evaluation rows; headout retained separately,stored R minus fresh unshifted sketch U
+nominal_anchor_geometry,Image,4,64513,4,-0.005101074508582634,dimensionless normalized truth-margin difference,represented-truth nominal evaluation rows; headout retained separately,stored R minus fresh unshifted sketch U
+nominal_anchor_geometry,Image,5,64513,8,-0.004721726648116086,dimensionless normalized truth-margin difference,represented-truth nominal evaluation rows; headout retained separately,stored R minus fresh unshifted sketch U
+nominal_anchor_geometry,Image,6,64514,4,-0.004301621599631363,dimensionless normalized truth-margin difference,represented-truth nominal evaluation rows; headout retained separately,stored R minus fresh unshifted sketch U
+nominal_anchor_geometry,Image,7,64514,8,-0.00431020313483696,dimensionless normalized truth-margin difference,represented-truth nominal evaluation rows; headout retained separately,stored R minus fresh unshifted sketch U
+nominal_anchor_geometry,Audio,8,64611,4,-0.0009646438360361629,dimensionless normalized truth-margin difference,represented-truth nominal evaluation rows; headout retained separately,stored R minus fresh unshifted sketch U
+nominal_anchor_geometry,Audio,9,64611,8,-0.0007216478969274279,dimensionless normalized truth-margin difference,represented-truth nominal evaluation rows; headout retained separately,stored R minus fresh unshifted sketch U
+nominal_anchor_geometry,Audio,10,64612,4,-0.000748549809661701,dimensionless normalized truth-margin difference,represented-truth nominal evaluation rows; headout retained separately,stored R minus fresh unshifted sketch U
+nominal_anchor_geometry,Audio,11,64612,8,-0.000490256026199835,dimensionless normalized truth-margin difference,represented-truth nominal evaluation rows; headout retained separately,stored R minus fresh unshifted sketch U
+nominal_anchor_geometry,Audio,12,64613,4,-0.0011789370382667454,dimensionless normalized truth-margin difference,represented-truth nominal evaluation rows; headout retained separately,stored R minus fresh unshifted sketch U
+nominal_anchor_geometry,Audio,13,64613,8,-0.0012136626854281805,dimensionless normalized truth-margin difference,represented-truth nominal evaluation rows; headout retained separately,stored R minus fresh unshifted sketch U
+nominal_anchor_geometry,Audio,14,64614,4,-0.0008999569837121308,dimensionless normalized truth-margin difference,represented-truth nominal evaluation rows; headout retained separately,stored R minus fresh unshifted sketch U
+nominal_anchor_geometry,Audio,15,64614,8,-0.001043786484697953,dimensionless normalized truth-margin difference,represented-truth nominal evaluation rows; headout retained separately,stored R minus fresh unshifted sketch U
+nominal_anchor_geometry,Text,16,64611,4,-0.009541431445081497,dimensionless normalized truth-margin difference,represented-truth nominal evaluation rows; headout retained separately,stored R minus fresh unshifted sketch U
+nominal_anchor_geometry,Text,17,64611,8,-0.011225356083129466,dimensionless normalized truth-margin difference,represented-truth nominal evaluation rows; headout retained separately,stored R minus fresh unshifted sketch U
+nominal_anchor_geometry,Text,18,64612,4,-0.004920926337489064,dimensionless normalized truth-margin difference,represented-truth nominal evaluation rows; headout retained separately,stored R minus fresh unshifted sketch U
+nominal_anchor_geometry,Text,19,64612,8,-0.003244723631678652,dimensionless normalized truth-margin difference,represented-truth nominal evaluation rows; headout retained separately,stored R minus fresh unshifted sketch U
+nominal_anchor_geometry,Text,20,64613,4,-0.0022856229138873423,dimensionless normalized truth-margin difference,represented-truth nominal evaluation rows; headout retained separately,stored R minus fresh unshifted sketch U
+nominal_anchor_geometry,Text,21,64613,8,-0.009350594241631897,dimensionless normalized truth-margin difference,represented-truth nominal evaluation rows; headout retained separately,stored R minus fresh unshifted sketch U
+nominal_anchor_geometry,Text,22,64614,4,-0.014923214745160054,dimensionless normalized truth-margin difference,represented-truth nominal evaluation rows; headout retained separately,stored R minus fresh unshifted sketch U
+nominal_anchor_geometry,Text,23,64614,8,-0.009806412323098677,dimensionless normalized truth-margin difference,represented-truth nominal evaluation rows; headout retained separately,stored R minus fresh unshifted sketch U

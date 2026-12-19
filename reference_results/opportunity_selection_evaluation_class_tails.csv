@@ -1,0 +1,73 @@
+domain,method,rule,seed,delay,class_records,gains,harms,zeros,largest_harm_successes_or_zero,largest_gain_successes_or_zero
+Image,Exact ridge,normalized_mean_q,64513,4,60,0,0,60,0,0
+Image,Exact ridge,normalized_mean_q,64513,8,60,0,0,60,0,0
+Image,Exact ridge,normalized_mean_q,64514,4,60,0,0,60,0,0
+Image,Exact ridge,normalized_mean_q,64514,8,60,0,0,60,0,0
+Image,Exact ridge,raw_minimax_regret,64513,4,60,16,23,21,-22,7
+Image,Exact ridge,raw_minimax_regret,64513,8,60,6,19,35,-5,1
+Image,Exact ridge,raw_minimax_regret,64514,4,60,19,9,32,-13,16
+Image,Exact ridge,raw_minimax_regret,64514,8,60,9,6,45,-10,5
+Image,Exact ridge,normalized_minimax_regret,64513,4,60,0,0,60,0,0
+Image,Exact ridge,normalized_minimax_regret,64513,8,60,0,0,60,0,0
+Image,Exact ridge,normalized_minimax_regret,64514,4,60,0,0,60,0,0
+Image,Exact ridge,normalized_minimax_regret,64514,8,60,0,0,60,0,0
+Image,Robust Frequent Directions ridge,normalized_mean_q,64513,4,60,23,14,23,-5,19
+Image,Robust Frequent Directions ridge,normalized_mean_q,64513,8,60,16,7,37,-2,5
+Image,Robust Frequent Directions ridge,normalized_mean_q,64514,4,60,9,17,34,-13,11
+Image,Robust Frequent Directions ridge,normalized_mean_q,64514,8,60,7,9,44,-7,8
+Image,Robust Frequent Directions ridge,raw_minimax_regret,64513,4,60,23,14,23,-5,19
+Image,Robust Frequent Directions ridge,raw_minimax_regret,64513,8,60,16,7,37,-2,5
+Image,Robust Frequent Directions ridge,raw_minimax_regret,64514,4,60,9,17,34,-13,11
+Image,Robust Frequent Directions ridge,raw_minimax_regret,64514,8,60,7,9,44,-7,8
+Image,Robust Frequent Directions ridge,normalized_minimax_regret,64513,4,60,23,14,23,-5,19
+Image,Robust Frequent Directions ridge,normalized_minimax_regret,64513,8,60,16,7,37,-2,5
+Image,Robust Frequent Directions ridge,normalized_minimax_regret,64514,4,60,9,17,34,-13,11
+Image,Robust Frequent Directions ridge,normalized_minimax_regret,64514,8,60,7,9,44,-7,8
+Audio,Exact ridge,normalized_mean_q,64613,4,30,0,0,30,0,0
+Audio,Exact ridge,normalized_mean_q,64613,8,30,0,0,30,0,0
+Audio,Exact ridge,normalized_mean_q,64614,4,30,0,0,30,0,0
+Audio,Exact ridge,normalized_mean_q,64614,8,30,0,0,30,0,0
+Audio,Exact ridge,raw_minimax_regret,64613,4,30,0,0,30,0,0
+Audio,Exact ridge,raw_minimax_regret,64613,8,30,0,0,30,0,0
+Audio,Exact ridge,raw_minimax_regret,64614,4,30,0,0,30,0,0
+Audio,Exact ridge,raw_minimax_regret,64614,8,30,0,0,30,0,0
+Audio,Exact ridge,normalized_minimax_regret,64613,4,30,0,0,30,0,0
+Audio,Exact ridge,normalized_minimax_regret,64613,8,30,0,0,30,0,0
+Audio,Exact ridge,normalized_minimax_regret,64614,4,30,0,0,30,0,0
+Audio,Exact ridge,normalized_minimax_regret,64614,8,30,0,0,30,0,0
+Audio,Robust Frequent Directions ridge,normalized_mean_q,64613,4,30,0,0,30,0,0
+Audio,Robust Frequent Directions ridge,normalized_mean_q,64613,8,30,0,0,30,0,0
+Audio,Robust Frequent Directions ridge,normalized_mean_q,64614,4,30,0,0,30,0,0
+Audio,Robust Frequent Directions ridge,normalized_mean_q,64614,8,30,0,0,30,0,0
+Audio,Robust Frequent Directions ridge,raw_minimax_regret,64613,4,30,4,1,25,-2,13
+Audio,Robust Frequent Directions ridge,raw_minimax_regret,64613,8,30,2,0,28,0,1
+Audio,Robust Frequent Directions ridge,raw_minimax_regret,64614,4,30,4,0,26,0,8
+Audio,Robust Frequent Directions ridge,raw_minimax_regret,64614,8,30,2,0,28,0,4
+Audio,Robust Frequent Directions ridge,normalized_minimax_regret,64613,4,30,4,1,25,-2,13
+Audio,Robust Frequent Directions ridge,normalized_minimax_regret,64613,8,30,2,0,28,0,1
+Audio,Robust Frequent Directions ridge,normalized_minimax_regret,64614,4,30,4,0,26,0,8
+Audio,Robust Frequent Directions ridge,normalized_minimax_regret,64614,8,30,2,0,28,0,4
+Text,Exact ridge,normalized_mean_q,64613,4,12,5,5,2,-13,21
+Text,Exact ridge,normalized_mean_q,64613,8,12,4,4,4,-8,10
+Text,Exact ridge,normalized_mean_q,64614,4,12,2,7,3,-10,8
+Text,Exact ridge,normalized_mean_q,64614,8,12,3,5,4,-3,4
+Text,Exact ridge,raw_minimax_regret,64613,4,12,0,0,12,0,0
+Text,Exact ridge,raw_minimax_regret,64613,8,12,0,0,12,0,0
+Text,Exact ridge,raw_minimax_regret,64614,4,12,0,0,12,0,0
+Text,Exact ridge,raw_minimax_regret,64614,8,12,0,0,12,0,0
+Text,Exact ridge,normalized_minimax_regret,64613,4,12,0,0,12,0,0
+Text,Exact ridge,normalized_minimax_regret,64613,8,12,0,0,12,0,0
+Text,Exact ridge,normalized_minimax_regret,64614,4,12,0,0,12,0,0
+Text,Exact ridge,normalized_minimax_regret,64614,8,12,0,0,12,0,0
+Text,Robust Frequent Directions ridge,normalized_mean_q,64613,4,12,0,0,12,0,0
+Text,Robust Frequent Directions ridge,normalized_mean_q,64613,8,12,0,0,12,0,0
+Text,Robust Frequent Directions ridge,normalized_mean_q,64614,4,12,0,0,12,0,0
+Text,Robust Frequent Directions ridge,normalized_mean_q,64614,8,12,0,0,12,0,0
+Text,Robust Frequent Directions ridge,raw_minimax_regret,64613,4,12,0,0,12,0,0
+Text,Robust Frequent Directions ridge,raw_minimax_regret,64613,8,12,0,0,12,0,0
+Text,Robust Frequent Directions ridge,raw_minimax_regret,64614,4,12,0,0,12,0,0
+Text,Robust Frequent Directions ridge,raw_minimax_regret,64614,8,12,0,0,12,0,0
+Text,Robust Frequent Directions ridge,normalized_minimax_regret,64613,4,12,0,0,12,0,0
+Text,Robust Frequent Directions ridge,normalized_minimax_regret,64613,8,12,0,0,12,0,0
+Text,Robust Frequent Directions ridge,normalized_minimax_regret,64614,4,12,0,0,12,0,0
+Text,Robust Frequent Directions ridge,normalized_minimax_regret,64614,8,12,0,0,12,0,0
